@@ -6,3 +6,12 @@
 - **Fallback:** if NIST is unreachable for 72 h after that time, the drand mainnet round with the earliest time at or after 2026-11-28T17:50:37Z.
 - **Freeze:** from the trigger commit to the end of the readings, no change to methods text or package data is merged (plan §1). Any change that is merged anyway is listed as a deviation.
 - **Seed record:** to be added after the pulse exists, before anything is drawn.
+
+## Seed status, 2026-11-28 18:06 UTC
+
+- **No qualifying NIST pulse yet.** At 18:06 UTC (after the seed time, 17:50:37Z), chain 2's latest pulse (`/beacon/2.0/chain/2/pulse/last`) is index 2044989, stamped 2026-11-26T18:08:00.000Z. The server answers (HTTP 200). `/pulse/time/1795888237000` and pulse 2044990 return 404 "Pulse Not Available". The beacon has published nothing for about 48 h. The response read is committed as `nist_last_pulse_2026-11-28.json`.
+- **How the plan applies (§2.3, unchanged):**
+  - The seed stays the earliest NIST chain 2 pulse at or after 17:50:37Z, whenever NIST publishes it.
+  - If none exists by 2026-12-01T17:50:37Z (72 h after the seed time), the drand mainnet fallback applies. That is the round with the earliest time at or after 17:50:37Z.
+  - "Unreachable" is read here as "no qualifying pulse can be obtained". The server answering without publishing does not count as reachable. This reading is recorded now, before any qualifying value exists from either source.
+- **Nothing is drawn.** No sample row is known. The freeze of plan §1 continues until the readings end.
