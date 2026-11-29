@@ -2,8 +2,8 @@
 // assumptions. Kept in the address (shareable, D-027) and in this tab's session storage, so it
 // survives moving between pages. Nothing is sent anywhere.
 
-const KEYS = ['view', 'pick', 'errk', 'marks', 'err', 'col', 'hide', 'sel', 'a', 's', 'unit', 'eb', 'rng', 'z', 'sysd', 'sysp'];
-export const state = { view: 'obs', pick: 'all', errk: 'point', marks: 'points', err: false, col: 'dataset', hide: [], sel: null, global: {}, per: {}, unit: 'acc', eb: true, rng: true, zoom: null, sysd: null, sysp: null };
+const KEYS = ['view', 'pick', 'errk', 'marks', 'err', 'col', 'hide', 'sel', 'a', 's', 'unit', 'eb', 'rng', 'z', 'sysd', 'sysp', 'envf'];
+export const state = { view: 'obs', pick: 'all', errk: 'point', marks: 'points', err: false, col: 'dataset', hide: [], sel: null, global: {}, per: {}, unit: 'acc', eb: true, rng: true, zoom: null, sysd: null, sysp: null, envf: null };
 const listeners = [];
 
 function decode(q) {
@@ -17,6 +17,7 @@ function decode(q) {
   if (q.has('hide')) state.hide = q.get('hide').split(',').filter(Boolean);
   if (q.has('sel')) state.sel = q.get('sel') || null;
   if (q.has('sysd')) state.sysd = q.get('sysd') || null;
+  if (q.has('envf')) state.envf = q.get('envf') || null;
   if (q.has('sysp')) state.sysp = q.get('sysp') || null;
   if (q.has('unit')) state.unit = q.get('unit');
   if (q.has('eb')) state.eb = q.get('eb') !== '0';
@@ -39,6 +40,7 @@ export function encode(forPage) {
     if (state.hide.length) q.set('hide', state.hide.join(','));
     if (state.sel) q.set('sel', state.sel);
     if (state.view === 'sys' && state.sysd) q.set('sysd', state.sysd);
+    if (state.view === 'env' && state.envf) q.set('envf', state.envf);
     if (state.view === 'sys' && state.sysp) q.set('sysp', state.sysp);
     if (state.unit !== 'acc') q.set('unit', state.unit);
     if (!state.eb) q.set('eb', '0');

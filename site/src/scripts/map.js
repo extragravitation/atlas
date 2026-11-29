@@ -170,12 +170,26 @@ function computeDataRange() {
   }
 }
 function ranges() {
+  const f = envFit(); if (f) return f;
   const b = baseRanges(), e = dataRange && dataRange[state.view];
   if (!e || !isFinite(e.x[0])) return b;
   const pad = 0.15, lo = (a, m) => Math.min(a, Math.floor((m - pad) * 2) / 2), hi = (a, m) => Math.max(a, Math.ceil((m + pad) * 2) / 2);
   const out = { ...b, x: [lo(b.x[0], e.x[0]), hi(b.x[1], e.x[1])], y: [lo(b.y[0], e.y[0]), hi(b.y[1], e.y[1])] };
   if (b.equal) { const l = Math.min(out.x[0], out.y[0]), h = Math.max(out.x[1], out.y[1]); out.x = [l, h]; out.y = [l, h]; }
   return out;
+}
+// Envelope focused on one dataset: axes fitted to that dataset's lines and points (both range ends).
+function envFit() {
+  if (state.view !== 'env' || !state.envf || !D) return null;
+  const di = D.datasets.findIndex((d) => d.key === state.envf); if (di < 0 || state.hide.includes(state.envf)) return null;
+  const e = envelope(D)[di]; if (!e || e.none) return null;
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  const add = (x, y) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); };
+  e.seg.forEach((sg) => { if (sg) { add(sg[0], sg[1]); add(sg[2], sg[3]); } });
+  D.datasets[di].rows.forEach((r) => { const p = dataXY('env', r); if (p) add(p[0], p[1]); });
+  if (!isFinite(x0)) return null;
+  const pad = 0.15, lo = (m) => Math.floor((m - pad) * 4) / 4, hi = (m) => Math.ceil((m + pad) * 4) / 4;
+  return { x: [lo(x0), hi(x1)], y: [Math.min(lo(y0), -0.25), Math.max(hi(y1), 0.25)] };
 }
 function baseRanges() {
   if (state.view === 'obs') return { x: [-15, -7.5], y: [-13.5, -7.5], equal: true };
@@ -221,8 +235,9 @@ function draw() {
   if (v === 'sys') { drawSys(g, W, L, T, pw, ph, narrow, P); return; }
   const xl = v === 'mass' ? LBL['xm' + n][+P] : RADIAL.includes(v) ? LBL.xr[+P] : (narrow ? LBL.xs[+P] : LBL.x[+P]);
   const yl = v === 'obs' ? (narrow ? LBL.ys[+P] : LBL.y[+P]) : v === 'mass' ? LBL['ym' + n][+P] : v === 'speed' ? LBL['yv' + n][+P] : (narrow ? LBL.yxs[+P] : LBL.yx[+P]);
-  const xs = zoomed ? niceStep(rg.x[1] - rg.x[0]) : (pw < 300 && rg.x[1] - rg.x[0] > 6 ? 2 : 1), ys = zoomed ? niceStep(rg.y[1] - rg.y[0]) : (v === 'obs' || v === 'mass' ? (ph < 260 && rg.y[1] - rg.y[0] > 6 ? 2 : 1) : (ph < 260 ? 1 : 0.5));
-  const { X, Y } = axes(g, W, L, T, pw, ph, rg, xl, yl, xs, ys, zoomed ? null : (v === 'obs' || v === 'mass' ? 0 : 1));
+  const fitted = !zoomed && v === 'env' && !!envFit();
+  const xs = zoomed || fitted ? niceStep(rg.x[1] - rg.x[0]) : (pw < 300 && rg.x[1] - rg.x[0] > 6 ? 2 : 1), ys = zoomed || fitted ? niceStep(rg.y[1] - rg.y[0]) : (v === 'obs' || v === 'mass' ? (ph < 260 && rg.y[1] - rg.y[0] > 6 ? 2 : 1) : (ph < 260 ? 1 : 0.5));
+  const { X, Y } = axes(g, W, L, T, pw, ph, rg, xl, yl, xs, ys, zoomed || fitted ? null : (v === 'obs' || v === 'mass' ? 0 : 1));
   const ink = css('--ink'), alpha = parseFloat(css('--ptAlpha')) || 0.4, moved = anyChange(D.datasets);
   g.save(); g.beginPath(); g.rect(L, T, pw, ph); g.clip();
   g.setLineDash([6, 4]); g.strokeStyle = ink; g.lineWidth = 1.1; g.beginPath();
@@ -232,10 +247,11 @@ function draw() {
   if (zoomed) { /* the line's label is placed for the full view only */ }
   else if (v === 'obs') { const lx = narrow ? -12.4 : -12.7; g.save(); g.translate(X(lx), Y(lx) + 14); g.rotate(Math.atan2(Y(-10) - Y(-11), X(-10) - X(-11))); g.textAlign = 'center'; g.fillText(narrow ? LBL.zero[+P] : LBL.line[+P], 0, 0); g.restore(); }
   else if (v === 'mass') { const lx = 7.2; g.save(); g.translate(X(lx), Y(lx) + 14); g.rotate(Math.atan2(Y(9) - Y(8), X(9) - X(8))); g.textAlign = 'center'; g.fillText(LBL.zerom[+P], 0, 0); g.restore(); }
-  else if (v !== 'speed') { g.textAlign = 'left'; g.fillText(LBL.zero[+P], L + 8, Y(0) + 16); }
+  else if (v !== 'speed') { g.textAlign = 'left'; g.save(); g.strokeStyle = css('--bg'); g.lineWidth = 4; g.lineJoin = 'round'; g.strokeText(LBL.zero[+P], L + 8, Y(0) + 16); g.restore(); g.fillText(LBL.zero[+P], L + 8, Y(0) + 16); }
   hits = []; let nNeg = 0, nOpen = 0, nOpenX = 0;
-  if (lastLens && lastLens.v !== v && !reduceMotion()) anim = { from: lastLens, t0: performance.now() };
-  lastLens = { v, L, T, pw, ph, rg: { x: [...rg.x], y: [...rg.y] } };
+  const fkey = v === 'env' ? state.envf || '' : '';
+  if (lastLens && (lastLens.v !== v || lastLens.f !== fkey) && !reduceMotion()) anim = { from: lastLens, t0: performance.now() };
+  lastLens = { v, f: fkey, L, T, pw, ph, rg: { x: [...rg.x], y: [...rg.y] } };
   let k = 1;
   if (anim) { k = Math.min(1, (performance.now() - anim.t0) / 520); if (k >= 1) anim = null; else requestAnimationFrame(draw); }
   const ease = k < 1 ? 1 - Math.pow(1 - k, 3) : 1, from = anim && anim.from;
@@ -263,17 +279,24 @@ function draw() {
   // Assumption envelope (D-126 rule 1): each measurement's line from all dataset-wide assumptions at
   // their registered minimum to all at their maximum, drawn under the points.
   const ENVD = v === 'env' ? envelope(D) : null;
+  envFocus = ENVD && state.envf && D.datasets.some((d, di) => d.key === state.envf && !state.hide.includes(d.key) && !ENVD[di].none) ? state.envf : null;
   if (ENVD) {
-    g.lineWidth = 0.7;
+    g.lineWidth = envFocus ? 0.9 : 0.7;
     D.datasets.forEach((d, di) => {
-      const e = ENVD[di]; if (state.hide.includes(d.key) || e.none) return;
-      const only = picked && picked[di]; g.strokeStyle = colorFor(d, d.rows[0]); g.globalAlpha = 0.22; g.beginPath();
+      const e = ENVD[di]; if (state.hide.includes(d.key) || e.none || (envFocus && d.key !== envFocus)) return;
+      const only = picked && picked[di]; g.strokeStyle = colorFor(d, d.rows[0]); g.globalAlpha = envFocus ? 0.32 : 0.22; g.beginPath();
       e.seg.forEach((sg, i) => { if (!sg || (only && !only.has(i))) return; g.moveTo(X(sg[0]), Y(sg[1])); g.lineTo(X(sg[2]), Y(sg[3])); });
       g.stroke(); g.globalAlpha = 1;
     });
   }
   D.datasets.forEach((d, di) => {
     if (state.hide.includes(d.key)) return;
+    if (envFocus && d.key !== envFocus) {
+      // Envelope focus: the other datasets stay as faint grey context, without lines or medians.
+      g.fillStyle = css('--muted'); g.globalAlpha = 0.09; const only = picked && picked[di];
+      d.rows.forEach((r, i) => { if (only && !only.has(i)) return; const xy = pos(cache[di][i]); if (xy) g.fillRect(xy[0] - 1.2, xy[1] - 1.2, 2.4, 2.4); });
+      g.globalAlpha = 1; return;
+    }
     const pop = !d.systems;
     if (RADIAL.includes(v) && pop) return; // population bins have no radius
     const col = (r) => colorFor(d, r);
@@ -361,7 +384,7 @@ function draw() {
   if (ENVD) {
     // The three running medians per dataset: sources' defaults (solid), all at minimum (dashed), all at maximum (dotted).
     D.datasets.forEach((d, di) => {
-      const e = ENVD[di]; if (state.hide.includes(d.key) || e.none) return;
+      const e = ENVD[di]; if (state.hide.includes(d.key) || e.none || (envFocus && d.key !== envFocus)) return;
       const c = colorFor(d, d.rows[0]);
       for (const [k, dash, w] of [['def', [], 2.4], ['min', [7, 4], 1.8], ['max', [2, 3], 2]]) {
         const m = e.med[k]; if (m.length < 2) continue;
@@ -388,6 +411,16 @@ function draw() {
     if (pts.length) { const l = pts[pts.length - 1]; g.font = '600 13px ' + css('--sans'); g.textAlign = 'left'; g.fillText(s.name_in_source, l[0] + 8, l[1] + 4); }
     }
   }
+  if (ENVD) {
+    // The hovered point's own range, drawn bold with end ticks, so one line can be read in the crowd.
+    const hs = hover && envSeg(hover);
+    if (hs) {
+      const [xa, ya, xb, yb] = [X(hs[0]), Y(hs[1]), X(hs[2]), Y(hs[3])];
+      g.strokeStyle = css('--bg'); g.lineWidth = 5; g.beginPath(); g.moveTo(xa, ya); g.lineTo(xb, yb); g.stroke();
+      g.strokeStyle = ink; g.lineWidth = 2; g.beginPath(); g.moveTo(xa, ya); g.lineTo(xb, yb); g.stroke();
+      for (const [px, py] of [[xa, ya], [xb, yb]]) { g.beginPath(); g.arc(px, py, 2.6, 0, 6.2832); g.fillStyle = ink; g.fill(); }
+    }
+  }
   if (hover) { g.strokeStyle = ink; g.lineWidth = 1.5; g.beginPath(); g.arc(hover.x, hover.y, 6, 0, 6.2832); g.stroke(); }
   if (brush) { g.fillStyle = css('--sel'); g.globalAlpha = 0.08; g.fillRect(brush.x0, brush.y0, brush.x1 - brush.x0, brush.y1 - brush.y0); g.globalAlpha = 1; g.strokeStyle = css('--sel'); g.lineWidth = 1; g.setLineDash([4, 3]); g.strokeRect(brush.x0, brush.y0, brush.x1 - brush.x0, brush.y1 - brush.y0); g.setLineDash([]); }
   g.restore();
@@ -409,8 +442,27 @@ function draw() {
   } else pn.hidden = true;
   const projShown = D.datasets.some((d) => !state.hide.includes(d.key) && d.rows.some((r) => r.r_kind === 'projected'));
   lensStats(v, P, ENVD);
+  const ec = $('envctl'); if (ec) { ec.hidden = v !== 'env'; if (v === 'env') envChips(); }
+  const ek = $('envkey'); if (ek) ek.hidden = v !== 'env';
   $('lens-note').innerHTML = LBL.lens[v][+P] + (RADIAL.includes(v) && D.datasets.some((d) => !d.systems && !state.hide.includes(d.key)) ? ' ' + LBL.noRadius[+P] : '') + (projShown ? ' ' + LBL.projected[v][+P] + ' ' + LBL.lensCut[+P] : '');
 }
+
+// ---------- Envelope helpers (D-126 rule 1) ----------
+let envFocus = null;
+function envSeg(h) { if (state.view !== 'env' || !h || !h.d) return null; const di = D.datasets.indexOf(h.d), e = envelope(D)[di]; return e && !e.none ? e.seg[h.r.index] : null; }
+function envChips() {
+  const box = $('env-chips'); if (!box) return;
+  const E = envelope(D), list = D.datasets.filter((d, di) => !E[di].none && !state.hide.includes(d.key)), P = plain();
+  const want = list.map((d) => d.key).join('|') + (P ? ':p' : ':t');
+  if (box.dataset.keys !== want) {
+    box.innerHTML = `<button class="fchip" data-envf="">${P ? 'All' : 'All datasets'}</button>` + list.map((d) => `<button class="fchip" data-envf="${d.key}"><span class="dot" style="background:var(${COLOR[d.name] || '--muted'})"></span>${shortName(d, P)}</button>`).join('');
+    box.dataset.keys = want;
+  }
+  box.querySelectorAll('[data-envf]').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.envf || null) === envFocus)));
+  const on = box.querySelector('[aria-pressed=true]');
+  if (on && box.scrollWidth > box.clientWidth + 2) { const l = on.offsetLeft - box.offsetLeft, r = l + on.offsetWidth; if (l < box.scrollLeft || r > box.scrollLeft + box.clientWidth) box.scrollLeft = Math.max(0, l - 24); }
+}
+function shortName(d, P) { const n = d.title.split(':')[0]; return { 'aeg-d-sparc': 'SPARC', 'aeg-d-gc-baumgardt': P ? 'Star clusters' : 'Globular clusters', 'aeg-d-dwarfs': P ? 'Small galaxies' : 'Dwarfs', 'aeg-d-strong-lensing': P ? 'Light-bending' : 'Strong lenses', 'aeg-d-xcop': P ? 'Galaxy clusters' : 'X-COP' }[d.name] || n; }
 
 // ---------- Systematics lens (D-126 rules 2-4) ----------
 let sysCtx = null; // the dataset and property shown, for the controls and the stats panel
@@ -486,10 +538,11 @@ const f2 = (v) => { if (v === null || v === undefined || !isFinite(v)) return '�
 function lensStats(v, P, ENVD) {
   const el = $('lens-stats'); if (!el) return;
   if (v === 'env' && ENVD) {
+    const h1 = P ? 'Each mark moves' : 'Each point moves (median)', h2 = P ? 'The pattern moves' : 'Running median moves at fixed g_bar';
     const rows = D.datasets.map((d, di) => [d, ENVD[di]]).filter(([d]) => !state.hide.includes(d.key));
-    el.innerHTML = `<table class="envtab"><thead><tr><th>${P ? 'Group' : 'Dataset'}</th><th>${P ? 'Each mark moves' : 'Each point moves (median)'}</th><th>${P ? 'The pattern moves' : 'Running median moves at fixed g_bar'}</th></tr></thead><tbody>` +
-      rows.map(([d, e]) => `<tr><td><span class="dot" style="background:var(${COLOR[d.name] || '--muted'})"></span>${d.title.split(':')[0]}</td>` + (e.none ? `<td colspan="2" class="muted">${P ? 'no adjustable assumptions' : 'no adjustable assumptions: no envelope'}</td>` : `<td>${e.span.toFixed(2)} dex</td><td>${e.shift === null ? '–' : e.shift.toFixed(2) + ' dex'}${e.dropped ? ` <span class="muted">(${e.dropped} left out: g ≤ 0 at a range end)</span>` : ''}</td>`) + '</tr>').join('') +
-      `</tbody></table><p class="small muted">${P ? 'In powers of ten on the ratio: 0.30 means a factor of 2. The ranges are the sources’ published ranges, not statistical intervals.' : 'Heights in log (g_obs / g_bar). Ranges: the sources’ published ranges (assumption registry), not statistical intervals; dataset-wide assumptions only.'}</p>`;
+    el.innerHTML = `<table class="envtab env"><thead><tr><th>${P ? 'Dataset' : 'Dataset'}</th><th>${h1}</th><th>${h2}</th></tr></thead><tbody>` +
+      rows.map(([d, e]) => `<tr${e.none ? '' : ` data-envf="${d.key}" tabindex="0" class="envrow${envFocus === d.key ? ' on' : ''}"`}><td><span class="dot" style="background:var(${COLOR[d.name] || '--muted'})"></span>${d.title.split(':')[0]}</td>` + (e.none ? `<td colspan="2" class="muted">${P ? 'no adjustable assumptions' : 'no adjustable assumptions: no envelope'}</td>` : `<td data-h="${h1}">${e.span.toFixed(2)} dex</td><td data-h="${h2}">${e.shift === null ? '–' : e.shift.toFixed(2) + ' dex'}${e.dropped ? ` <span class="muted">(${e.dropped} left out: g ≤ 0 at a range end)</span>` : ''}${e.minIsDef ? ` <span class="muted">${P ? '(the low end is the usual setting, so the dashed line lies on the solid one)' : '(the registered minimum is the default: the dashed median lies on the solid one)'}</span>` : e.maxIsDef ? ` <span class="muted">${P ? '(the high end is the usual setting, so the dotted line lies on the solid one)' : '(the registered maximum is the default: the dotted median lies on the solid one)'}</span>` : ''}</td>`) + '</tr>').join('') +
+      `</tbody></table><p class="small muted">${P ? 'In powers of ten on the ratio: 0.30 means a factor of 2. The ranges are the sources’ published ranges, not statistical intervals. Tap a row to show that group alone.' : 'Heights in log (g_obs / g_bar). Ranges: the sources’ published ranges (assumption registry), not statistical intervals; dataset-wide assumptions only. Numbers use every measurement, whatever the point choice. Select a row to show that dataset alone.'}</p>`;
     el.hidden = false; return;
   }
   if (v === 'sys' && sysCtx) {
@@ -582,6 +635,8 @@ export async function start() {
   D = await loadData();
   computeDataRange();
   document.querySelectorAll('[data-view]').forEach((b) => b.addEventListener('click', () => set({ view: b.dataset.view, zoom: null })));
+  const envPick = (ev) => { const t = ev.target.closest('[data-envf]'); if (!t) return; const k = t.dataset.envf || null; set({ envf: k === envFocus ? null : k, zoom: null }); };
+  for (const id of ['env-chips', 'lens-stats']) { const el = $(id); if (!el) continue; el.addEventListener('click', envPick); el.addEventListener('keydown', (ev) => { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.matches('tr[data-envf]')) { ev.preventDefault(); envPick(ev); } }); }
   const sds = $('sys-ds'), spr = $('sys-prop');
   if (sds) sds.addEventListener('change', () => set({ sysd: sds.value, sysp: null }));
   if (spr) spr.addEventListener('change', () => set({ sysp: spr.value }));
@@ -607,7 +662,8 @@ export async function start() {
     const Pp = PROPS[state.col], pv = Pp ? Pp.get(h.d, r) : null;
     const propLine = Pp ? `<br>${Pp.label.replace(/ \(.*\)$/, '')}: ${pv === null || pv === undefined ? 'not given' : Pp.kind === 'cont' ? Pp.fmt(pv) : pv}` : '';
     const proj = r.r_kind === 'projected', Pl = plain();
-    const extra = propLine + (state.view === 'mass' ? (proj ? `<br>M_E, projected ${sci(massOf(q.g_obs, q.r_kpc))} M☉<br>M_bar(&lt;R_E), projected ${sci(massOf(q.g_bar, q.r_kpc))} M☉` : `<br>M_g,obs(&lt;r) ${sci(massOf(q.g_obs, q.r_kpc))} M☉<br>M_bar(&lt;r) ${sci(massOf(q.g_bar, q.r_kpc))} M☉`) : state.view === 'speed' ? `<br>V_obs ${speedOf(q.g_obs, q.r_kpc).toFixed(1)} km s⁻¹` : '');
+    const es = envSeg(h), envLine = es ? (Pl ? `<br>Across the published ranges: ${(10 ** Math.min(es[1], es[3])).toPrecision(2)} to ${(10 ** Math.max(es[1], es[3])).toPrecision(2)} × the pull from detected matter` : `<br>Across the published ranges: log (g_obs / g_bar) ${f2(es[1])} (all at minimum) to ${f2(es[3])} (all at maximum)`) : '';
+    const extra = envLine + propLine + (state.view === 'mass' ? (proj ? `<br>M_E, projected ${sci(massOf(q.g_obs, q.r_kpc))} M☉<br>M_bar(&lt;R_E), projected ${sci(massOf(q.g_bar, q.r_kpc))} M☉` : `<br>M_g,obs(&lt;r) ${sci(massOf(q.g_obs, q.r_kpc))} M☉<br>M_bar(&lt;r) ${sci(massOf(q.g_bar, q.r_kpc))} M☉`) : state.view === 'speed' ? `<br>V_obs ${speedOf(q.g_obs, q.r_kpc).toFixed(1)} km s⁻¹` : '');
     showTip(tip, box, `<b>${name}</b>${state.pick !== 'all' && r.system_id ? '<br><span class="muted">' + (state.pick === 'outer' ? 'Outermost measured radius' : 'First measured radius ≥ ' + LIGHT_K + ' × half-light radius') + '</span>' : ''}<br>${proj ? LBL.ds[h.d.key][+Pl] : h.d.title.split(':')[0]}${r.r_kpc !== null && r.r_kpc !== undefined ? (proj ? ' · R_E = ' : ' · r = ') + (q.r_kpc < 10 ? q.r_kpc.toFixed(2) : Math.round(q.r_kpc)) + ' kpc' : ''}<br>g_obs ${r.limit === 'upper' ? '< ' : ''}${sci(q.g_obs)} m s⁻²${r.limit === 'upper' ? (plain() ? ' (upper limit)' : ' (upper limit: the source gives only a limit on the dispersion)') : ''}<br>g_bar ${sci(q.g_bar)} m s⁻²${extra}<br>g_obs / g_bar ${(q.g_obs / q.g_bar).toFixed(2)}${proj ? '<br><span class="muted">' + LBL.projTip[+Pl] + '</span>' : ''}${r.flags ? '<br><span style="color:var(--flag)">Flagged: ' + r.flags.replace(/;/g, ', ') + '</span>' : ''}<br><span class="muted">${r.measurement_id}</span>${r.system_id ? (touch ? '<br><span class="muted">Selected</span>' : '<br><span class="muted">Click to select</span>') : ''}`, h.x, h.y);
   };
   fig.addEventListener('mousemove', (ev) => {

@@ -57,7 +57,7 @@ export function envelope(D) {
       const lo = Math.max(med.min[0][0], med.max[0][0]), hi = Math.min(med.min[med.min.length - 1][0], med.max[med.max.length - 1][0]);
       if (hi > lo) { const diffs = []; for (let j = 0; j < 40; j++) { const x = lo + (hi - lo) * j / 39; diffs.push(Math.abs(interp(med.max, x) - interp(med.min, x))); } shift = median(diffs); }
     }
-    return { none: false, seg, med, span: n ? median(spans) : null, shift, dropped, n, step, nmin, ids: dsA.map((a) => a.id) };
+    return { none: false, seg, med, span: n ? median(spans) : null, shift, dropped, n, step, nmin, ids: dsA.map((a) => a.id), minIsDef: dsA.every((a) => a.min === a.default), maxIsDef: dsA.every((a) => a.max === a.default) };
   });
   return envCache;
 }
