@@ -4,6 +4,8 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
 
 ## Unreleased
 
+- **Home page, datasets list:** a seventh entry, "Planned", with a dashed dot and a link to Coverage. It names the kinds still without data, taken from the frozen taxonomy (A0, A1, A2, A7, A8, A10) and the cosmic-epoch gap.
+
 - **Navigation:** the scale strip is in the main navigation, second after the map ("Scale strip"; plain layer "Size strip"). The map links to it under the legend. Before, only the footer and one line on the home page linked to it.
 
 - Interface audit, second part:

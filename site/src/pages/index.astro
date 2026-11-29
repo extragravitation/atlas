@@ -140,6 +140,7 @@ const CONCEPT_DOI = '10.5281/zenodo.23864355';
       <h2 id="sources-h"><L t={`${nWords[0].toUpperCase() + nWords.slice(1)} published datasets`} p="Where the measurements come from" /></h2>
       <ul>
         {dsInfo.map((d) => <li><span class="dot" style={`background:var(--${d.v})`}></span><span><a href={d.href}><L t={d.name_t} p={d.name_p} /></a><br /><span class="small"><L t={`${d.size} · ${d.method_t}`} p={`${d.size} · ${d.method_p}`} /></span></span></li>)}
+        <li class="planned"><span class="dot dot-planned" aria-hidden="true"></span><span><a href={`${base}coverage/`}><L t="Planned" p="Still to come" /></a><br /><span class="small"><L t="Kinds still without data, from the Solar System and wide binaries to galaxy groups and colliding clusters; earlier cosmic times." p="More kinds of object, from pairs of stars to colliding clusters of galaxies, and the universe further back in time." /></span></span></li>
       </ul>
     </section>
   </div>
@@ -171,6 +172,8 @@ const CONCEPT_DOI = '10.5281/zenodo.23864355';
   .legend-front { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--muted); }
   .legend-front li { display: inline-flex; align-items: center; gap: 6px; }
   .hero-side { display: flex; flex-direction: column; gap: 12px; }
+  .sources .dot-planned { background: transparent !important; border: 1.5px dashed var(--muted); }
+  .sources .planned .small { color: var(--muted); }
   .read h2 { margin: 0 0 8px; font-family: 'Inter Tight', var(--sans); font-size: 16px; font-weight: 700; }
   .read ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; line-height: 1.5; }
   .read li { margin-bottom: 10px; }
