@@ -199,13 +199,17 @@ function view() {
   return { base, rg: { x: [x0, x1], y: [y0, y1] }, zoomed: true };
 }
 
+// Lens change: the same measurements glide from their places in the old lens to the new one
+// (about half a second; none if the reader asks for reduced motion). Only positions move.
+let lastLens = null, anim = null;
+const reduceMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 function draw() {
   const box = $('figbox'), fig = $('fig'), W = box.clientWidth, narrow = W < 560, { base, rg, zoomed } = view();
   // In Explore (phone), the chart must fit a fixed height: the plot is scaled down to fit, keeping its aspect.
   const maxH = parseFloat(box.dataset.maxh) || Infinity;
   let L = 58; const R = 14, T = 12, B = 46, aspect = base.equal ? (base.y[1] - base.y[0]) / (base.x[1] - base.x[0]) : 0.62;
   let pw = W - L - R, ph = pw * aspect;
-  if (ph + T + B > maxH) { ph = Math.max(120, maxH - T - B); pw = ph / aspect; L = 58 + Math.max(0, (W - 58 - R - pw) / 2); }
+  if (ph + T + B > maxH) { ph = Math.max(120, maxH - T - B); pw = ph / aspect; const zc = document.body.classList.contains('explore') ? 64 : 0; if (pw > W - 58 - R - zc) { pw = W - 58 - R - zc; ph = pw * aspect; } L = 58 + Math.max(0, (W - 58 - R - zc - pw) / 2); }
   geom = { L, T, pw, ph, rg, base };
   const g = setup(fig, W, Math.round(ph + T + B));
   const P = plain();
@@ -213,7 +217,7 @@ function draw() {
   const v = state.view, n = narrow ? 's' : '';
   const xl = v === 'mass' ? LBL['xm' + n][+P] : RADIAL.includes(v) ? LBL.xr[+P] : (narrow ? LBL.xs[+P] : LBL.x[+P]);
   const yl = v === 'obs' ? (narrow ? LBL.ys[+P] : LBL.y[+P]) : v === 'mass' ? LBL['ym' + n][+P] : v === 'speed' ? LBL['yv' + n][+P] : (narrow ? LBL.yxs[+P] : LBL.yx[+P]);
-  const xs = zoomed ? niceStep(rg.x[1] - rg.x[0]) : 1, ys = zoomed ? niceStep(rg.y[1] - rg.y[0]) : (v === 'obs' || v === 'mass' ? 1 : 0.5);
+  const xs = zoomed ? niceStep(rg.x[1] - rg.x[0]) : (pw < 300 && rg.x[1] - rg.x[0] > 6 ? 2 : 1), ys = zoomed ? niceStep(rg.y[1] - rg.y[0]) : (v === 'obs' || v === 'mass' ? (ph < 260 && rg.y[1] - rg.y[0] > 6 ? 2 : 1) : (ph < 260 ? 1 : 0.5));
   const { X, Y } = axes(g, W, L, T, pw, ph, rg, xl, yl, xs, ys, zoomed ? null : (v === 'obs' || v === 'mass' ? 0 : 1));
   const ink = css('--ink'), alpha = parseFloat(css('--ptAlpha')) || 0.4, moved = anyChange(D.datasets);
   g.save(); g.beginPath(); g.rect(L, T, pw, ph); g.clip();
@@ -226,9 +230,32 @@ function draw() {
   else if (v === 'mass') { const lx = 7.2; g.save(); g.translate(X(lx), Y(lx) + 14); g.rotate(Math.atan2(Y(9) - Y(8), X(9) - X(8))); g.textAlign = 'center'; g.fillText(LBL.zerom[+P], 0, 0); g.restore(); }
   else if (v !== 'speed') { g.textAlign = 'left'; g.fillText(LBL.zero[+P], L + 8, Y(0) + 16); }
   hits = []; let nNeg = 0, nOpen = 0, nOpenX = 0;
-  const pos = (q) => { const p = dataXY(v, q); return p ? [X(p[0]), Y(p[1])] : null; };
+  if (lastLens && lastLens.v !== v && !reduceMotion()) anim = { from: lastLens, t0: performance.now() };
+  lastLens = { v, L, T, pw, ph, rg: { x: [...rg.x], y: [...rg.y] } };
+  let k = 1;
+  if (anim) { k = Math.min(1, (performance.now() - anim.t0) / 520); if (k >= 1) anim = null; else requestAnimationFrame(draw); }
+  const ease = k < 1 ? 1 - Math.pow(1 - k, 3) : 1, from = anim && anim.from;
+  const pos = (q) => {
+    const p = dataXY(v, q); if (!p) return null;
+    const xy = [X(p[0]), Y(p[1])];
+    if (!from) return xy;
+    const o = dataXY(from.v, q); if (!o) return xy;
+    const ox = from.L + (o[0] - from.rg.x[0]) / (from.rg.x[1] - from.rg.x[0]) * from.pw, oy = from.T + from.ph - (o[1] - from.rg.y[0]) / (from.rg.y[1] - from.rg.y[0]) * from.ph;
+    return [ox + (xy[0] - ox) * ease, oy + (xy[1] - oy) * ease];
+  };
   let nOut = 0;
   const posDef = (r) => pos(r);
+  // While an assumption slider is being dragged: every changed point's place at the sources'
+  // defaults, faint, so the reader sees exactly what moves and by how much.
+  if (moved && document.body.dataset.sliding) {
+    g.fillStyle = css('--muted'); g.globalAlpha = 0.28;
+    D.datasets.forEach((d, di) => {
+      if (state.hide.includes(d.key) || (RADIAL.includes(v) && !d.systems)) return;
+      const only = picked && picked[di];
+      d.rows.forEach((r, i) => { if (only && !only.has(i)) return; if (cache[di][i] === r) return; const xy = posDef(r); if (xy) { g.beginPath(); g.arc(xy[0], xy[1], 1.6, 0, 6.2832); g.fill(); } });
+    });
+    g.globalAlpha = 1;
+  }
   D.datasets.forEach((d, di) => {
     if (state.hide.includes(d.key)) return;
     const pop = !d.systems;
@@ -415,6 +442,7 @@ function card() {
 function render() { compute(); computePick(); prepareCats(); draw(); legend(); colorKey(); card(); syncControls(); }
 function syncControls() {
   document.querySelectorAll('[data-view]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === state.view)));
+  document.querySelectorAll('[data-lens-one]').forEach((p) => { p.hidden = p.dataset.lensOne !== state.view; });
   document.querySelectorAll('[data-marks]').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.marks === state.marks)); b.disabled = state.pick !== 'all'; });
   document.querySelectorAll('[data-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.pick === state.pick)));
   $('colsel').value = state.col in PROPS || state.col === 'channel' ? state.col : 'dataset';
@@ -462,15 +490,35 @@ export async function start() {
     tipFor(h, false);
   });
   fig.addEventListener('mouseleave', () => { hover = null; tip.hidden = true; draw(); });
+  // Touch: no floating tooltip over the chart. On the phone page a bar pinned to the bottom of the
+  // screen names what was tapped, with a link to its page; in Explore the Selected tab shows it.
+  const peek = $('peek'), inExplore = () => document.body.classList.contains('explore');
+  const showPeek = (h) => {
+    if (!peek) return;
+    if (!h) { peek.hidden = true; return; }
+    const r = h.r, q = h.q, Pl = plain(), proj = r.r_kind === 'projected';
+    $('peek-name').textContent = r.system_id ? h.d.sysById[r.system_id].name_in_source : (LBL.bin + (r.x_kids1000_rar_sample ? ' · ' + r.x_kids1000_rar_sample.replace(/_/g, ' ') : ''));
+    const rr = q.r_kpc !== null && q.r_kpc !== undefined ? ((proj ? ' · R_E = ' : ' · r = ') + (q.r_kpc < 10 ? q.r_kpc.toFixed(2) : Math.round(q.r_kpc)) + ' kpc') : '';
+    const ratio = (q.g_obs / q.g_bar).toFixed(2);
+    $('peek-meta').textContent = (proj ? LBL.ds[h.d.key][+Pl] : h.d.title.split(':')[0]) + rr + ' · ' + (Pl ? `observed pull ${ratio} × the pull from detected matter` : `g_obs / g_bar ${r.limit === 'upper' ? '< ' : ''}${ratio}`);
+    const link = $('peek-open'); link.hidden = !r.system_id; if (r.system_id) link.href = BASE + 'systems/' + r.system_id + '/';
+    peek.hidden = false;
+  };
+  if (peek) $('peek-close').addEventListener('click', () => { peek.hidden = true; set({ sel: null }); });
+  onChange(() => { if (peek && !state.sel && !peek.dataset.bin) peek.hidden = true; });
   fig.addEventListener('click', (ev) => {
     if (suppressClick) { suppressClick = false; return; }
     const h = nearest(ev), touch = fromTouch();
-    if (touch) { hover = h; if (h) tipFor(h, !!h.r.system_id); else tip.hidden = true; }
+    if (touch) {
+      hover = h; tip.hidden = true;
+      if (inExplore()) { if (h && !h.r.system_id) tipFor(h, false); }
+      else { if (peek) peek.dataset.bin = h && !h.r.system_id ? '1' : ''; showPeek(h); }
+    }
     if (h && h.r.system_id) set({ sel: h.r.system_id }); else if (touch) draw();
   });
   wireSliders();
   onChange(render);
-  window.addEventListener('atlas-theme', render); window.addEventListener('atlas-layer', render);
+  window.addEventListener('atlas-theme', render); window.addEventListener('atlas-layer', render); window.addEventListener('atlas-sliding', render);
   new ResizeObserver(() => render()).observe(box);
   render();
 }

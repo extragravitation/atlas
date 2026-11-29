@@ -76,24 +76,13 @@ const labels = {
   ds, weight, flagged: [`Thin ring around a mark: flagged. ${flagged} measurements with a reproduction mismatch or the source’s own quality caveat (see Known issues)`, `Thin ring around a mark: a measurement with a known issue (${flagged}; see Known issues)`], bin: 'Stacked lensing bin',
 };
 const sliders = atlas.datasets.flatMap((d) => d.assumptions.filter((a) => a.adjustable && a.status === 'confirmed' && a.scope === 'dataset').map((a) => ({ a, dataset: d.key })));
+const sliderGroups = atlas.datasets.map((d) => ({ t: datasetLabel(d.name).t, p: datasetLabel(d.name).p, items: sliders.filter((x) => x.dataset === d.key) })).filter((gp) => gp.items.length);
 const total = atlas.datasets.reduce((s, d) => s + d.measurements.rows.filter((r) => r.plotted !== 'false').length, 0);
 const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][atlas.datasets.length] || String(atlas.datasets.length);
 ---
 <Base title="Map" active="map" figures={true}>
   <div class="layout">
     <aside class="rail" aria-label="Display, filters and assumptions">
-      <div data-tab="lens">
-        <p class="cap"><L t="Lens" p="View" /></p>
-        <div class="seg" role="group" aria-label="Lens">
-          <button class="btn" data-view="obs" aria-pressed="true"><L t="Acceleration" p="Pull" /></button>
-          <button class="btn" data-view="ratio" aria-pressed="false"><L t="Ratio" p="Ratio" /></button>
-          <button class="btn" data-view="mass" aria-pressed="false">Mass</button>
-          <button class="btn" data-view="rad" aria-pressed="false"><L t="Scale" p="Distance" /></button>
-          <button class="btn" data-view="speed" aria-pressed="false">Speed</button>
-          <button class="btn" disabled aria-disabled="true" title="Needs the observables recorded under data standard 2.0 (D-029)"><L t="Surface density" p="Density" /></button>
-        </div>
-        <p class="small" style="margin-top:6px"><L t="Same data, different framings (D-030). Surface density needs the recorded observables of data standard 2.0 and arrives with the next packages." p="The same measurements seen in different ways. One more view arrives with the next datasets." /></p>
-      </div>
       <div data-tab="points">
         <p class="cap"><L t="Points" p="Marks" /></p>
         <div class="seg" role="group" aria-label="Points per system">
@@ -142,7 +131,7 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
         <p class="cap"><L t="Assumptions · whole datasets" p="Assumptions you can change" /></p>
         <p class="small"><L t="One value for every system in the dataset, as the sources adopt it. Distance and inclination are set per galaxy, on each galaxy’s own page." p="Each slider changes one assumption for every system in a dataset. Distance and tilt are set one galaxy at a time, on its own page." /></p>
         <div style="display:flex;flex-direction:column;gap:12px;margin-top:10px">
-          {sliders.map(({ a, dataset }) => <Slider a={a} dataset={dataset} />)}
+          {sliderGroups.map((gp) => <details class="slgroup" open><summary><span><L t={gp.t} p={gp.p} /></span><span class="slcount"></span></summary><div class="slgroup-body">{gp.items.map(({ a, dataset }) => <Slider a={a} dataset={dataset} />)}</div></details>)}
           <label class="check"><input type="checkbox" id="arrows" checked /><span><L t="Movement arrows" p="Show where points move" /></span></label>
         </div>
       </div>
@@ -153,9 +142,24 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
       <h1><L t="Observed gravity compared with Newtonian gravity on detected matter" p="How much pull we see, compared with what the detected matter should give" /></h1>
       <div class="showing" id="showing">
         <p class="showing-text"><b><L t="Showing:" p="Showing:" /></b> <span id="showing-text"></span></p>
-        <button type="button" class="btn primary showing-change" id="explore-open" aria-label="Change what the chart shows">Change ▸</button>
+        <button type="button" class="btn primary showing-change" id="explore-open" aria-label="Open all chart settings beside the chart"><L t="More settings" p="More settings" />&nbsp;▸</button>
       </div>
       <figure>
+        <div class="lensbar" id="lensbar">
+          <div class="lenstabs" role="group" aria-label="Lens">
+            <button class="btn" data-view="obs" aria-pressed="true"><L t="Acceleration" p="Pull" /></button>
+            <button class="btn" data-view="ratio" aria-pressed="false"><L t="Ratio" p="Ratio" /></button>
+            <button class="btn" data-view="mass" aria-pressed="false">Mass</button>
+            <button class="btn" data-view="rad" aria-pressed="false"><L t="Scale" p="Distance" /></button>
+            <button class="btn" data-view="speed" aria-pressed="false">Speed</button>
+          </div>
+          <p class="lensone" data-lens-one="obs"><L t="g_obs against g_bar, measurement by measurement. On the dashed line they are equal; above it, g_obs is larger." p="Each mark is the pull we see (up) against the pull the detected matter should give (across). On the dashed line they match." /></p>
+          <p class="lensone" data-lens-one="ratio" hidden><L t="log (g_obs / g_bar) against g_bar. Zero means they are equal; 1 means g_obs is ten times g_bar." p="How many times stronger the pull we see is than the pull from detected matter. Zero means they match; 1 means ten times." /></p>
+          <p class="lensone" data-lens-one="mass" hidden><L t="The mass implied by g_obs against the detected baryonic mass, both inside the same radius (M = g r² / G)." p="The mass the observed pull needs, against the mass we detect, both inside the same distance from the centre." /></p>
+          <p class="lensone" data-lens-one="rad" hidden><L t="log (g_obs / g_bar) against radius r in kpc: where in each system the discrepancy appears." p="How many times stronger the pull we see is, against distance from the centre." /></p>
+          <p class="lensone" data-lens-one="speed" hidden><L t="The circular speed implied by g_obs, √(g_obs r), against radius r." p="How fast something would have to orbit to feel the pull we see, against distance from the centre." /></p>
+          <details class="lensmore" id="lensmore"><summary><L t="More about this lens" p="More about this view" /></summary><div class="lensmore-body"><p class="hint" id="lens-note"></p><p class="small"><L t="Same data, different framings (D-030). A surface-density lens needs the recorded observables of data standard 2.0 and arrives with the next packages." p="The same measurements seen in different ways. One more view arrives with the next datasets." /></p></div></details>
+        </div>
         <div class="figbox" id="figbox">
           <div class="zoombar" role="group" aria-label="Zoom">
             <button type="button" class="btn zb" id="zoom-in" aria-label="Zoom in">+</button>
@@ -169,7 +173,6 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
         <figcaption><b>Figure.</b> <L t="Each mark is one packaged measurement; the legend gives each mark one meaning. Dashed line, where shown: g_obs = g_bar, Newtonian gravity on detected matter accounts for the observed acceleration. A thin ring around a mark: a flagged measurement. A ring with a centre dot: a strong lens, projected value at R_E (D-064). No fitted relation is drawn (D-026)." p="Each mark is one measurement. On the dashed line, Newton’s gravity from the detected matter matches all of the pull. A thin ring around a mark means it has a known issue. A ring with a dot in the middle is a galaxy that bends light, measured inside its ring of images." /> <span id="caption-state"></span></figcaption>
       </figure>
       <p class="hint" id="pick-note" hidden></p>
-      <p class="hint" id="lens-note"></p>
       <ul class="legend" id="legend" aria-label="Legend: select a type to show only it"></ul>
       <div id="colkey" class="hint" hidden></div>
       <details class="more hint" data-more><summary><span class="touch-only"><L t="Zoom: pinch or drag a box · Reset to see everything" p="Pinch or drag a box to zoom · Reset to see everything" /></span><span class="mouse-only"><L t="Zoom: wheel or drag a box · Pan: middle button · double-click resets" p="Scroll or drag a box to zoom · double-click to see everything" /></span></summary><L t="Zoom: drag a box over the chart, scroll the wheel over the chart (forward to zoom in, back to zoom out), or pinch on a touch screen; double-click or Reset to see everything. Pan: hold the middle mouse button and drag, or switch on Pan and drag. With the chart focused, + and − zoom, the arrow keys move, P toggles Pan, 0 resets. Zooming changes only the window, never the data." p="To zoom, scroll over the chart, drag a box over it, or pinch with two fingers. To move around, press Pan and drag, or hold down the mouse wheel and drag. Double-click or press Reset to see everything again." /></details>
@@ -194,14 +197,19 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
       </div>
     </aside>
   </div>
+  <div class="peek" id="peek" hidden role="status" aria-live="polite">
+    <div class="peek-text"><b id="peek-name"></b><span id="peek-meta"></span></div>
+    <a class="btn primary" id="peek-open" href="#"><L t="Open page" p="Open its page" /></a>
+    <button type="button" class="btn" id="peek-close" aria-label="Close">✕</button>
+  </div>
   <div class="xbar" id="xbar" hidden>
-    <button type="button" class="btn" id="explore-close" aria-label="Close Explore">✕</button>
-    <p class="msum" id="msum" aria-live="polite"></p>
+    <div class="xtitle"><b><L t="Chart settings" p="Chart settings" /></b><p class="msum" id="msum" aria-live="polite"></p></div>
+    <button type="button" class="btn primary xdone" id="explore-close" aria-label="Done: close chart settings">Done</button>
   </div>
   <div class="msheet" id="msheet" hidden>
+    <div class="mhandle" id="mhandle" aria-hidden="true"><span></span></div>
     <div class="mtabs" role="tablist" aria-label="Chart controls">
-      <button role="tab" type="button" data-mtab="lens" aria-selected="true"><L t="Lens" p="View" /></button>
-      <button role="tab" type="button" data-mtab="points"><L t="Points" p="Marks" /></button>
+      <button role="tab" type="button" data-mtab="points" aria-selected="true"><L t="Points" p="Marks" /></button>
       <button role="tab" type="button" data-mtab="data">Data</button>
       <button role="tab" type="button" data-mtab="marks"><L t="Marks" p="Show as" /></button>
       <button role="tab" type="button" data-mtab="colours">Colours</button>

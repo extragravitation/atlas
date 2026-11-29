@@ -4,6 +4,19 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
 
 ## Unreleased
 
+- Map interface (A1, B3, B4; JvH 2026-11-29):
+  - **Lens tabs:** moved from the side rail to directly above the chart, on desktop and phone (in Explore, above the chart instead of a tab). Each lens has a one-line description in both layers; the full text is under "More about this lens" (an ⓘ in Explore). The greyed-out surface-density button is removed; its note is in the full text.
+  - **Lens changes:** points glide to their new places, about 0.5 s, unless the reader asks for reduced motion.
+  - **Sliders:** grouped by dataset, with a count of changed sliders. Each slider shows a one-line purpose (both layers), its range ends, a default tick and a "Reset to default" button once moved. Range wording, notes and sources are under "Range, sources and notes".
+  - **While a slider is dragged:** every moved point's place at the sources' defaults is shown faintly.
+  - **"Change ▸" is now "More settings ▸":** it opens Explore, with every setting beside the chart.
+  - **Interface audit fixes (phones):**
+    - A tap on a point shows a bar pinned to the bottom of the screen with the system's name, its ratio and "Open page". Before, the floating tooltip covered about 40% of the chart and the selected-system card was 3,400 px further down the page.
+    - Touch targets are at least 44 px.
+    - In Explore the zoom buttons sit beside the plot, so the chart is 30% taller, and axis ticks thin out when the plot is narrow, so labels no longer collide.
+  - **Leaving Explore on a phone:** a "Chart settings" title, a Done button at the top right, swipe the panel's handle or tab row down, Back, or Esc.
+  - No value, range or method changes.
+
 - Map, phones: tapping a point now selects its system on the first tap. On iOS Safari the hover tooltip shown by the tap's emulated mouse movement made Safari treat the tap as a hover and drop the click, so the card stayed at "None selected". Touch taps now skip the hover path; the tap selects and shows the tooltip ("Selected").
 
 - Audit plan v4 (D-125): `docs/audit/AUDIT_PLAN_v4.md`, frozen with `sample_v4.py`, `choose_pages_v4.py` and `compare_v4.py` (`data/frozen/audit-plan-v4.json`). It is plan v3 with only the declared changes: the trigger and seed, a fresh key prefix, inputs compared within a relative 10⁻⁶, the methods pages in Part B, and packet completeness checked before any reader starts.
