@@ -427,3 +427,23 @@ h1.maptitle { font-size: clamp(22px, 1.4vw + 14px, 32px); line-height: 1.15; mar
   header.site .seg .btn { padding: 0 9px; }
   header.site .brand { font-size: 18px; }
 }
+
+/* D-126 lenses: the systematics controls and the numbers under the chart. */
+.sysctl { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 8px 0 2px; }
+.sysctl[hidden] { display: none; }
+.sysctl label { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.sysctl .sel { max-width: 62vw; }
+.lensstats { margin: 10px 0 4px; font-size: 13.5px; }
+.lensstats[hidden] { display: none; }
+.lensstats p { margin: 0 0 6px; }
+.envtab { border-collapse: collapse; width: 100%; max-width: 720px; font-variant-numeric: tabular-nums; margin-bottom: 6px; }
+.envtab th, .envtab td { text-align: left; padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.envtab th { font-size: 12px; font-weight: 600; color: var(--muted); }
+.envtab .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 7px; vertical-align: middle; }
+body[data-lens=sys] .zoombar { display: none; }
+body.explore .sysctl { margin: 4px 0 0; }
+body.explore .sysctl label > span { display: none; }
+figcaption .cap-sys, figcaption .cap-env { display: none; }
+body[data-lens=sys] figcaption .cap-sys { display: inline; }
+body[data-lens=sys] figcaption .cap-main { display: none; }
+body[data-lens=env] figcaption .cap-env { display: inline; }

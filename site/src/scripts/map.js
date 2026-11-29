@@ -6,6 +6,7 @@ import { state, set, onChange } from './state.js';
 import { css, plain } from './ui.js';
 import { setup, axes, sci, showTip, niceStep, cmap } from './draw.js';
 import { wireSliders } from './sliders.js';
+import { envelope, ENV_PARAMS, sysDatasets, sysProps, sysStats, SYS } from './lenses.js';
 
 const BASE = document.documentElement.dataset.base || '/';
 const $ = (id) => document.getElementById(id);
@@ -162,6 +163,7 @@ let dataRange = null;
 function computeDataRange() {
   dataRange = {};
   for (const v of VIEWS) {
+    if (v === 'sys') continue;
     let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
     D.datasets.forEach((d) => { if (RADIAL.includes(v) && !d.systems) return; d.rows.forEach((r) => { const p = dataXY(v, r); if (!p) return; x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); }); });
     dataRange[v] = { x: [x0, x1], y: [y0, y1] };
@@ -177,12 +179,12 @@ function ranges() {
 }
 function baseRanges() {
   if (state.view === 'obs') return { x: [-15, -7.5], y: [-13.5, -7.5], equal: true };
-  if (state.view === 'ratio') return { x: [-15, -7.5], y: [-0.5, 2.0] };
+  if (state.view === 'ratio' || state.view === 'env') return { x: [-15, -7.5], y: [-0.5, 2.0] };
   if (state.view === 'mass') return { x: [5, 15.5], y: [5, 15.5], equal: true };
   if (state.view === 'speed') return { x: [-1.2, 3.5], y: [0.5, 3.5] };
   return { x: [-1.2, 3.5], y: [-0.5, 2.0] };
 }
-const VIEWS = ['obs', 'ratio', 'mass', 'rad', 'speed'];
+const VIEWS = ['obs', 'ratio', 'mass', 'rad', 'speed', 'env', 'sys'];
 
 // Zoom (reader's choice, kept in the address as z=x0,x1,y0,y1): the plotted window only; it never
 // changes which measurements exist or their values.
@@ -207,7 +209,7 @@ function draw() {
   const box = $('figbox'), fig = $('fig'), W = box.clientWidth, narrow = W < 560, { base, rg, zoomed } = view();
   // In Explore (phone), the chart must fit a fixed height: the plot is scaled down to fit, keeping its aspect.
   const maxH = parseFloat(box.dataset.maxh) || Infinity;
-  let L = 58; const R = 14, T = 12, B = 46, aspect = base.equal ? (base.y[1] - base.y[0]) / (base.x[1] - base.x[0]) : 0.62;
+  let L = 58; const R = 14, T = 12, B = state.view === 'sys' ? 66 : 46, aspect = base.equal ? (base.y[1] - base.y[0]) / (base.x[1] - base.x[0]) : 0.62;
   let pw = W - L - R, ph = pw * aspect;
   if (ph + T + B > maxH) { ph = Math.max(120, maxH - T - B); pw = ph / aspect; const zc = document.body.classList.contains('explore') ? 64 : 0; if (pw > W - 58 - R - zc) { pw = W - 58 - R - zc; ph = pw * aspect; } L = 58 + Math.max(0, (W - 58 - R - zc - pw) / 2); }
   geom = { L, T, pw, ph, rg, base };
@@ -215,6 +217,8 @@ function draw() {
   const P = plain();
   if (!VIEWS.includes(state.view)) state.view = 'obs';
   const v = state.view, n = narrow ? 's' : '';
+  document.body.dataset.lens = v;
+  if (v === 'sys') { drawSys(g, W, L, T, pw, ph, narrow, P); return; }
   const xl = v === 'mass' ? LBL['xm' + n][+P] : RADIAL.includes(v) ? LBL.xr[+P] : (narrow ? LBL.xs[+P] : LBL.x[+P]);
   const yl = v === 'obs' ? (narrow ? LBL.ys[+P] : LBL.y[+P]) : v === 'mass' ? LBL['ym' + n][+P] : v === 'speed' ? LBL['yv' + n][+P] : (narrow ? LBL.yxs[+P] : LBL.yx[+P]);
   const xs = zoomed ? niceStep(rg.x[1] - rg.x[0]) : (pw < 300 && rg.x[1] - rg.x[0] > 6 ? 2 : 1), ys = zoomed ? niceStep(rg.y[1] - rg.y[0]) : (v === 'obs' || v === 'mass' ? (ph < 260 && rg.y[1] - rg.y[0] > 6 ? 2 : 1) : (ph < 260 ? 1 : 0.5));
@@ -255,6 +259,18 @@ function draw() {
       d.rows.forEach((r, i) => { if (only && !only.has(i)) return; if (cache[di][i] === r) return; const xy = posDef(r); if (xy) { g.beginPath(); g.arc(xy[0], xy[1], 1.6, 0, 6.2832); g.fill(); } });
     });
     g.globalAlpha = 1;
+  }
+  // Assumption envelope (D-126 rule 1): each measurement's line from all dataset-wide assumptions at
+  // their registered minimum to all at their maximum, drawn under the points.
+  const ENVD = v === 'env' ? envelope(D) : null;
+  if (ENVD) {
+    g.lineWidth = 0.7;
+    D.datasets.forEach((d, di) => {
+      const e = ENVD[di]; if (state.hide.includes(d.key) || e.none) return;
+      const only = picked && picked[di]; g.strokeStyle = colorFor(d, d.rows[0]); g.globalAlpha = 0.22; g.beginPath();
+      e.seg.forEach((sg, i) => { if (!sg || (only && !only.has(i))) return; g.moveTo(X(sg[0]), Y(sg[1])); g.lineTo(X(sg[2]), Y(sg[3])); });
+      g.stroke(); g.globalAlpha = 1;
+    });
   }
   D.datasets.forEach((d, di) => {
     if (state.hide.includes(d.key)) return;
@@ -342,6 +358,19 @@ function draw() {
       if (x >= L && x <= L + pw && y >= T && y <= T + ph) hits.push({ x, y, d, r, q });
     });
   });
+  if (ENVD) {
+    // The three running medians per dataset: sources' defaults (solid), all at minimum (dashed), all at maximum (dotted).
+    D.datasets.forEach((d, di) => {
+      const e = ENVD[di]; if (state.hide.includes(d.key) || e.none) return;
+      const c = colorFor(d, d.rows[0]);
+      for (const [k, dash, w] of [['def', [], 2.4], ['min', [7, 4], 1.8], ['max', [2, 3], 2]]) {
+        const m = e.med[k]; if (m.length < 2) continue;
+        g.setLineDash(dash); g.lineWidth = w + 2; g.strokeStyle = css('--bg'); g.globalAlpha = 0.85; g.beginPath(); m.forEach(([x, y], j) => (j ? g.lineTo(X(x), Y(y)) : g.moveTo(X(x), Y(y)))); g.stroke();
+        g.lineWidth = w; g.strokeStyle = c; g.globalAlpha = 1; g.beginPath(); m.forEach(([x, y], j) => (j ? g.lineTo(X(x), Y(y)) : g.moveTo(X(x), Y(y)))); g.stroke();
+      }
+      g.setLineDash([]);
+    });
+  }
   // selected system as a highlighted track
   const sel = state.sel && D.datasets.find((d) => d.sysById && d.sysById[state.sel]);
   if (sel) {
@@ -379,7 +408,99 @@ function draw() {
     pn.innerHTML = t.replace('{n}', pickStats.shown).replace('{N}', pickStats.systems) + left; pn.hidden = false;
   } else pn.hidden = true;
   const projShown = D.datasets.some((d) => !state.hide.includes(d.key) && d.rows.some((r) => r.r_kind === 'projected'));
+  lensStats(v, P, ENVD);
   $('lens-note').innerHTML = LBL.lens[v][+P] + (RADIAL.includes(v) && D.datasets.some((d) => !d.systems && !state.hide.includes(d.key)) ? ' ' + LBL.noRadius[+P] : '') + (projShown ? ' ' + LBL.projected[v][+P] + ' ' + LBL.lensCut[+P] : '');
+}
+
+// ---------- Systematics lens (D-126 rules 2-4) ----------
+let sysCtx = null; // the dataset and property shown, for the controls and the stats panel
+function sysChoice() {
+  const list = sysDatasets(D); if (!list.length) return null;
+  const d = list.find((x) => x.key === state.sysd) || list[0], props = sysProps(d);
+  const p = props.find((x) => x.key === state.sysp) || props[0];
+  return { list, d, props, p };
+}
+function hashJitter(id) { let h = 2166136261; for (let i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 16; h = Math.imul(h, 0x85ebca6b); h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35); h ^= h >>> 16; return ((h >>> 0) / 4294967296 - 0.5) * 0.36; }
+function drawSys(g, W, L, T, pw, ph, narrow, P) {
+  hits = []; sysCtx = sysChoice();
+  const ctl = $('sysctl'); if (ctl) ctl.hidden = !sysCtx;
+  if (!sysCtx) { geom = null; return; }
+  const { d, p } = sysCtx, st = sysStats(d, p), c = colorFor(d, d.rows[0]);
+  syncSysControls();
+  const ys = st.pts.map((q) => q.y), ylo = Math.min(-1, Math.floor((Math.min(...ys) - 0.05) * 10) / 10), yhi = Math.max(0.6, Math.ceil((Math.max(...ys) + 0.05) * 10) / 10);
+  let rg, xfmt = null, xstep;
+  if (st.kind === 'num') {
+    const xs = st.pts.map((q) => q.px), a = Math.min(...xs), b = Math.max(...xs), pad = (b - a) * 0.05 || 0.5;
+    rg = { x: [a - pad, b + pad], y: [ylo, yhi] }; xstep = niceStep(rg.x[1] - rg.x[0]);
+    if (p.log) { xstep = Math.max(xstep, 0.5); xfmt = (v) => { const t = Math.pow(10, v); return t >= 1e4 || t < 1e-2 ? sci(t) : String(+t.toPrecision(2)); }; }
+  } else { rg = { x: [-0.6, st.groups.length - 0.4], y: [ylo, yhi] }; xstep = 1; xfmt = () => ''; }
+  geom = { L, T, pw, ph, rg, base: rg, sys: true };
+  const xl = (P ? p.p : p.t) + (p.log ? (P ? ' (spaced by powers of ten)' : ' (log scale)') : '');
+  const { X, Y } = axes(g, W, L, T, pw, ph, rg, st.kind === 'num' ? xl : '', narrow ? LBL.ysys[+P].replace(' (dex)', '') : LBL.ysys[+P], xstep, 0.2, 1, xfmt);
+  if (st.kind === 'cat') {
+    g.font = (narrow ? '11px ' : '12px ') + css('--sans'); g.fillStyle = css('--muted'); g.textAlign = 'center';
+    st.groups.forEach((gr, i) => { g.fillText(gr.key.length > 18 && narrow ? gr.key.slice(0, 16) + '…' : gr.key, X(i), T + ph + 16); g.fillText(`${gr.n}`, X(i), T + ph + 30); });
+    g.font = (W < 560 ? '12px ' : '14px ') + css('--sans'); g.fillStyle = css('--ink'); g.fillText(P ? p.p : p.t, L + pw / 2, T + ph + 48);
+  }
+  const ink = css('--ink');
+  g.save(); g.beginPath(); g.rect(L, T, pw, ph); g.clip();
+  g.setLineDash([6, 4]); g.strokeStyle = ink; g.lineWidth = 1.1; g.beginPath(); g.moveTo(L, Y(0)); g.lineTo(L + pw, Y(0)); g.stroke(); g.setLineDash([]);
+  // Systems: one mark each, same style whatever the property shows (D-126 rule 4).
+  for (const q of st.pts) {
+    const x = st.kind === 'num' ? X(q.px) : X(q.gi + hashJitter(q.s.system_id)), y = Y(q.y);
+    g.fillStyle = c; g.globalAlpha = 0.7; g.beginPath(); g.arc(x, y, narrow ? 2.6 : 3, 0, 6.2832); g.fill(); g.globalAlpha = 1;
+    const r = d.rows[q.s.rows[0]];
+    hits.push({ x, y, d, r, q: r, sysv: q });
+  }
+  // Bin or group medians with their 95% intervals; open marker where a group has under 5 systems.
+  const mark = (x, med, ci) => {
+    g.strokeStyle = ink; g.lineWidth = 1.6;
+    if (ci) { g.beginPath(); g.moveTo(x, Y(ci[0])); g.lineTo(x, Y(ci[1])); g.moveTo(x - 4, Y(ci[0])); g.lineTo(x + 4, Y(ci[0])); g.moveTo(x - 4, Y(ci[1])); g.lineTo(x + 4, Y(ci[1])); g.stroke(); }
+    g.fillStyle = ci ? ink : css('--bg'); g.beginPath(); g.arc(x, Y(med), 5, 0, 6.2832); g.fill(); g.stroke();
+  };
+  if (st.kind === 'num') st.bins.forEach((b) => mark(X(b.x), b.med, b.ci));
+  else st.groups.forEach((gr, i) => mark(X(i), gr.med, gr.ci));
+  const sel = state.sel && hits.find((h) => h.r.system_id === state.sel);
+  if (sel) { g.strokeStyle = css('--sel'); g.lineWidth = 2; g.beginPath(); g.arc(sel.x, sel.y, 7, 0, 6.2832); g.stroke(); g.font = '600 13px ' + css('--sans'); g.fillStyle = css('--sel'); g.textAlign = 'left'; g.fillText(d.sysById[state.sel].name_in_source, sel.x + 10, sel.y + 4); }
+  if (hover) { g.strokeStyle = ink; g.lineWidth = 1.5; g.beginPath(); g.arc(hover.x, hover.y, 6, 0, 6.2832); g.stroke(); }
+  g.restore();
+  $('zoom-reset').disabled = true; $('zoom-out').disabled = true; $('zoom-state').textContent = ''; $('neg-note').textContent = '';
+  $('fig').setAttribute('aria-label', LBL.aria_sys[+P] + ': ' + (P ? p.p : p.t) + ', ' + d.title.split(':')[0]);
+  $('pick-note').hidden = true;
+  $('caption-state').textContent = '';
+  lensStats('sys', P, null);
+  $('lens-note').innerHTML = LBL.lens.sys[+P];
+}
+function syncSysControls() {
+  const ds = $('sys-ds'), pr = $('sys-prop'); if (!ds || !sysCtx) return;
+  const want = sysCtx.list.map((d) => d.key).join('|');
+  if (ds.dataset.keys !== want) { ds.innerHTML = sysCtx.list.map((d) => `<option value="${d.key}">${d.title.split(':')[0]}</option>`).join(''); ds.dataset.keys = want; }
+  ds.value = sysCtx.d.key;
+  const P = plain(), pk = sysCtx.d.key + (P ? ':p' : ':t');
+  if (pr.dataset.keys !== pk) { pr.innerHTML = sysCtx.props.map((p) => `<option value="${p.key}">${P ? p.p : p.t}</option>`).join(''); pr.dataset.keys = pk; }
+  pr.value = sysCtx.p.key;
+}
+
+// The numbers under the chart for the two D-126 lenses; hidden for the others.
+const f2 = (v) => (v === null || v === undefined || !isFinite(v) ? '–' : (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(2));
+function lensStats(v, P, ENVD) {
+  const el = $('lens-stats'); if (!el) return;
+  if (v === 'env' && ENVD) {
+    const rows = D.datasets.map((d, di) => [d, ENVD[di]]).filter(([d]) => !state.hide.includes(d.key));
+    el.innerHTML = `<table class="envtab"><thead><tr><th>${P ? 'Group' : 'Dataset'}</th><th>${P ? 'Each mark moves' : 'Each point moves (median)'}</th><th>${P ? 'The pattern moves' : 'Running median moves at fixed g_bar'}</th></tr></thead><tbody>` +
+      rows.map(([d, e]) => `<tr><td><span class="dot" style="background:var(${COLOR[d.name] || '--muted'})"></span>${d.title.split(':')[0]}</td>` + (e.none ? `<td colspan="2" class="muted">${P ? 'no adjustable assumptions' : 'no adjustable assumptions: no envelope'}</td>` : `<td>${e.span.toFixed(2)} dex</td><td>${e.shift === null ? '–' : e.shift.toFixed(2) + ' dex'}${e.dropped ? ` <span class="muted">(${e.dropped} left out: g ≤ 0 at a range end)</span>` : ''}</td>`) + '</tr>').join('') +
+      `</tbody></table><p class="small muted">${P ? 'In powers of ten on the ratio: 0.30 means a factor of 2. The ranges are the sources’ published ranges, not statistical intervals.' : 'Heights in log (g_obs / g_bar). Ranges: the sources’ published ranges (assumption registry), not statistical intervals; dataset-wide assumptions only.'}</p>`;
+    el.hidden = false; return;
+  }
+  if (v === 'sys' && sysCtx) {
+    const { d, p, props } = sysCtx, st = sysStats(d, p), k = props.length, chance = Math.round((1 - Math.pow(0.95, k)) * 100);
+    let body;
+    if (st.kind === 'num') body = `${P ? 'Rank correlation' : 'Spearman rank correlation'} ρ = ${f2(st.rho)} <span class="muted">(95%: ${f2(st.rci[0])} to ${f2(st.rci[1])})</span> · ${st.n} ${P ? 'objects' : 'systems'}`;
+    else body = `<table class="envtab"><thead><tr><th>${P ? 'Group' : 'Group'}</th><th>n</th><th>${P ? 'Middle value' : 'Median offset'}</th><th>${P ? 'Difference from' : 'Difference from'} ${st.ref}</th></tr></thead><tbody>` + st.groups.map((gr) => `<tr><td>${gr.key}</td><td>${gr.n}</td><td>${f2(gr.med)}${gr.ci ? ` <span class="muted">(${f2(gr.ci[0])} to ${f2(gr.ci[1])})</span>` : ' <span class="muted">(under 5)</span>'}</td><td>${gr.key === st.ref ? '<span class="muted">reference</span>' : gr.diff !== undefined ? `${f2(gr.diff)} <span class="muted">(${f2(gr.dci[0])} to ${f2(gr.dci[1])})</span>` : '<span class="muted">–</span>'}</td></tr>`).join('') + '</tbody></table>';
+    el.innerHTML = `<p>${body}</p><p class="small muted">${P ? `This group has ${k} properties to look at. With that many, about ${chance}% of the time one of them will look different by chance alone. Intervals are 95%.` : `${k} properties offered for this dataset (D-126 rule 3); with ${k}, about ${chance}% of views would show one interval excluding zero by chance (1 − 0.95^${k}). Intervals: bootstrap 95%, ${SYS.boot.toLocaleString('en')} resamples, fixed seed. No p-values are given.`}</p>`;
+    el.hidden = false; return;
+  }
+  el.hidden = true; el.innerHTML = '';
 }
 
 function legend() {
@@ -442,6 +563,8 @@ function card() {
 function render() { compute(); computePick(); prepareCats(); draw(); legend(); colorKey(); card(); syncControls(); }
 function syncControls() {
   document.querySelectorAll('[data-view]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === state.view)));
+  const on = document.querySelector(`[data-view="${state.view}"]`), row = on && on.parentElement;
+  if (row && row.scrollWidth > row.clientWidth + 2) { const l = on.offsetLeft - row.offsetLeft, r = l + on.offsetWidth; if (l < row.scrollLeft || r > row.scrollLeft + row.clientWidth) row.scrollLeft = Math.max(0, r - row.clientWidth + 12); }
   document.querySelectorAll('[data-lens-one]').forEach((p) => { p.hidden = p.dataset.lensOne !== state.view; });
   document.querySelectorAll('[data-marks]').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.marks === state.marks)); b.disabled = state.pick !== 'all'; });
   document.querySelectorAll('[data-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.pick === state.pick)));
@@ -459,6 +582,9 @@ export async function start() {
   D = await loadData();
   computeDataRange();
   document.querySelectorAll('[data-view]').forEach((b) => b.addEventListener('click', () => set({ view: b.dataset.view, zoom: null })));
+  const sds = $('sys-ds'), spr = $('sys-prop');
+  if (sds) sds.addEventListener('change', () => set({ sysd: sds.value, sysp: null }));
+  if (spr) spr.addEventListener('change', () => set({ sysp: spr.value }));
   document.querySelectorAll('[data-marks]').forEach((b) => b.addEventListener('click', () => set({ marks: b.dataset.marks })));
   document.querySelectorAll('[data-pick]').forEach((b) => b.addEventListener('click', () => set({ pick: b.dataset.pick })));
   $('colsel').addEventListener('change', (e) => set({ col: e.target.value }));
@@ -476,6 +602,7 @@ export async function start() {
   fig.addEventListener('pointerdown', (ev) => { if (ev.pointerType !== 'mouse') lastTouch = Date.now(); }, { capture: true });
   const fromTouch = () => Date.now() - lastTouch < 1500;
   const tipFor = (h, touch) => {
+    if (h.sysv) { const sv = h.sysv, p = sysCtx.p, Pl = plain(); const val = typeof sv.x === 'number' ? (Math.abs(sv.x) >= 100 || Math.abs(sv.x) < 0.01 ? sci(sv.x) : (+sv.x.toPrecision(3)).toString()) : sv.x; showTip(tip, box, `<b>${h.d.sysById[h.r.system_id].name_in_source}</b><br>${Pl ? p.p : p.t}: ${val}<br>${Pl ? 'Above or below the pattern' : 'Offset'}: ${f2(sv.y)} dex` + (touch ? '<br><span class="muted">Selected</span>' : '<br><span class="muted">Click to select</span>'), h.x, h.y); return; }
     const q = h.q, r = h.r, name = r.system_id ? h.d.sysById[r.system_id].name_in_source : (LBL.bin + (r.x_kids1000_rar_sample ? ' · ' + r.x_kids1000_rar_sample.replace(/_/g, ' ') : ''));
     const Pp = PROPS[state.col], pv = Pp ? Pp.get(h.d, r) : null;
     const propLine = Pp ? `<br>${Pp.label.replace(/ \(.*\)$/, '')}: ${pv === null || pv === undefined ? 'not given' : Pp.kind === 'cont' ? Pp.fmt(pv) : pv}` : '';
@@ -497,6 +624,7 @@ export async function start() {
     if (!peek) return;
     if (!h) { peek.hidden = true; return; }
     const r = h.r, q = h.q, Pl = plain(), proj = r.r_kind === 'projected';
+    if (h.sysv) { $('peek-name').textContent = h.d.sysById[r.system_id].name_in_source; $('peek-meta').textContent = `${Pl ? sysCtx.p.p : sysCtx.p.t}: ${typeof h.sysv.x === 'number' ? +h.sysv.x.toPrecision(3) : h.sysv.x} · ${Pl ? 'above or below the pattern' : 'offset'} ${f2(h.sysv.y)} dex`; const lk = $('peek-open'); lk.hidden = false; lk.href = BASE + 'systems/' + r.system_id + '/'; peek.hidden = false; return; }
     $('peek-name').textContent = r.system_id ? h.d.sysById[r.system_id].name_in_source : (LBL.bin + (r.x_kids1000_rar_sample ? ' · ' + r.x_kids1000_rar_sample.replace(/_/g, ' ') : ''));
     const rr = q.r_kpc !== null && q.r_kpc !== undefined ? ((proj ? ' · R_E = ' : ' · r = ') + (q.r_kpc < 10 ? q.r_kpc.toFixed(2) : Math.round(q.r_kpc)) + ' kpc') : '';
     const ratio = (q.g_obs / q.g_bar).toFixed(2);
@@ -527,6 +655,7 @@ export async function start() {
 let suppressClick = false, pinch = null, panMode = false, panning = null;
 const toData = (px, py) => ({ x: geom.rg.x[0] + (px - geom.L) / geom.pw * (geom.rg.x[1] - geom.rg.x[0]), y: geom.rg.y[1] - (py - geom.T) / geom.ph * (geom.rg.y[1] - geom.rg.y[0]) });
 function setZoom(x0, x1, y0, y1) {
+  if (!geom || geom.sys) return; // the systematics lens has its own axes and no zoom
   const b = geom.base, cx = (a) => Math.min(b.x[1], Math.max(b.x[0], a)), cy = (a) => Math.min(b.y[1], Math.max(b.y[0], a));
   let z = [cx(Math.min(x0, x1)), cx(Math.max(x0, x1)), cy(Math.min(y0, y1)), cy(Math.max(y0, y1))];
   const full = z[0] <= b.x[0] + 1e-9 && z[1] >= b.x[1] - 1e-9 && z[2] <= b.y[0] + 1e-9 && z[3] >= b.y[1] - 1e-9;
@@ -597,6 +726,7 @@ function wireZoom(fig) {
     if (!start) return;
     const p = local(ev), L = geom.L, T = geom.T, R = L + geom.pw, Bm = T + geom.ph;
     const cx = (v) => Math.min(R, Math.max(L, v)), cy = (v) => Math.min(Bm, Math.max(T, v));
+    if (geom && geom.sys) return;
     if (Math.abs(p.x - start.x) > 4 || Math.abs(p.y - start.y) > 4) { brush = { x0: Math.min(start.x, cx(p.x)), x1: Math.max(start.x, cx(p.x)), y0: Math.min(start.y, cy(p.y)), y1: Math.max(start.y, cy(p.y)) }; $('tip').hidden = true; draw(); }
   });
   const end = (ev) => {
