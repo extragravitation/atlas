@@ -199,6 +199,10 @@ function view() {
   return { base, rg: { x: [x0, x1], y: [y0, y1] }, zoomed: true };
 }
 
+// Lens change: the same measurements glide from their places in the old lens to the new one
+// (about half a second; none if the reader asks for reduced motion). Only positions move.
+let lastLens = null, anim = null;
+const reduceMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 function draw() {
   const box = $('figbox'), fig = $('fig'), W = box.clientWidth, narrow = W < 560, { base, rg, zoomed } = view();
   // In Explore (phone), the chart must fit a fixed height: the plot is scaled down to fit, keeping its aspect.
@@ -226,9 +230,32 @@ function draw() {
   else if (v === 'mass') { const lx = 7.2; g.save(); g.translate(X(lx), Y(lx) + 14); g.rotate(Math.atan2(Y(9) - Y(8), X(9) - X(8))); g.textAlign = 'center'; g.fillText(LBL.zerom[+P], 0, 0); g.restore(); }
   else if (v !== 'speed') { g.textAlign = 'left'; g.fillText(LBL.zero[+P], L + 8, Y(0) + 16); }
   hits = []; let nNeg = 0, nOpen = 0, nOpenX = 0;
-  const pos = (q) => { const p = dataXY(v, q); return p ? [X(p[0]), Y(p[1])] : null; };
+  if (lastLens && lastLens.v !== v && !reduceMotion()) anim = { from: lastLens, t0: performance.now() };
+  lastLens = { v, L, T, pw, ph, rg: { x: [...rg.x], y: [...rg.y] } };
+  let k = 1;
+  if (anim) { k = Math.min(1, (performance.now() - anim.t0) / 520); if (k >= 1) anim = null; else requestAnimationFrame(draw); }
+  const ease = k < 1 ? 1 - Math.pow(1 - k, 3) : 1, from = anim && anim.from;
+  const pos = (q) => {
+    const p = dataXY(v, q); if (!p) return null;
+    const xy = [X(p[0]), Y(p[1])];
+    if (!from) return xy;
+    const o = dataXY(from.v, q); if (!o) return xy;
+    const ox = from.L + (o[0] - from.rg.x[0]) / (from.rg.x[1] - from.rg.x[0]) * from.pw, oy = from.T + from.ph - (o[1] - from.rg.y[0]) / (from.rg.y[1] - from.rg.y[0]) * from.ph;
+    return [ox + (xy[0] - ox) * ease, oy + (xy[1] - oy) * ease];
+  };
   let nOut = 0;
   const posDef = (r) => pos(r);
+  // While an assumption slider is being dragged: every changed point's place at the sources'
+  // defaults, faint, so the reader sees exactly what moves and by how much.
+  if (moved && document.body.dataset.sliding) {
+    g.fillStyle = css('--muted'); g.globalAlpha = 0.28;
+    D.datasets.forEach((d, di) => {
+      if (state.hide.includes(d.key) || (RADIAL.includes(v) && !d.systems)) return;
+      const only = picked && picked[di];
+      d.rows.forEach((r, i) => { if (only && !only.has(i)) return; if (cache[di][i] === r) return; const xy = posDef(r); if (xy) { g.beginPath(); g.arc(xy[0], xy[1], 1.6, 0, 6.2832); g.fill(); } });
+    });
+    g.globalAlpha = 1;
+  }
   D.datasets.forEach((d, di) => {
     if (state.hide.includes(d.key)) return;
     const pop = !d.systems;
@@ -415,6 +442,7 @@ function card() {
 function render() { compute(); computePick(); prepareCats(); draw(); legend(); colorKey(); card(); syncControls(); }
 function syncControls() {
   document.querySelectorAll('[data-view]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === state.view)));
+  document.querySelectorAll('[data-lens-one]').forEach((p) => { p.hidden = p.dataset.lensOne !== state.view; });
   document.querySelectorAll('[data-marks]').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.marks === state.marks)); b.disabled = state.pick !== 'all'; });
   document.querySelectorAll('[data-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.pick === state.pick)));
   $('colsel').value = state.col in PROPS || state.col === 'channel' ? state.col : 'dataset';
@@ -470,7 +498,7 @@ export async function start() {
   });
   wireSliders();
   onChange(render);
-  window.addEventListener('atlas-theme', render); window.addEventListener('atlas-layer', render);
+  window.addEventListener('atlas-theme', render); window.addEventListener('atlas-layer', render); window.addEventListener('atlas-sliding', render);
   new ResizeObserver(() => render()).observe(box);
   render();
 }

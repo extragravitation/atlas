@@ -28,12 +28,23 @@ const SPAN_TEXT = {
 const rangeWords = SPAN_TEXT[a.id] || (al.kind === 'sigma' ? 'Within the published one-sigma error' : `${fmtParam(al.kind, e.min)} to ${fmtParam(al.kind, e.max)}${al.kind === 'value' && unit && unit !== 'dimensionless' ? ' ' + unit.replace('solMass / solLum', 'M☉/L☉') : ''} · default ${fmtParam(al.kind, e.default)}`);
 const notes = dd ? sliderNotes(dd, a, page) : { range: null, fixed: null };
 const rangeNote = notes.range, fixedNote = notes.fixed;
+// The track's ends, in the slider's own terms, and where the default sits on it (for the tick).
+const uWord = al.kind === 'value' && unit && unit !== 'dimensionless' ? ' ' + unit.replace('solMass / solLum', 'M☉/L☉') : '';
+const endLo = fmtParam(al.kind, e.min) + uWord, endHi = fmtParam(al.kind, e.max) + uWord;
+const defPos = e.max > e.min ? Math.max(0, Math.min(1, (e.default - e.min) / (e.max - e.min))) : 0;
 ---
 <div class="slider" data-key={key} data-id={a.id} data-dataset={dataset} data-scope={a.scope} data-def={e.default} data-kind={al.kind} data-system={system}>
   <label for={id}><span><L t={al.t} p={al.p} /></span><output id={id + '-o'}>{fmtParam(al.kind, e.default)}</output></label>
-  <input type="range" id={id} min={e.min} max={e.max} step={step} value={e.default}>
-  <p>{rangeWords}</p>
-  {rangeNote && <p class="small slnote" style="margin-top:6px"><L t={rangeNote[0]} p={rangeNote[1]} /></p>}
-  {fixedNote && <p class="small slnote" style="margin-top:6px"><L t={fixedNote[0]} p={fixedNote[1]} /></p>}
-  <details class="small"><summary>Sources</summary><div class="src">Default: <Quote text={e.default_ref} pkgDir={pkgDir} /></div><div class="src">Range: <Quote text={e.range_ref} pkgDir={pkgDir} /></div></details>
+  {al.purpose_t && <p class="slpurpose"><L t={al.purpose_t} p={al.purpose_p} /></p>}
+  <div class="sltrack" style={`--def:${defPos}`}>
+    <input type="range" id={id} min={e.min} max={e.max} step={step} value={e.default} aria-describedby={id + '-ends'}>
+    <span class="sldef" aria-hidden="true" title="Default"></span>
+  </div>
+  <div class="slends" id={id + '-ends'}><span>{endLo}</span><button type="button" class="slreset" hidden>Reset to default</button><span>{endHi}</span></div>
+  <details class="slmore"><summary><L t="Range, sources and notes" p="More about this" /></summary>
+    <p>{rangeWords}</p>
+    {rangeNote && <p class="small slnote" style="margin-top:6px"><L t={rangeNote[0]} p={rangeNote[1]} /></p>}
+    {fixedNote && <p class="small slnote" style="margin-top:6px"><L t={fixedNote[0]} p={fixedNote[1]} /></p>}
+    <div class="src">Default: <Quote text={e.default_ref} pkgDir={pkgDir} /></div><div class="src">Range: <Quote text={e.range_ref} pkgDir={pkgDir} /></div>
+  </details>
 </div>

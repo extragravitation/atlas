@@ -8,10 +8,10 @@ import { plain, sliderIndex, fmtParam } from './ui.js';
 
 const $ = (id) => document.getElementById(id);
 const PHONE = '(max-width: 760px)';
-const NOTES = { lens: 'lens-note', points: 'pick-note', colours: 'colkey' };
+const NOTES = { points: 'pick-note', colours: 'colkey' };
 
 let homes = [];
-let active = 'lens';
+let active = 'points';
 let open = false;
 
 function moveInto(node, target) {
@@ -32,8 +32,8 @@ function clampNotes(root) {
 function fit() {
   // Size the chart to the space between the top bar and the controls.
   if (!open) return;
-  const box = $('figbox'), bar = $('xbar'), zoom = document.querySelector('#figbox .zoombar');
-  const avail = window.innerHeight * 0.58 - (bar ? bar.offsetHeight : 44) - (zoom ? zoom.offsetHeight + 4 : 0);
+  const box = $('figbox'), bar = $('xbar'), zoom = document.querySelector('#figbox .zoombar'), lens = $('lensbar');
+  const avail = window.innerHeight * 0.58 - (bar ? bar.offsetHeight : 44) - (zoom ? zoom.offsetHeight + 4 : 0) - (lens ? lens.offsetHeight + 4 : 0);
   box.dataset.maxh = String(Math.max(160, Math.round(avail)));
   window.dispatchEvent(new Event('atlas-theme')); // redraw at the new size
 }
