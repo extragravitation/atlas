@@ -427,3 +427,62 @@ h1.maptitle { font-size: clamp(22px, 1.4vw + 14px, 32px); line-height: 1.15; mar
   header.site .seg .btn { padding: 0 9px; }
   header.site .brand { font-size: 18px; }
 }
+
+/* D-126 lenses: the systematics controls and the numbers under the chart. */
+.sysctl { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 8px 0 2px; }
+.sysctl[hidden] { display: none; }
+.sysctl label { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.sysctl .sel { max-width: 62vw; }
+.lensstats { margin: 10px 0 4px; font-size: 13.5px; }
+.lensstats[hidden] { display: none; }
+.lensstats p { margin: 0 0 6px; }
+.envtab { border-collapse: collapse; width: 100%; max-width: 720px; font-variant-numeric: tabular-nums; margin-bottom: 6px; }
+.envtab th, .envtab td { white-space: normal; text-align: left; padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.envtab th { font-size: 12px; font-weight: 600; color: var(--muted); }
+.envtab .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 7px; vertical-align: middle; }
+body[data-lens=sys] .zoombar { display: none; }
+body.explore .sysctl { margin: 4px 0 0; }
+body.explore .sysctl label > span { display: none; }
+figcaption .cap-sys, figcaption .cap-env { display: none; }
+body[data-lens=sys] figcaption .cap-sys { display: inline; }
+body[data-lens=sys] figcaption .cap-main, body[data-lens=env] figcaption .cap-main { display: none; }
+body[data-lens=env] figcaption .cap-env { display: inline; }
+/* Envelope focus chips (user-chosen focus; nothing depends on a result). */
+.envctl { display: flex; align-items: center; gap: 10px; margin: 8px 0 2px; }
+.envctl[hidden] { display: none; }
+.envlab { font-size: 13px; color: var(--muted); flex: none; }
+#env-chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px 0; }
+#env-chips::-webkit-scrollbar { display: none; }
+.fchip { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; transition: background .15s, border-color .15s; }
+.fchip:hover { border-color: var(--muted); }
+.fchip[aria-pressed=true] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.fchip .dot { width: 9px; height: 9px; border-radius: 50%; }
+@media (pointer: coarse) { .fchip { min-height: 40px; } }
+.envtab tr.envrow { cursor: pointer; }
+.envtab tr.envrow:hover td { background: color-mix(in srgb, var(--panel) 70%, transparent); }
+.envtab tr.envrow.on td { background: var(--panel); font-weight: 600; }
+.envtab tr.envrow:focus-visible { outline: 2px solid var(--sel); outline-offset: -2px; }
+@media (max-width: 560px) {
+  .envtab.env thead { display: none; }
+  .envtab.env tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .envtab.env td { border: 0; padding: 2px 8px 2px 0; min-width: 0; overflow-wrap: anywhere; white-space: normal; }
+  .envtab.env td:first-child { grid-column: 1 / -1; font-weight: 600; }
+  .envtab.env td:nth-child(2)::before { content: attr(data-h); display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
+  .envtab.env td:nth-child(3)::before { content: attr(data-h); display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
+  .envtab.env td[colspan] { grid-column: 1 / -1; }
+}
+.envkey { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin: 6px 0 0; font-size: 13px; color: var(--ink); }
+.envkey[hidden] { display: none; }
+.envkey > span { display: inline-flex; align-items: center; gap: 6px; }
+.envkey > span.envlab { color: var(--muted); }
+body.explore .envctl { margin: 4px 0 0; }
+body.explore .envctl > .envlab, body.explore .envkey > .envlab { display: none; }
+body.explore .envkey { font-size: 12px; gap: 2px 12px; margin: 4px 0 0; }
+body.explore .envkey svg { width: 20px; }
+body.explore .envctl { padding-right: 52px; }
+/* Systematics lens: the assumption sliders do not apply (D-126 rule 2), and the rail says so. */
+.sysnote { display: none; }
+body[data-lens=sys] .sysnote { display: block; padding: 8px 10px; border-left: 3px solid var(--sel); background: var(--panel); border-radius: 4px; color: var(--ink); }
+body[data-lens=sys] .sysnote ~ * { opacity: .55; }
+.sysch { padding: 6px 10px; border-left: 3px solid var(--sel); background: var(--panel); border-radius: 4px; }
+.sysch[hidden] { display: none; } .sysch { margin: 8px 0 0; }

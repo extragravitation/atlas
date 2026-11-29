@@ -2809,6 +2809,11 @@ The values are unaffected. The package is merged but not released.
 5. **What was known.** Exploratory previews were made on 2026-11-29 before these rules (`docs/exploratory/2026-11-29-lens-previews/`). They used the bins and window above, and four SPARC properties: inclination, surface brightness, distance method and Q. Their results were seen: no clear dependence on the first three, and Q = 3 about 0.47 dex lower. That is why rule 3 takes every eligible property and no selection, and why no threshold here was set from a result.
 6. **When.** These are new site features, built after the audit v4 readings end and released no earlier than v0.4. Their parameters are fixed here; a change is a new decision.
 
+**Amendment (2026-11-29, UTC−06:00, JvH).** "Amend and build." Three changes, made before any lens was built:
+- **Rule 6, timing, replaced.** The lenses may be built and merged before the audit v4 run starts (the seed time, no earlier than 2026-12-01T17:50:37Z), or after its readings end; never during the run. Audit plan v4 freezes the methods text and the package data, not the site, and audits main as it stands when the run starts, so lenses merged before then are part of the audited site and are listed in the result's differences from the trigger. If the build is not finished and checked by then, it waits until after the readings. Their parameters stay fixed here; a change is a new decision.
+- **Rule 3a, added.** A property derived from the same measurements as g_obs is excluded, because its correlation with the offset is partly built in. For SPARC this removes V_flat, which is read from the same rotation curve.
+- **Rule 2, clarified.** Upper limits are left out of the offsets: an upper limit is not a value, so it has no offset. Points not plotted at the sources' defaults (g ≤ 0) are not in the envelope count "left out at a range end"; the map's own note already counts them.
+
 ## Release record — v0.3 (2026-11-27)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.

@@ -23,7 +23,7 @@ export function axes(g, W, L, T, pw, ph, rg, xlab, ylab, xstep, ystep, ydec, xfm
   g.textAlign = 'right';
   for (let b = Math.ceil(rg.y[0] / ystep - 1e-9) * ystep; b <= rg.y[1] + 1e-9; b += ystep) {
     g.strokeStyle = css('--grid'); g.beginPath(); g.moveTo(L, Y(b)); g.lineTo(L + pw, Y(b)); g.stroke();
-    g.fillText(b.toFixed(ydec === undefined || ydec === null ? decimals(ystep) : ydec), L - 6, Y(b) + 4);
+    g.fillText((Math.abs(b) < 1e-9 ? 0 : b).toFixed(ydec === undefined || ydec === null ? decimals(ystep) : ydec), L - 6, Y(b) + 4);
   }
   g.strokeStyle = css('--ink'); g.strokeRect(L, T, pw, ph);
   g.font = (W < 560 ? '12px ' : '14px ') + css('--sans'); g.fillStyle = css('--ink'); g.textAlign = 'center';
