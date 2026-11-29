@@ -142,7 +142,7 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
       <h1><L t="Observed gravity compared with Newtonian gravity on detected matter" p="How much pull we see, compared with what the detected matter should give" /></h1>
       <div class="showing" id="showing">
         <p class="showing-text"><b><L t="Showing:" p="Showing:" /></b> <span id="showing-text"></span></p>
-        <button type="button" class="btn primary showing-change" id="explore-open" aria-label="Change what the chart shows">Change ▸</button>
+        <button type="button" class="btn primary showing-change" id="explore-open" aria-label="Open all chart settings beside the chart"><L t="More settings" p="More settings" />&nbsp;▸</button>
       </div>
       <figure>
         <div class="lensbar" id="lensbar">
@@ -196,6 +196,11 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
         <button class="btn" type="button" id="card-clear" style="margin-top:6px">Clear selection</button>
       </div>
     </aside>
+  </div>
+  <div class="peek" id="peek" hidden role="status" aria-live="polite">
+    <div class="peek-text"><b id="peek-name"></b><span id="peek-meta"></span></div>
+    <a class="btn primary" id="peek-open" href="#"><L t="Open page" p="Open its page" /></a>
+    <button type="button" class="btn" id="peek-close" aria-label="Close">✕</button>
   </div>
   <div class="xbar" id="xbar" hidden>
     <button type="button" class="btn" id="explore-close" aria-label="Close Explore">✕</button>

@@ -33,7 +33,7 @@ function fit() {
   // Size the chart to the space between the top bar and the controls.
   if (!open) return;
   const box = $('figbox'), bar = $('xbar'), zoom = document.querySelector('#figbox .zoombar'), lens = $('lensbar');
-  const avail = window.innerHeight * 0.58 - (bar ? bar.offsetHeight : 44) - (zoom ? zoom.offsetHeight + 4 : 0) - (lens ? lens.offsetHeight + 4 : 0);
+  const avail = window.innerHeight * 0.58 - (bar ? bar.offsetHeight : 44) - (lens ? lens.offsetHeight + 4 : 0); // the zoom buttons float over the plot in Explore
   box.dataset.maxh = String(Math.max(160, Math.round(avail)));
   window.dispatchEvent(new Event('atlas-theme')); // redraw at the new size
 }

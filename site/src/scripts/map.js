@@ -209,7 +209,7 @@ function draw() {
   const maxH = parseFloat(box.dataset.maxh) || Infinity;
   let L = 58; const R = 14, T = 12, B = 46, aspect = base.equal ? (base.y[1] - base.y[0]) / (base.x[1] - base.x[0]) : 0.62;
   let pw = W - L - R, ph = pw * aspect;
-  if (ph + T + B > maxH) { ph = Math.max(120, maxH - T - B); pw = ph / aspect; L = 58 + Math.max(0, (W - 58 - R - pw) / 2); }
+  if (ph + T + B > maxH) { ph = Math.max(120, maxH - T - B); pw = ph / aspect; const zc = document.body.classList.contains('explore') ? 64 : 0; if (pw > W - 58 - R - zc) { pw = W - 58 - R - zc; ph = pw * aspect; } L = 58 + Math.max(0, (W - 58 - R - zc - pw) / 2); }
   geom = { L, T, pw, ph, rg, base };
   const g = setup(fig, W, Math.round(ph + T + B));
   const P = plain();
@@ -217,7 +217,7 @@ function draw() {
   const v = state.view, n = narrow ? 's' : '';
   const xl = v === 'mass' ? LBL['xm' + n][+P] : RADIAL.includes(v) ? LBL.xr[+P] : (narrow ? LBL.xs[+P] : LBL.x[+P]);
   const yl = v === 'obs' ? (narrow ? LBL.ys[+P] : LBL.y[+P]) : v === 'mass' ? LBL['ym' + n][+P] : v === 'speed' ? LBL['yv' + n][+P] : (narrow ? LBL.yxs[+P] : LBL.yx[+P]);
-  const xs = zoomed ? niceStep(rg.x[1] - rg.x[0]) : 1, ys = zoomed ? niceStep(rg.y[1] - rg.y[0]) : (v === 'obs' || v === 'mass' ? 1 : 0.5);
+  const xs = zoomed ? niceStep(rg.x[1] - rg.x[0]) : (pw < 300 && rg.x[1] - rg.x[0] > 6 ? 2 : 1), ys = zoomed ? niceStep(rg.y[1] - rg.y[0]) : (v === 'obs' || v === 'mass' ? (ph < 260 && rg.y[1] - rg.y[0] > 6 ? 2 : 1) : (ph < 260 ? 1 : 0.5));
   const { X, Y } = axes(g, W, L, T, pw, ph, rg, xl, yl, xs, ys, zoomed ? null : (v === 'obs' || v === 'mass' ? 0 : 1));
   const ink = css('--ink'), alpha = parseFloat(css('--ptAlpha')) || 0.4, moved = anyChange(D.datasets);
   g.save(); g.beginPath(); g.rect(L, T, pw, ph); g.clip();
@@ -490,10 +490,30 @@ export async function start() {
     tipFor(h, false);
   });
   fig.addEventListener('mouseleave', () => { hover = null; tip.hidden = true; draw(); });
+  // Touch: no floating tooltip over the chart. On the phone page a bar pinned to the bottom of the
+  // screen names what was tapped, with a link to its page; in Explore the Selected tab shows it.
+  const peek = $('peek'), inExplore = () => document.body.classList.contains('explore');
+  const showPeek = (h) => {
+    if (!peek) return;
+    if (!h) { peek.hidden = true; return; }
+    const r = h.r, q = h.q, Pl = plain(), proj = r.r_kind === 'projected';
+    $('peek-name').textContent = r.system_id ? h.d.sysById[r.system_id].name_in_source : (LBL.bin + (r.x_kids1000_rar_sample ? ' · ' + r.x_kids1000_rar_sample.replace(/_/g, ' ') : ''));
+    const rr = q.r_kpc !== null && q.r_kpc !== undefined ? ((proj ? ' · R_E = ' : ' · r = ') + (q.r_kpc < 10 ? q.r_kpc.toFixed(2) : Math.round(q.r_kpc)) + ' kpc') : '';
+    const ratio = (q.g_obs / q.g_bar).toFixed(2);
+    $('peek-meta').textContent = (proj ? LBL.ds[h.d.key][+Pl] : h.d.title.split(':')[0]) + rr + ' · ' + (Pl ? `observed pull ${ratio} × the pull from detected matter` : `g_obs / g_bar ${r.limit === 'upper' ? '< ' : ''}${ratio}`);
+    const link = $('peek-open'); link.hidden = !r.system_id; if (r.system_id) link.href = BASE + 'systems/' + r.system_id + '/';
+    peek.hidden = false;
+  };
+  if (peek) $('peek-close').addEventListener('click', () => { peek.hidden = true; set({ sel: null }); });
+  onChange(() => { if (peek && !state.sel && !peek.dataset.bin) peek.hidden = true; });
   fig.addEventListener('click', (ev) => {
     if (suppressClick) { suppressClick = false; return; }
     const h = nearest(ev), touch = fromTouch();
-    if (touch) { hover = h; if (h) tipFor(h, !!h.r.system_id); else tip.hidden = true; }
+    if (touch) {
+      hover = h; tip.hidden = true;
+      if (inExplore()) { if (h && !h.r.system_id) tipFor(h, false); }
+      else { if (peek) peek.dataset.bin = h && !h.r.system_id ? '1' : ''; showPeek(h); }
+    }
     if (h && h.r.system_id) set({ sel: h.r.system_id }); else if (touch) draw();
   });
   wireSliders();
