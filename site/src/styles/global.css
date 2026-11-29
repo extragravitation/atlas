@@ -445,7 +445,7 @@ body.explore .sysctl { margin: 4px 0 0; }
 body.explore .sysctl label > span { display: none; }
 figcaption .cap-sys, figcaption .cap-env { display: none; }
 body[data-lens=sys] figcaption .cap-sys { display: inline; }
-body[data-lens=sys] figcaption .cap-main { display: none; }
+body[data-lens=sys] figcaption .cap-main, body[data-lens=env] figcaption .cap-main { display: none; }
 body[data-lens=env] figcaption .cap-env { display: inline; }
 /* Envelope focus chips (user-chosen focus; nothing depends on a result). */
 .envctl { display: flex; align-items: center; gap: 10px; margin: 8px 0 2px; }

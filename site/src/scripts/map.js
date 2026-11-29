@@ -240,7 +240,7 @@ function draw() {
   const { X, Y } = axes(g, W, L, T, pw, ph, rg, xl, yl, xs, ys, zoomed || fitted ? null : (v === 'obs' || v === 'mass' ? 0 : 1));
   const ink = css('--ink'), alpha = parseFloat(css('--ptAlpha')) || 0.4, moved = anyChange(D.datasets);
   g.save(); g.beginPath(); g.rect(L, T, pw, ph); g.clip();
-  g.setLineDash([6, 4]); g.strokeStyle = ink; g.lineWidth = 1.1; g.beginPath();
+  if (v === 'env') { g.setLineDash([]); g.strokeStyle = css('--muted'); g.lineWidth = 1.2; } else { g.setLineDash([6, 4]); g.strokeStyle = ink; g.lineWidth = 1.1; } g.beginPath();
   if (v === 'obs' || v === 'mass') { g.moveTo(X(base.x[0]), Y(base.x[0])); g.lineTo(X(base.x[1]), Y(base.x[1])); } else if (v !== 'speed') { g.moveTo(L, Y(0)); g.lineTo(L + pw, Y(0)); }
   g.stroke(); g.setLineDash([]);
   g.font = 'italic 13px ' + css('--serif'); g.fillStyle = ink;
@@ -385,13 +385,21 @@ function draw() {
     // The three running medians per dataset: sources' defaults (solid), all at minimum (dashed), all at maximum (dotted).
     D.datasets.forEach((d, di) => {
       const e = ENVD[di]; if (state.hide.includes(d.key) || e.none || (envFocus && d.key !== envFocus)) return;
-      const c = colorFor(d, d.rows[0]);
-      for (const [k, dash, w] of [['def', [], 2.4], ['min', [7, 4], 1.8], ['max', [2, 3], 2]]) {
+      const c = envFocus ? ink : colorFor(d, d.rows[0]);
+      for (const [k, dash, w] of [['def', [], 2.6], ['min', [9, 5], 2.2], ['max', [0.1, 5], 2.8]]) {
         const m = e.med[k]; if (m.length < 2) continue;
         g.setLineDash(dash); g.lineWidth = w + 2; g.strokeStyle = css('--bg'); g.globalAlpha = 0.85; g.beginPath(); m.forEach(([x, y], j) => (j ? g.lineTo(X(x), Y(y)) : g.moveTo(X(x), Y(y)))); g.stroke();
-        g.lineWidth = w; g.strokeStyle = c; g.globalAlpha = 1; g.beginPath(); m.forEach(([x, y], j) => (j ? g.lineTo(X(x), Y(y)) : g.moveTo(X(x), Y(y)))); g.stroke();
+        g.lineCap = k === 'max' ? 'round' : 'butt'; g.lineWidth = w; g.strokeStyle = c; g.globalAlpha = 1; g.beginPath(); m.forEach(([x, y], j) => (j ? g.lineTo(X(x), Y(y)) : g.moveTo(X(x), Y(y)))); g.stroke(); g.lineCap = 'butt';
       }
       g.setLineDash([]);
+      if (envFocus) {
+        // End labels on the three medians, so the reading does not depend on the key alone.
+        const lab = P ? { def: 'usual', min: 'low ends', max: 'high ends' } : { def: 'defaults', min: 'all min', max: 'all max' };
+        g.font = '600 12px ' + css('--sans'); g.textAlign = 'left';
+        const ends = ['def', 'min', 'max'].map((k) => { const m = e.med[k]; return m.length ? { k, x: X(m[m.length - 1][0]) + 6, y: Y(m[m.length - 1][1]) + 4 } : null; }).filter(Boolean).sort((a, b) => a.y - b.y);
+        for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
+        for (const t of ends) { const tw = g.measureText(lab[t.k]).width; const x = Math.min(t.x, L + pw - tw - 4); g.save(); g.strokeStyle = css('--bg'); g.lineWidth = 4; g.lineJoin = 'round'; g.strokeText(lab[t.k], x, t.y); g.restore(); g.fillStyle = ink; g.fillText(lab[t.k], x, t.y); }
+      }
     });
   }
   // selected system as a highlighted track
