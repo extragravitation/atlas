@@ -231,7 +231,7 @@ function draw() {
   const P = plain();
   if (!VIEWS.includes(state.view)) state.view = 'obs';
   const v = state.view, n = narrow ? 's' : '';
-  document.body.dataset.lens = v;
+  document.body.dataset.lens = v; lensControls(v);
   if (v === 'sys') { drawSys(g, W, L, T, pw, ph, narrow, P); return; }
   const xl = v === 'mass' ? LBL['xm' + n][+P] : RADIAL.includes(v) ? LBL.xr[+P] : (narrow ? LBL.xs[+P] : LBL.x[+P]);
   const yl = v === 'obs' ? (narrow ? LBL.ys[+P] : LBL.y[+P]) : v === 'mass' ? LBL['ym' + n][+P] : v === 'speed' ? LBL['yv' + n][+P] : (narrow ? LBL.yxs[+P] : LBL.yx[+P]);
@@ -450,9 +450,15 @@ function draw() {
   } else pn.hidden = true;
   const projShown = D.datasets.some((d) => !state.hide.includes(d.key) && d.rows.some((r) => r.r_kind === 'projected'));
   lensStats(v, P, ENVD);
-  const ec = $('envctl'); if (ec) { ec.hidden = v !== 'env'; if (v === 'env') envChips(); }
-  const ek = $('envkey'); if (ek) ek.hidden = v !== 'env';
+  if (v === 'env') envChips();
   $('lens-note').innerHTML = LBL.lens[v][+P] + (RADIAL.includes(v) && D.datasets.some((d) => !d.systems && !state.hide.includes(d.key)) ? ' ' + LBL.noRadius[+P] : '') + (projShown ? ' ' + LBL.projected[v][+P] + ' ' + LBL.lensCut[+P] : '');
+}
+
+// Each lens's own controls are shown with that lens only, whichever lens came before.
+function lensControls(v) {
+  const show = { envctl: v === 'env', envkey: v === 'env', sysctl: v === 'sys' };
+  for (const [id, on] of Object.entries(show)) { const el = $(id); if (el) el.hidden = !on; }
+  if (v !== 'env' && v !== 'sys') { const st = $('lens-stats'); if (st) { st.hidden = true; st.innerHTML = ''; } }
 }
 
 // ---------- Envelope helpers (D-126 rule 1) ----------
