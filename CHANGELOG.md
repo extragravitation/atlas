@@ -14,6 +14,7 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
     - A tap on a point shows a bar pinned to the bottom of the screen with the system's name, its ratio and "Open page". Before, the floating tooltip covered about 40% of the chart and the selected-system card was 3,400 px further down the page.
     - Touch targets are at least 44 px.
     - In Explore the zoom buttons sit beside the plot, so the chart is 30% taller, and axis ticks thin out when the plot is narrow, so labels no longer collide.
+  - **Leaving Explore on a phone:** a "Chart settings" title, a Done button at the top right, swipe the panel's handle or tab row down, Back, or Esc.
   - No value, range or method changes.
 
 - Map, phones: tapping a point now selects its system on the first tap. On iOS Safari the hover tooltip shown by the tap's emulated mouse movement made Safari treat the tap as a hover and drop the click, so the card stayed at "None selected". Touch taps now skip the hover path; the tap selects and shows the tooltip ("Selected").

@@ -110,7 +110,26 @@ export function mobilePanel() {
   const openX = () => { if (!mq.matches) return; if (location.hash !== '#explore') location.hash = 'explore'; else enter(); };
   $('explore-open').addEventListener('click', (e) => { e.stopPropagation(); openX(); });
   $('showing').addEventListener('click', openX);
-  $('explore-close').addEventListener('click', () => { if (location.hash === '#explore') history.back(); else leave(); });
+  const close = () => { if (!open) return; if (location.hash === '#explore') history.back(); else leave(); };
+  $('explore-close').addEventListener('click', close);
+  // Esc closes (keyboards); swiping the panel's handle or tab row down closes (touch).
+  document.addEventListener('keydown', (e) => { if (open && e.key === 'Escape') { e.preventDefault(); close(); } });
+  let drag = null;
+  const grab = (e) => { if (!open) return; const t = e.touches[0]; drag = { y: t.clientY, x: t.clientX, dy: 0, dir: null }; sheet.style.transition = 'none'; };
+  for (const el of [$('mhandle'), sheet.querySelector('.mtabs')]) if (el) el.addEventListener('touchstart', grab, { passive: true });
+  sheet.addEventListener('touchmove', (e) => {
+    if (!drag) return; const t = e.touches[0], dy = t.clientY - drag.y, dx = t.clientX - drag.x;
+    if (!drag.dir) { if (Math.abs(dy) < 6 && Math.abs(dx) < 6) return; drag.dir = Math.abs(dy) > Math.abs(dx) ? 'v' : 'h'; }
+    if (drag.dir !== 'v') { drag = null; sheet.style.transform = ''; return; } // sideways: the tab row scrolls
+    drag.dy = Math.max(0, dy); sheet.style.transform = `translateY(${drag.dy}px)`;
+  }, { passive: true });
+  const release = () => {
+    if (!drag) return; const d = drag.dy; drag = null;
+    sheet.style.transition = 'transform .2s ease-out';
+    if (d > 70) { sheet.style.transform = 'translateY(100%)'; setTimeout(() => { sheet.style.transform = ''; sheet.style.transition = ''; close(); }, 180); }
+    else { sheet.style.transform = ''; }
+  };
+  sheet.addEventListener('touchend', release); sheet.addEventListener('touchcancel', release);
   const sync = () => { if (mq.matches && location.hash === '#explore') enter(); else leave(); };
   window.addEventListener('hashchange', sync);
   window.addEventListener('popstate', sync); // Back can change the query as well as the hash

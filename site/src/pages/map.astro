@@ -203,10 +203,11 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
     <button type="button" class="btn" id="peek-close" aria-label="Close">✕</button>
   </div>
   <div class="xbar" id="xbar" hidden>
-    <button type="button" class="btn" id="explore-close" aria-label="Close Explore">✕</button>
-    <p class="msum" id="msum" aria-live="polite"></p>
+    <div class="xtitle"><b><L t="Chart settings" p="Chart settings" /></b><p class="msum" id="msum" aria-live="polite"></p></div>
+    <button type="button" class="btn primary xdone" id="explore-close" aria-label="Done: close chart settings">Done</button>
   </div>
   <div class="msheet" id="msheet" hidden>
+    <div class="mhandle" id="mhandle" aria-hidden="true"><span></span></div>
     <div class="mtabs" role="tablist" aria-label="Chart controls">
       <button role="tab" type="button" data-mtab="points" aria-selected="true"><L t="Points" p="Marks" /></button>
       <button role="tab" type="button" data-mtab="data">Data</button>
