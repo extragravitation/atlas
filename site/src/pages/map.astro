@@ -90,7 +90,8 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
           <button class="btn" data-pick="outer" aria-pressed="false"><L t="One per system: outermost" p="One per object: farthest point" /></button>
           <button class="btn" data-pick="light" aria-pressed="false"><L t="One per system: 2 × half-light" p="One per object: same relative size" /></button>
         </div>
-        <p class="small" style="margin-top:6px"><L t="One point per system selects an existing measurement by a fixed rule; nothing is recomputed (D-043). Values are always within a radius, never a total." p="A simpler picture: one mark per galaxy or cluster. Each is a real measurement, picked by a fixed rule." /></p>
+        <p class="small railone"><L t="Every measurement, or one per system picked by a fixed rule." p="Every point, or one per galaxy or cluster." /></p>
+        <details class="slmore"><summary><L t="How the point is picked" p="More about this" /></summary><p><L t="One point per system selects an existing measurement by a fixed rule; nothing is recomputed (D-043). Values are always within a radius, never a total." p="A simpler picture: one mark per galaxy or cluster. Each is a real measurement, picked by a fixed rule." /></p></details>
       </div>
       <div data-tab="data">
         <p class="cap">Datasets</p>
@@ -108,7 +109,8 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
           <button class="btn" data-errk="point" aria-pressed="true"><L t="Per point" p="Point by point" /></button>
           <button class="btn" data-errk="full" aria-pressed="false"><L t="Full (incl. distance, tilt)" p="Including distance and tilt" /></button>
         </div>
-        <p class="small" style="margin-top:6px"><L t="Vertical bars: g_obs; horizontal bars: g_bar, from each row’s own error columns, lower and upper sides separately. Per point: what varies from one measurement to the next (for SPARC, the rotation-speed error). Distance, inclination and other terms shared by a whole system move all its points together; set distance and inclination on each galaxy’s page, or choose Full to include the released errors in every bar." p="Up-and-down bars show how sure the observed pull is; side-to-side bars show how sure the pull from detected matter is. Point by point shows how much each measurement could vary on its own. Distance and tilt move a whole galaxy at once; you can change them on each galaxy’s page." /></p>
+        <p class="small railone"><L t="Vertical bars: g_obs; horizontal bars: g_bar." p="Up-and-down bars: the pull we see; side-to-side: the pull from detected matter." /></p>
+        <details class="slmore"><summary><L t="Which uncertainty the bars show" p="More about this" /></summary><p><L t="Vertical bars: g_obs; horizontal bars: g_bar, from each row’s own error columns, lower and upper sides separately. Per point: what varies from one measurement to the next (for SPARC, the rotation-speed error). Distance, inclination and other terms shared by a whole system move all its points together; set distance and inclination on each galaxy’s page, or choose Full to include the released errors in every bar." p="Up-and-down bars show how sure the observed pull is; side-to-side bars show how sure the pull from detected matter is. Point by point shows how much each measurement could vary on its own. Distance and tilt move a whole galaxy at once; you can change them on each galaxy’s page." /></p></details>
       </div>
       <div data-tab="colours">
         <p class="cap">Colour by</p>
@@ -125,7 +127,8 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
             <option value="rext">Outermost measured radius (all systems)</option>
           </optgroup>
         </select>
-        <p class="small" style="margin-top:6px"><L t="Systematics checks colour each measurement by a property its source gives. If the comparison were affected by that property, the colours would separate at fixed g_bar. No fit is made (D-033)." p="Colour the points by something about how they were measured. If that affected the results, the colours would separate." /></p>
+        <p class="small railone"><L t="Colour by a property the source gives, to look for systematic effects." p="Colour the points by how they were measured, to look for hidden effects." /></p>
+        <details class="slmore"><summary><L t="How to read the colours" p="More about this" /></summary><p><L t="Systematics checks colour each measurement by a property its source gives. If the comparison were affected by that property, the colours would separate at fixed g_bar. No fit is made (D-033)." p="Colour the points by something about how they were measured. If that affected the results, the colours would separate." /></p></details>
       </div>
       <div class="scope" data-tab="sliders">
         <p class="cap"><L t="Assumptions · whole datasets" p="Assumptions you can change" /></p>
@@ -139,7 +142,7 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
 
     <main>
       <p class="kicker">Map · {total.toLocaleString('en')} measurements · {nWords} datasets</p>
-      <h1><L t="Observed gravity compared with Newtonian gravity on detected matter" p="How much pull we see, compared with what the detected matter should give" /></h1>
+      <h1 class="maptitle"><L t="Observed gravity compared with Newtonian gravity on detected matter" p="How much pull we see, compared with what the detected matter should give" /></h1>
       <div class="showing" id="showing">
         <p class="showing-text"><b><L t="Showing:" p="Showing:" /></b> <span id="showing-text"></span></p>
         <button type="button" class="btn primary showing-change" id="explore-open" aria-label="Open all chart settings beside the chart"><L t="More settings" p="More settings" />&nbsp;▸</button>
