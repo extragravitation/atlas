@@ -4,6 +4,12 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
 
 ## Unreleased
 
+- Interface audit, second part:
+  - **Phone header:** the brand and a ☰ menu, which holds the pages, search, reading layer and theme. The preview notice is one line ("Preview · not yet reviewed · What this is"). On the map, the kicker is hidden and the title is smaller, so the chart now starts on the first screen (top at 451 px of 664 on an iPhone 13; before, below it).
+  - **Map "Showing" line:** settings that differ from the default appear as chips, each cleared with one tap, plus "Reset all". On the map these replace the site-wide changes bar.
+  - **Points, Marks and Colours notes:** one visible line each; the full text is behind an arrow.
+  - **Map title:** smaller on desktop too.
+
 - Map interface (A1, B3, B4; JvH 2026-11-29):
   - **Lens tabs:** moved from the side rail to directly above the chart, on desktop and phone (in Explore, above the chart instead of a tab). Each lens has a one-line description in both layers; the full text is under "More about this lens" (an ⓘ in Explore). The greyed-out surface-density button is removed; its note is in the full text.
   - **Lens changes:** points glide to their new places, about 0.5 s, unless the reader asks for reduced motion.

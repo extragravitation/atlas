@@ -370,3 +370,49 @@ body.explore .peek { display: none; }
   .mhandle span { width: 40px; height: 5px; border-radius: 3px; background: var(--line); }
   .msheet { will-change: transform; }
 }
+
+/* Header: on phones, the brand and a menu button; pages, search, layer and theme open from it. */
+.hmenu-btn { display: none; }
+.preview-band .pb-short { display: none; }
+@media (max-width: 760px) { .preview-band .pb-short { display: inline; } }
+.hmenu-panel { display: contents; }
+@media (max-width: 760px) {
+  header.site { flex-wrap: nowrap; justify-content: space-between; }
+  header.site .brand { font-size: 17px; gap: 8px; }
+  header.site .brand-mark { width: 28px; height: 28px; }
+  .hmenu-btn { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; font-size: 20px; padding: 0; }
+  .hmenu-panel { display: none; }
+  header.site.open { flex-wrap: wrap; }
+  header.site.open .hmenu-panel { display: flex; flex-direction: column; align-items: stretch; gap: 12px; width: 100%; padding: 8px 0 4px; }
+  header.site.open nav.main { display: flex; flex-wrap: wrap; gap: 4px 14px; overflow: visible; }
+  header.site.open nav.main a { min-height: 44px; display: inline-flex; align-items: center; }
+  header.site.open .search { width: 100%; order: 0; }
+  header.site.open .seg { display: flex; }
+  .hmenu-btn[aria-expanded=true] span::before { content: "✕"; }
+  .hmenu-btn[aria-expanded=true] span { font-size: 0; }
+  .hmenu-btn[aria-expanded=true] span::before { font-size: 18px; }
+  /* The preview notice: one line, with its first link. */
+  .preview-band .page { font-size: 0; }
+  .preview-band .page > span, .preview-band .page > a:first-of-type { font-size: 12px; }
+  .preview-band .pb-long { display: none; }
+  .preview-band { padding-block: 6px; }
+  main > .kicker { display: none; }
+  body h1.maptitle { font-size: 20px; margin: 2px 0 8px; }
+  .showing { padding: 6px 8px 6px 12px; }
+  .showing-text { font-size: 12.5px; }
+  .preview-band .page > a:first-of-type { margin-left: 6px; }
+  .preview-band .page > a:not(:first-of-type) { display: none; }
+}
+
+/* Map title: smaller, so the chart starts higher. */
+h1.maptitle { font-size: clamp(22px, 1.4vw + 14px, 32px); line-height: 1.15; margin-bottom: 10px; }
+
+/* "Showing": what differs from the default, as chips that clear with one tap. */
+.showing-text .chip { font: inherit; font-size: 12.5px; color: var(--ink); cursor: pointer; margin: 2px 4px 2px 0; padding: 0 10px; gap: 6px; }
+.showing-text .chip span[aria-hidden] { color: var(--muted); }
+.showing-text .chip-all { color: var(--kicker); border-style: dashed; }
+.has-showing #changes { display: none !important; }
+@media (pointer: coarse), (max-width: 760px) { .showing-text .chip { min-height: 36px; } }
+
+/* Rail notes: one visible line; the rest behind an arrow. */
+.railone { margin: 6px 0 0; }

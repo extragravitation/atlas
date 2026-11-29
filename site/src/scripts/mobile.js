@@ -3,7 +3,7 @@
 // made. The rail's own sections (and their handlers) are moved in, never copied, and go back on close.
 // Opened from the Explore button on the phone page, or with #explore in the address; the phone's Back
 // button closes it.
-import { state, onChange, save } from './state.js';
+import { state, onChange, save, set, setGlobal } from './state.js';
 import { plain, sliderIndex, fmtParam } from './ui.js';
 
 const $ = (id) => document.getElementById(id);
@@ -95,15 +95,47 @@ export function describe() {
   return `${lens} · ${pick} · ${data} · ${P ? 'coloured by' : 'colours by'} ${col} · ${assum}${state.zoom ? (P ? ' · zoomed in' : ' · zoomed') : ''}`;
 }
 
+// What differs from the default view, as chips: each says what changed and clears it with one tap.
+// The lens is not a chip (its tabs sit right under this line).
+function changes() {
+  const P = plain(), idx = sliderIndex(), out = [];
+  const pick = { outer: P ? 'One per object: farthest point' : 'One per system: outermost', light: P ? 'One per object: same relative size' : 'One per system: 2 × half-light' }[state.pick];
+  if (pick) out.push([pick, { pick: 'all' }]);
+  const total = document.querySelectorAll('.rail [id^="ds-"], .mpanel [id^="ds-"]').length || 6;
+  if (state.hide.length) out.push([`${total - state.hide.length} of ${total} datasets`, { hide: [] }]);
+  if (state.col !== 'dataset') { const col = ((document.querySelector('#colsel option:checked') || {}).textContent || state.col).replace(/ \(.*\)$/, ''); out.push([(P ? 'Coloured by ' : 'Colour: ') + col.toLowerCase(), { col: 'dataset' }]); }
+  for (const [k, v] of Object.entries(state.global)) { const it = idx.find((x) => x.key === k); if (it) out.push([`${P ? it.label_p : it.label_t} ${fmtParam(it, v)}`, () => setGlobal(k, it.default, it.default)]); }
+  const per = Object.keys(state.per).length;
+  if (per) out.push([`${per} system${per > 1 ? 's' : ''} adjusted on ${per > 1 ? 'their' : 'its'} own page`, { per: {} }]);
+  if (state.zoom) out.push([P ? 'Zoomed in' : 'Zoomed', { zoom: null }]);
+  return out;
+}
+
 function summary() {
   const text = describe();
   const a = $('msum'), b = $('showing-text');
   if (a) a.textContent = text;
-  if (b) b.textContent = text;
+  if (!b) return;
+  const list = changes(), P = plain();
+  if (!list.length) { b.textContent = window.matchMedia(PHONE).matches ? (P ? 'the starting view' : 'default view') : (P ? 'The starting view: every point, all datasets, as published.' : 'Default view: every measurement, all datasets, sources’ defaults.'); return; }
+  b.innerHTML = '';
+  const apply = (act) => (typeof act === 'function' ? act() : set(act));
+  list.forEach(([label, act]) => {
+    const c = document.createElement('button'); c.type = 'button'; c.className = 'chip';
+    c.setAttribute('aria-label', `${label}: clear`); c.innerHTML = `<span></span><span aria-hidden="true">✕</span>`; c.firstChild.textContent = label;
+    c.addEventListener('click', (e) => { e.stopPropagation(); apply(act); });
+    b.appendChild(c);
+  });
+  if (list.length > 1) {
+    const r = document.createElement('button'); r.type = 'button'; r.className = 'chip chip-all'; r.textContent = P ? 'Back to the start' : 'Reset all';
+    r.addEventListener('click', (e) => { e.stopPropagation(); set({ pick: 'all', hide: [], col: 'dataset', global: {}, per: {}, zoom: null }); });
+    b.appendChild(r);
+  }
 }
 
 export function mobilePanel() {
   const sheet = $('msheet'); if (!sheet) return;
+  document.body.classList.add('has-showing'); // the chips below the title replace the site-wide changes bar on the map
   const mq = window.matchMedia(PHONE);
   document.body.classList.toggle('touch', window.matchMedia('(pointer: coarse)').matches);
   sheet.querySelectorAll('[data-mtab]').forEach((b) => b.addEventListener('click', () => select(b.dataset.mtab)));
