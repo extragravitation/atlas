@@ -15,3 +15,8 @@
   - If none exists by 2026-12-01T17:50:37Z (72 h after the seed time), the drand mainnet fallback applies. That is the round with the earliest time at or after 17:50:37Z.
   - "Unreachable" is read here as "no qualifying pulse can be obtained". The server answering without publishing does not count as reachable. This reading is recorded now, before any qualifying value exists from either source.
 - **Nothing is drawn.** No sample row is known. The freeze of plan §1 continues until the readings end.
+
+## Seed status, 2026-11-29 18:06 UTC
+
+- Still no qualifying NIST pulse. Chain 2's latest is still index 2044989, stamped 2026-11-26T18:08:00Z, and `/pulse/time/1795888237000` returns 404. The plan (§2.3, as recorded on 2026-11-28) still applies: wait for NIST until 2026-12-01T17:50:37Z, then fall back to drand. Nothing is drawn.
+- **Site changes merged since the trigger commit,** to be listed as differences in the result (plan §1): #264, #265, #266 and #267. All are interface and navigation work, with no methods text or package data.
