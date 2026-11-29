@@ -441,19 +441,33 @@ export async function start() {
   $('card-clear').addEventListener('click', () => set({ sel: null }));
   const fig = $('fig'), tip = $('tip'), box = $('figbox');
   wireZoom(fig);
-  fig.addEventListener('mousemove', (ev) => {
-    if (brush || pinch || panning) return;
-    const h = nearest(ev); hover = h; draw();
-    if (!h) { tip.hidden = true; return; }
+  // iOS Safari treats a tap whose emulated mousemove changes the page (here: showing the tooltip)
+  // as a hover and then drops the click, so the first tap on a point never selected it. Touch
+  // taps therefore skip the hover path; the click handler selects and shows the tooltip itself.
+  let lastTouch = -1e9;
+  fig.addEventListener('pointerdown', (ev) => { if (ev.pointerType !== 'mouse') lastTouch = Date.now(); }, { capture: true });
+  const fromTouch = () => Date.now() - lastTouch < 1500;
+  const tipFor = (h, touch) => {
     const q = h.q, r = h.r, name = r.system_id ? h.d.sysById[r.system_id].name_in_source : (LBL.bin + (r.x_kids1000_rar_sample ? ' · ' + r.x_kids1000_rar_sample.replace(/_/g, ' ') : ''));
     const Pp = PROPS[state.col], pv = Pp ? Pp.get(h.d, r) : null;
     const propLine = Pp ? `<br>${Pp.label.replace(/ \(.*\)$/, '')}: ${pv === null || pv === undefined ? 'not given' : Pp.kind === 'cont' ? Pp.fmt(pv) : pv}` : '';
     const proj = r.r_kind === 'projected', Pl = plain();
     const extra = propLine + (state.view === 'mass' ? (proj ? `<br>M_E, projected ${sci(massOf(q.g_obs, q.r_kpc))} M☉<br>M_bar(&lt;R_E), projected ${sci(massOf(q.g_bar, q.r_kpc))} M☉` : `<br>M_g,obs(&lt;r) ${sci(massOf(q.g_obs, q.r_kpc))} M☉<br>M_bar(&lt;r) ${sci(massOf(q.g_bar, q.r_kpc))} M☉`) : state.view === 'speed' ? `<br>V_obs ${speedOf(q.g_obs, q.r_kpc).toFixed(1)} km s⁻¹` : '');
-    showTip(tip, box, `<b>${name}</b>${state.pick !== 'all' && r.system_id ? '<br><span class="muted">' + (state.pick === 'outer' ? 'Outermost measured radius' : 'First measured radius ≥ ' + LIGHT_K + ' × half-light radius') + '</span>' : ''}<br>${proj ? LBL.ds[h.d.key][+Pl] : h.d.title.split(':')[0]}${r.r_kpc !== null && r.r_kpc !== undefined ? (proj ? ' · R_E = ' : ' · r = ') + (q.r_kpc < 10 ? q.r_kpc.toFixed(2) : Math.round(q.r_kpc)) + ' kpc' : ''}<br>g_obs ${r.limit === 'upper' ? '< ' : ''}${sci(q.g_obs)} m s⁻²${r.limit === 'upper' ? (plain() ? ' (upper limit)' : ' (upper limit: the source gives only a limit on the dispersion)') : ''}<br>g_bar ${sci(q.g_bar)} m s⁻²${extra}<br>g_obs / g_bar ${(q.g_obs / q.g_bar).toFixed(2)}${proj ? '<br><span class="muted">' + LBL.projTip[+Pl] + '</span>' : ''}${r.flags ? '<br><span style="color:var(--flag)">Flagged: ' + r.flags.replace(/;/g, ', ') + '</span>' : ''}<br><span class="muted">${r.measurement_id}</span>${r.system_id ? '<br><span class="muted">Click to select</span>' : ''}`, h.x, h.y);
+    showTip(tip, box, `<b>${name}</b>${state.pick !== 'all' && r.system_id ? '<br><span class="muted">' + (state.pick === 'outer' ? 'Outermost measured radius' : 'First measured radius ≥ ' + LIGHT_K + ' × half-light radius') + '</span>' : ''}<br>${proj ? LBL.ds[h.d.key][+Pl] : h.d.title.split(':')[0]}${r.r_kpc !== null && r.r_kpc !== undefined ? (proj ? ' · R_E = ' : ' · r = ') + (q.r_kpc < 10 ? q.r_kpc.toFixed(2) : Math.round(q.r_kpc)) + ' kpc' : ''}<br>g_obs ${r.limit === 'upper' ? '< ' : ''}${sci(q.g_obs)} m s⁻²${r.limit === 'upper' ? (plain() ? ' (upper limit)' : ' (upper limit: the source gives only a limit on the dispersion)') : ''}<br>g_bar ${sci(q.g_bar)} m s⁻²${extra}<br>g_obs / g_bar ${(q.g_obs / q.g_bar).toFixed(2)}${proj ? '<br><span class="muted">' + LBL.projTip[+Pl] + '</span>' : ''}${r.flags ? '<br><span style="color:var(--flag)">Flagged: ' + r.flags.replace(/;/g, ', ') + '</span>' : ''}<br><span class="muted">${r.measurement_id}</span>${r.system_id ? (touch ? '<br><span class="muted">Selected</span>' : '<br><span class="muted">Click to select</span>') : ''}`, h.x, h.y);
+  };
+  fig.addEventListener('mousemove', (ev) => {
+    if (brush || pinch || panning || fromTouch()) return;
+    const h = nearest(ev); hover = h; draw();
+    if (!h) { tip.hidden = true; return; }
+    tipFor(h, false);
   });
   fig.addEventListener('mouseleave', () => { hover = null; tip.hidden = true; draw(); });
-  fig.addEventListener('click', (ev) => { if (suppressClick) { suppressClick = false; return; } const h = nearest(ev); if (h && h.r.system_id) set({ sel: h.r.system_id }); });
+  fig.addEventListener('click', (ev) => {
+    if (suppressClick) { suppressClick = false; return; }
+    const h = nearest(ev), touch = fromTouch();
+    if (touch) { hover = h; if (h) tipFor(h, !!h.r.system_id); else tip.hidden = true; }
+    if (h && h.r.system_id) set({ sel: h.r.system_id }); else if (touch) draw();
+  });
   wireSliders();
   onChange(render);
   window.addEventListener('atlas-theme', render); window.addEventListener('atlas-layer', render);
