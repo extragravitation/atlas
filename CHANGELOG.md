@@ -4,6 +4,8 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
 
 ## Unreleased
 
+- **D-126:** two new lenses are ruled, to be built after the audit v4 readings: the assumption envelope and the systematics lens. Their parameters and a property rule are fixed in advance. The exploratory previews are kept in `docs/exploratory/2026-11-29-lens-previews/`.
+
 - **Home page, datasets list:** a seventh entry, "Planned", with a dashed dot and a link to Coverage. It names the kinds still without data, taken from the frozen taxonomy (A0, A1, A2, A7, A8, A10) and the cosmic-epoch gap.
 
 - **Navigation:** the scale strip is in the main navigation, second after the map ("Scale strip"; plain layer "Size strip"). The map links to it under the legend. Before, only the footer and one line on the home page linked to it.
