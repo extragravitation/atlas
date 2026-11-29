@@ -482,7 +482,7 @@ function syncSysControls() {
 }
 
 // The numbers under the chart for the two D-126 lenses; hidden for the others.
-const f2 = (v) => (v === null || v === undefined || !isFinite(v) ? '–' : (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(2));
+const f2 = (v) => { if (v === null || v === undefined || !isFinite(v)) return '–'; const t = Math.abs(v).toFixed(2); return t === '0.00' ? '0.00' : (v > 0 ? '+' : '−') + t; };
 function lensStats(v, P, ENVD) {
   const el = $('lens-stats'); if (!el) return;
   if (v === 'env' && ENVD) {
@@ -496,8 +496,8 @@ function lensStats(v, P, ENVD) {
     const { d, p, props } = sysCtx, st = sysStats(d, p), k = props.length, chance = Math.round((1 - Math.pow(0.95, k)) * 100);
     let body;
     if (st.kind === 'num') body = `${P ? 'Rank correlation' : 'Spearman rank correlation'} ρ = ${f2(st.rho)} <span class="muted">(95%: ${f2(st.rci[0])} to ${f2(st.rci[1])})</span> · ${st.n} ${P ? 'objects' : 'systems'}`;
-    else body = `<table class="envtab"><thead><tr><th>${P ? 'Group' : 'Group'}</th><th>n</th><th>${P ? 'Middle value' : 'Median offset'}</th><th>${P ? 'Difference from' : 'Difference from'} ${st.ref}</th></tr></thead><tbody>` + st.groups.map((gr) => `<tr><td>${gr.key}</td><td>${gr.n}</td><td>${f2(gr.med)}${gr.ci ? ` <span class="muted">(${f2(gr.ci[0])} to ${f2(gr.ci[1])})</span>` : ' <span class="muted">(under 5)</span>'}</td><td>${gr.key === st.ref ? '<span class="muted">reference</span>' : gr.diff !== undefined ? `${f2(gr.diff)} <span class="muted">(${f2(gr.dci[0])} to ${f2(gr.dci[1])})</span>` : '<span class="muted">–</span>'}</td></tr>`).join('') + '</tbody></table>';
-    el.innerHTML = `<p>${body}</p><p class="small muted">${P ? `This group has ${k} properties to look at. With that many, about ${chance}% of the time one of them will look different by chance alone. Intervals are 95%.` : `${k} properties offered for this dataset (D-126 rule 3); with ${k}, about ${chance}% of views would show one interval excluding zero by chance (1 − 0.95^${k}). Intervals: bootstrap 95%, ${SYS.boot.toLocaleString('en')} resamples, fixed seed. No p-values are given.`}</p>`;
+    else body = `<table class="envtab"><thead><tr><th>${P ? 'Kind' : 'Group'}</th><th>n</th><th>${P ? 'Middle value' : 'Median offset'}</th><th>${P ? 'Difference from' : 'Difference from'} ${st.ref}</th></tr></thead><tbody>` + st.groups.map((gr) => `<tr><td>${gr.key}</td><td>${gr.n}</td><td>${f2(gr.med)}${gr.ci ? ` <span class="muted">(${f2(gr.ci[0])} to ${f2(gr.ci[1])})</span>` : ' <span class="muted">(under 5)</span>'}</td><td>${gr.key === st.ref ? '<span class="muted">reference</span>' : gr.diff !== undefined ? `${f2(gr.diff)} <span class="muted">(${f2(gr.dci[0])} to ${f2(gr.dci[1])})</span>` : '<span class="muted">–</span>'}</td></tr>`).join('') + '</tbody></table>';
+    el.innerHTML = `<p>${body}</p><p class="small muted">${P ? `This dataset has ${k} properties to compare. Even if none of them mattered, there would be about a ${chance}% chance that at least one would look different just by luck. The bars show the likely range of each middle value (95%).` : `${k} properties are offered for this dataset (D-126 rule 3). If none had any effect, the chance that at least one of them would show a 95% interval excluding zero is about ${chance}% (1 − 0.95^${k}, treating them as independent). Intervals: bootstrap 95%, ${SYS.boot.toLocaleString('en')} resamples, fixed seed. No p-values are given.`}</p>`;
     el.hidden = false; return;
   }
   el.hidden = true; el.innerHTML = '';

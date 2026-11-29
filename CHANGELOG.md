@@ -4,7 +4,7 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
 
 ## Unreleased
 
-- **Map, two new lenses (D-126, amended 2026-11-29).** *Envelope* (plain: "Assumptions") draws each measurement as a line across its dataset's published assumption ranges, with running medians at the low ends, the defaults and the high ends, and a table of how far each point and the pattern move. *Systematics* (plain: "How measured") plots each system's median offset from its dataset's running median at the same g_bar against a property its source records, with quintile or group medians, bootstrap 95% intervals, Spearman ρ and the 1 − 0.95ᵏ note. Both are linked in the view URL. The built numbers match the exploratory previews.
+- **Map, two new lenses (D-126, amended 2026-11-29).** *Envelope* (plain: "Assumptions") draws each measurement as a line across its dataset's published assumption ranges, with running medians at the low ends, the defaults and the high ends, and a table of how far each point and the pattern move. *Systematics* (plain: "Compare") plots each system's median offset from its dataset's running median at the same g_bar against a property its source records, with quintile or group medians, bootstrap 95% intervals, Spearman ρ and the 1 − 0.95ᵏ note. Both are linked in the view URL. The built numbers match the exploratory previews.
 
 - **D-126:** two new lenses are ruled, to be built after the audit v4 readings: the assumption envelope and the systematics lens. Their parameters and a property rule are fixed in advance. The exploratory previews are kept in `docs/exploratory/2026-11-29-lens-previews/`.
 

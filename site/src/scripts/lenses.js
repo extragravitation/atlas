@@ -100,7 +100,7 @@ const PROPS = {
     P('feh', 'Metallicity [Fe/H]', 'Metal content [Fe/H]', 'num', num((s) => s.metallicity_feh)),
     P('ebv', 'Reddening E(B−V) (mag)', 'Dust reddening (mag)', 'num', num((s) => s.x_gc_baumgardt_ebv_mag)),
     P('rh', 'Half-light radius r_h (pc)', 'Half-light size (pc)', 'num', num(prop('r_h_pc')), true),
-    P('core', 'Core collapse (Harris)', 'Collapsed core (Harris)', 'cat', (s) => (prop('harris_core_flag')(s) ? 'core-collapsed' : 'not flagged')),
+    P('core', 'Core-collapse flag (Harris)', 'Core flag in the Harris catalogue', 'cat', (s) => { const v = prop('harris_core_flag')(s); return v === 'c' ? 'c (core-collapsed)' : v === 'c:' ? 'c: (possibly core-collapsed)' : v === null || v === '' ? 'no flag' : String(v); }),
   ],
   'aeg-d-strong-lensing': [
     P('class', 'Class in source', 'Type as the source gives it', 'cat', (s) => s.class_in_source || null),
@@ -172,7 +172,7 @@ export function sysStats(d, p) {
     const X = pts.map((q) => (p.log ? (q.x > 0 ? Math.log10(q.x) : NaN) : q.x)), keep = X.map((v) => isFinite(v));
     const P2 = pts.filter((_, i) => keep[i]), x = X.filter((_, i) => keep[i]), y = P2.map((q) => q.y);
     const sx = [...x].sort((a, b) => a - b), edges = [0, 0.2, 0.4, 0.6, 0.8, 1].map((q) => quantile(sx, q)), bins = [];
-    for (let i = 0; i < 5; i++) { const yy = [], xx = []; x.forEach((v, j) => { if (v >= edges[i] && v <= edges[i + 1]) { xx.push(v); yy.push(y[j]); } }); if (yy.length) bins.push({ x: median(xx), med: median(yy), ci: bootCI(median, [yy], R), n: yy.length }); }
+    for (let i = 0; i < 5; i++) { const yy = [], xx = []; x.forEach((v, j) => { if (v >= edges[i] && (i === 4 ? v <= edges[5] : v < edges[i + 1])) { xx.push(v); yy.push(y[j]); } }); if (yy.length) bins.push({ x: median(xx), med: median(yy), ci: bootCI(median, [yy], R), n: yy.length }); }
     const rho = spearman(x, y), rci = bootCI(spearman, [x, y], R);
     res = { kind: 'num', pts: P2.map((q, i) => ({ ...q, px: x[i] })), bins, rho, rci, n: x.length };
   } else {
