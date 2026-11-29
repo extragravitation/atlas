@@ -4,6 +4,8 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
 
 ## Unreleased
 
+- **Navigation:** the scale strip is in the main navigation, second after the map ("Scale strip"; plain layer "Size strip"). The map links to it under the legend. Before, only the footer and one line on the home page linked to it.
+
 - Interface audit, second part:
   - **Phone header:** the brand and a ☰ menu, which holds the pages, search, reading layer and theme. The preview notice is one line ("Preview · not yet reviewed · What this is"). On the map, the kicker is hidden and the title is smaller, so the chart now starts on the first screen (top at 451 px of 664 on an iPhone 13; before, below it).
   - **Map "Showing" line:** settings that differ from the default appear as chips, each cleared with one tap, plus "Reset all". On the map these replace the site-wide changes bar.
