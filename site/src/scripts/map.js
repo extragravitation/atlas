@@ -457,6 +457,7 @@ function draw() {
 // Each lens's own controls are shown with that lens only, whichever lens came before.
 function lensControls(v) {
   const show = { envctl: v === 'env', envkey: v === 'env', sysctl: v === 'sys' };
+  if (v !== 'sys') { const ch = $('sys-ch'); if (ch) ch.hidden = true; }
   for (const [id, on] of Object.entries(show)) { const el = $(id); if (el) el.hidden = !on; }
   if (v !== 'env' && v !== 'sys') { const st = $('lens-stats'); if (st) { st.hidden = true; st.innerHTML = ''; } }
 }
@@ -493,6 +494,7 @@ function drawSys(g, W, L, T, pw, ph, narrow, P) {
   if (!sysCtx) { geom = null; return; }
   const { d, p } = sysCtx, st = sysStats(d, p), c = colorFor(d, d.rows[0]);
   syncSysControls();
+  const ch = $('sys-ch'); if (ch) { ch.hidden = !anyChange(D.datasets); ch.textContent = P ? 'Your assumption changes are kept but not used here: this view always uses the sources’ own settings.' : 'Your assumption changes are not applied in this lens: offsets use the sources’ defaults (D-126 rule 2). They still apply in the other lenses.'; }
   const ys = st.pts.map((q) => q.y), ylo = Math.min(-1, Math.floor((Math.min(...ys) - 0.05) * 10) / 10), yhi = Math.max(0.6, Math.ceil((Math.max(...ys) + 0.05) * 10) / 10);
   let rg, xfmt = null, xstep;
   if (st.kind === 'num') {

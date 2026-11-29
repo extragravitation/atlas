@@ -139,6 +139,7 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
       </div>
       <div class="scope" data-tab="sliders">
         <p class="cap"><L t="Assumptions · whole datasets" p="Assumptions you can change" /></p>
+        <p class="sysnote small"><L t="Not used by the Systematics lens: its offsets are computed at the sources’ defaults (D-126 rule 2). Your settings are kept and apply again in the other lenses." p="The Compare view always uses the sources’ own settings, so these sliders don’t change it. Your settings are kept for the other views." /></p>
         <p class="small"><L t="One value for every system in the dataset, as the sources adopt it. Distance and inclination are set per galaxy, on each galaxy’s own page." p="Each slider changes one assumption for every system in a dataset. Distance and tilt are set one galaxy at a time, on its own page." /></p>
         <div style="display:flex;flex-direction:column;gap:12px;margin-top:10px">
           {sliderGroups.map((gp) => <details class="slgroup" open><summary><span><L t={gp.t} p={gp.p} /></span><span class="slcount"></span></summary><div class="slgroup-body">{gp.items.map(({ a, dataset }) => <Slider a={a} dataset={dataset} />)}</div></details>)}
@@ -174,6 +175,7 @@ const nWords = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'ei
           <p class="lensone" data-lens-one="sys" hidden><L t="Each system’s offset from its dataset’s running median at the same g_bar, against a property its source records." p="Each mark is one galaxy or cluster: how far above or below its dataset’s usual pattern it sits, set against one thing its source records about it, such as how it was measured, its brightness or its size." /></p>
           <div class="envctl" id="envctl" hidden><span class="envlab"><L t="Show" p="Show" /></span><div class="chips" id="env-chips" role="group" aria-label="Dataset shown in the envelope"></div></div>
           <p class="envkey" id="envkey" hidden><span class="envlab"><L t="Running medians" p="Middle of the pattern" /></span><span><svg width="28" height="8" aria-hidden="true"><line x1="1" y1="4" x2="27" y2="4" stroke="currentColor" stroke-width="2.2"/></svg><L t="defaults" p="usual settings" /></span><span><svg width="28" height="8" aria-hidden="true"><line x1="1" y1="4" x2="27" y2="4" stroke="currentColor" stroke-width="2.2" stroke-dasharray="9 5"/></svg><L t="all at minimum" p="low ends" /></span><span><svg width="28" height="8" aria-hidden="true"><line x1="2" y1="4" x2="27" y2="4" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="0.1 5"/></svg><L t="all at maximum" p="high ends" /></span></p>
+          <p class="small sysch" id="sys-ch" role="status" hidden></p>
           <div class="sysctl" id="sysctl" hidden>
             <label><span><L t="Dataset" p="Dataset" /></span><select class="sel" id="sys-ds"></select></label>
             <label><span><L t="Property" p="Compare by" /></span><select class="sel" id="sys-prop"></select></label>

@@ -480,3 +480,9 @@ body.explore .envctl > .envlab, body.explore .envkey > .envlab { display: none; 
 body.explore .envkey { font-size: 12px; gap: 2px 12px; margin: 4px 0 0; }
 body.explore .envkey svg { width: 20px; }
 body.explore .envctl { padding-right: 52px; }
+/* Systematics lens: the assumption sliders do not apply (D-126 rule 2), and the rail says so. */
+.sysnote { display: none; }
+body[data-lens=sys] .sysnote { display: block; padding: 8px 10px; border-left: 3px solid var(--sel); background: var(--panel); border-radius: 4px; color: var(--ink); }
+body[data-lens=sys] .sysnote ~ * { opacity: .55; }
+.sysch { padding: 6px 10px; border-left: 3px solid var(--sel); background: var(--panel); border-radius: 4px; }
+.sysch[hidden] { display: none; } .sysch { margin: 8px 0 0; }
