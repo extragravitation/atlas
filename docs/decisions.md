@@ -2769,6 +2769,46 @@ The values are unaffected. The package is merged but not released.
 
    It is frozen with the trigger commit once the v0.4 text work is merged, and the seed follows 24 h later (as D-116).
 
+## D-126 — Two new lenses: the assumption envelope and the systematics lens
+
+**Ruling (2026-11-29, UTC−06:00, JvH).** "I want them. Make sure we are being truly neutral." The design below is Claude's, on JvH's instruction to make the neutral and scientifically respectable choices. JvH rules it by merging this entry.
+
+**Why.** The envelope answers the first question a referee asks: how much of what is shown depends on the published assumptions, point by point and as a population. The systematics lens is the standard null check: does a system's offset at fixed g_bar depend on how, or how well, it was observed? Both describe the data and take no side.
+
+**Rules.**
+1. **Assumption envelope.**
+   - **Lines:** each measurement is drawn as a line from its value with every dataset-wide adjustable assumption at its registered minimum to its value with every one at its registered maximum. The values are computed by the registry's own formula text.
+   - **Three running medians of log (g_obs / g_bar) per dataset:** at the sources' defaults, at all minima, and at all maxima.
+   - **Binning:** in log g_bar, 0.25 dex wide for datasets with at least 200 plotted points and 0.4 dex otherwise. A bin needs at least 8 points (4 for the smaller datasets).
+   - **Two numbers per dataset:** the median per-point span, and the median vertical distance between the minimum and maximum running medians where both exist ("each point moves", "the pattern at fixed g_bar moves").
+   - **Excluded:** distance and inclination, which are measurement uncertainties, not assumptions.
+   - **Left out and counted:** points whose g_obs or g_bar is ≤ 0 at a range end.
+   - **No envelope:** datasets without adjustable assumptions say so.
+   - **Wording:** the ranges are stated to be the sources' published ranges, not statistical intervals.
+2. **Systematics lens.**
+   - **Available for:** datasets with at least 20 plotted systems that have per-system properties. At present that is SPARC, the dwarfs, the globular clusters and the strong lenses.
+   - **Offset per point:** log (g_obs / g_bar) minus the median of the same dataset's points within ±0.1 dex in log g_bar. That is a running median of the data, not a fitted relation.
+   - **One value per system:** the median offset of its points.
+   - **Continuous properties:** quintile bins, each with its median and a bootstrap 95% interval (2,000 resamples, fixed seed). Also the Spearman rank correlation with a bootstrap 95% interval.
+   - **Categorical properties:** each group's median, with a bootstrap 95% interval when the group has at least 5 systems; groups under 5 are drawn as open markers. Also the median difference from the largest group, with a 95% interval, for every group of at least 5.
+   - **Statistics:** no p-values and no word "significant". Every view states how many properties are shown, and that with k properties about 1 − 0.95ᵏ of views would show one interval excluding zero by chance.
+3. **Which properties (the property rule).**
+   - **Every per-system property** the source records, whose values come from the source, not computed by the Atlas, and that is either:
+     - a condition of the observation: how, from what data or how well it was measured, such as distance method, inclination, quality flag, redshift method, line-of-sight dataset; or
+     - an observed global quantity of the system as tabulated: luminosity, surface brightness, size, metallicity, redshift.
+   - **Excluded:** identifiers, free text, Atlas flags and Atlas-derived quantities.
+   - **Thresholds:** a continuous property needs values for at least 20 systems; a categorical one needs at least two groups of 5 or more.
+   - **Order:** all eligible properties are offered, in the order of the source's table, never ranked by effect.
+4. **Neutral presentation, for both lenses.**
+   - **No fitted curves:** no relation, interpolating function or halo model is drawn.
+   - **Channels:** dynamics and lensing are never pooled.
+   - **Words:** "running median", not "relation" or a named relation; "offset", not "residual from".
+   - **Styling:** no colour or emphasis that depends on a result; every property looks the same whatever it shows.
+   - **Plain-language text** says what is shown and never suggests a cause.
+   - **Every parameter above** is shown on the view or one tap away.
+5. **What was known.** Exploratory previews were made on 2026-11-29 before these rules (`docs/exploratory/2026-11-29-lens-previews/`). They used the bins and window above, and four SPARC properties: inclination, surface brightness, distance method and Q. Their results were seen: no clear dependence on the first three, and Q = 3 about 0.47 dex lower. That is why rule 3 takes every eligible property and no selection, and why no threshold here was set from a result.
+6. **When.** These are new site features, built after the audit v4 readings end and released no earlier than v0.4. Their parameters are fixed here; a change is a new decision.
+
 ## Release record — v0.3 (2026-11-27)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.
