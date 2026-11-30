@@ -2814,6 +2814,22 @@ The values are unaffected. The package is merged but not released.
 - **Rule 3a, added.** A property derived from the same measurements as g_obs is excluded, because its correlation with the offset is partly built in. For SPARC this removes V_flat, which is read from the same rotation curve.
 - **Rule 2, clarified.** Upper limits are left out of the offsets: an upper limit is not a value, so it has no offset. Points not plotted at the sources' defaults (g ≤ 0) are not in the envelope count "left out at a range end"; the map's own note already counts them.
 
+## D-127 — Patterns P2/P3: the frozen test is withdrawn before it was run
+
+**Ruling (2026-11-29 22:09, UTC−06:00, JvH).** "Ok.", in answer to Claude's question whether to withdraw the P2/P3 test as frozen prematurely. **Proposed by** Claude (2026-11-29), on JvH's view that the test was devised prematurely. **Adopted.**
+
+**Rules.**
+1. **Withdrawn, not run.** The P2 (baryonic Tully–Fisher relation) and P3 (flat rotation curves) criteria and reproduction test (D-085; `docs/patterns/P2_P3_CRITERIA.md`, frozen 2026-11-02, SHA-256 `53c88ba3bcfd214a34274c31915c6083735e8341507136946c65124109b56979`) will not be run.
+2. **Kept as frozen.** The document and `data/frozen/patterns-p2-p3.json` are not edited or deleted; the hash above still verifies. A notice beside them, `docs/patterns/P2_P3_WITHDRAWN.md`, says the test is withdrawn and links here.
+3. **On any ledger of tests** it appears as "withdrawn before running", with this entry as the reason, not left out.
+4. **Patterns P2 and P3 are not dropped.** D-085 still applies: a pattern page reproduces the authors' published version under a frozen test before extending. If P2 or P3 is reopened, its test is designed anew, after the error budget and audit v4, and frozen again under a new decision.
+
+**Reason.** The test was frozen on 2026-11-02, before the error budget (D-080 WP2) and the independent audits, which D-085 item 8 later placed ahead of all pattern work. Its design predates the uncertainty model and data standard 3.0.0 that any pattern page would now use. A test that would be redesigned before use should be withdrawn openly rather than run for form's sake. Withdrawing an unrun test is not re-scoring: the freeze forbids changing or dropping a test after its result is seen, and no result exists.
+
+**Data seen.** None. The Atlas has computed no V_f and has not opened the per-galaxy rows of `BTFR_Lelli2019.mrt` (the anchor table is not in the repository; no pipeline code computes V_f). What had been seen at the freeze is listed in the frozen document's own "Seen so far" section and has not grown.
+
+**Alternatives rejected.** Run it as frozen (its design is superseded, so a result would mislead in either direction); edit the frozen document (breaks the hash and the record); delete it (hides a commitment the Atlas made).
+
 ## Release record — v0.3 (2026-11-27)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.
