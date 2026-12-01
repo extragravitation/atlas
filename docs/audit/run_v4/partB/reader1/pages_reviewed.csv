@@ -1,0 +1,33 @@
+page,reviewed,notes
+index.html,yes,"Read fully, both layers, chart labels and alt text. Dataset cards link to the dataset pages. Plain release status leaves out that the neutrality check passed (minor)."
+map/index.html,yes,"Read the controls, lens descriptions, slider text, legends and figure captions in both layers, and scanned the map JS strings. The Systematics lens's quintile medians are drawn over continuous points, so I did not count them as binning."
+about/index.html,yes,"Read the charter, related compilations, authorship, interests, review, privacy, citation and corrections, and skimmed the changelog (technical by design, said in the plain layer). Not neutrality: 'Version 0.1 is a preliminary pre-release' sits next to a v0.3 citation."
+methods/index.html,yes,"Read fully. The 'mass discrepancy' note is used once, correctly."
+methods/aeg-d-dwarfs/index.html,yes,"Read the constants, steps, special cases and plain section; sampled the per-system input table. No new finding; the exclusion-hedge issue is logged on the dwarf dataset page."
+methods/aeg-d-gc-baumgardt/index.html,yes,"Read fully. 'Lowered isothermal sphere' is the King model's own name, used as the method."
+methods/aeg-d-kids1000-rar/index.html,yes,Read fully. No findings.
+methods/aeg-d-sparc/index.html,yes,Read fully. No findings.
+methods/aeg-d-strong-lensing/index.html,yes,"Read fully. It uses 'flat cosmology', consistent with D-125. No findings."
+methods/aeg-d-xcop/index.html,yes,Read fully.
+known-issues/index.html,yes,"Read every issue in both layers; skipped the long measurement-ID lists. The intro says every affected measurement 'carries a flag', but #124 (109 rows) lists no flag."
+for-data-providers/index.html,yes,Read fully. No findings.
+coverage/index.html,yes,"Read fully, including the frozen taxonomy, matrix, epoch gap, selection protocol and release gate. Kinds are defined by morphology and method, not by result. The A0 'anomalous' wording is frozen text with a D-122 note. No findings."
+reproduction/index.html,yes,"Read the summary tiles, every dataset entry's status and establishes lines in both layers, and the audit paragraph."
+tests/index.html,yes,Read fully.
+datasets/index.html,yes,Read fully. Counts agree with the other pages. The dwarf card title carries a stale v2 label (logged on the dwarf dataset page). No separate finding.
+datasets/aeg-d-dwarfs/v3/index.html,yes,"Read the summary, validation result, D-097 table, uncertainties, assumptions, issues, selection and inventory; sampled the 113-source list."
+datasets/aeg-d-gc-baumgardt/v3/index.html,yes,"Read the summary, uncertainties, assumptions, issues, selection and inventory; sampled the 169-source list."
+datasets/aeg-d-kids1000-rar/v3/index.html,yes,Read fully except the checksum list. 'Flat ΛCDM' and 'RAR' appear only in source quotations or titles (allowed).
+datasets/aeg-d-sparc/v3/index.html,yes,Read fully except the checksum list. The selection figure caption is neutral.
+datasets/aeg-d-strong-lensing/v3/index.html,yes,"Read the summary, tests, lens funnel, reported checks, selection and inventory; sampled the uncertainties and source list. Minor: the inventory says wording is 'corrected at re-issue' on the re-issued page."
+datasets/aeg-d-xcop/v3/index.html,yes,Read fully except the checksums. The one-way hydrostatic-bias slider follows the source's stated range (not flagged).
+systems/aeg-s-000102/index.html,yes,Read fully (SPARC galaxy). Chart is rendered client-side; checked its strings in the JS bundles.
+systems/aeg-s-000083/index.html,yes,Read fully (SPARC galaxy). Same template as aeg-s-000102.
+systems/aeg-s-000182/index.html,yes,"Read fully (X-COP cluster, recorded not plotted). Centroid shift kept continuous. No findings."
+systems/aeg-s-000181/index.html,yes,Read fully (X-COP A2142).
+systems/aeg-s-000441/index.html,yes,"Read fully (lens, recorded not plotted)."
+systems/aeg-s-000588/index.html,yes,Read fully (lens in the epoch gap).
+systems/aeg-s-000285/index.html,yes,"Read fully (globular cluster, not plotted for coverage). No findings."
+systems/aeg-s-000209/index.html,yes,"Read fully (globular cluster, ratio 0.44)."
+systems/aeg-s-000381/index.html,yes,"Read fully (dwarf, Fornax)."
+systems/aeg-s-000349/index.html,yes,"Read fully (dwarf, And IX)."
