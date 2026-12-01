@@ -1,0 +1,3 @@
+# Audit v4: deviations and findings about the procedure
+
+1. **Audit v3's brief differed from its plan by one word (finding about v3, found 2026-12-01 before any v4 packet was built).** Plan v3 §2.6 begins "You are auditing one measurement of a public dataset". The packet builder's built-in brief, which v3 used, begins "You are auditing measurements of a public dataset". The rest of the text is identical (checked mechanically). v3's RUN_STEPS described the brief as "exactly as written". The difference does not touch any instruction about inputs, methods, constants or reporting; it is recorded so v3's record is accurate. v4 passes the plan's exact text (`BRIEF.md`).
