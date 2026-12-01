@@ -1,0 +1,75 @@
+measurement_id,input,value,unit,file,place,at_locator
+aeg-d-strong-lensing/v3/m000039,theta_E (bSIE),1.49,arcsec,J_ApJ_682_964_table5.tsv,table5 row J1112+0826 (file line 78) col bSIE,yes
+aeg-d-strong-lensing/v3/m000039,z_l (zFG),0.2730,,J_ApJ_682_964_table4.tsv,table4 row J1112+0826 (file line 111) col zFG,yes
+aeg-d-strong-lensing/v3/m000039,z_s (zBG),0.6295,,J_ApJ_682_964_table4.tsv,table4 row J1112+0826 (file line 111) col zBG,yes
+aeg-d-strong-lensing/v3/m000039,M*Chab(<R_E) (MChaBC2),18,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J1112+0826 (file line 109) col MChaBC2; e_=1 E_=2,yes
+aeg-d-strong-lensing/v3/m000039,"M*Sal(<R_E) (MSalBC2) [slider only, not used]",31,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J1112+0826 (file line 109) col MSalBC2; e_=3 E_=3,yes
+aeg-d-strong-lensing/v3/m000039,"R_e [carried, not used]",1.50,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,Table 4 obstable line 1900 col R_e,yes
+aeg-d-strong-lensing/v3/m000039,cosmology,"H0=70, Om=0.3",km/s/Mpc,0805.1931v1.pdf,§1 last paragraph (p.2),yes
+aeg-d-strong-lensing/v3/m000055,theta_E (bSIE),1.45,arcsec,J_ApJ_682_964_table5.tsv,table5 row J1218+0830 (file line 86) col bSIE,yes
+aeg-d-strong-lensing/v3/m000055,z_l (zFG),0.1350,,J_ApJ_682_964_table4.tsv,table4 row J1218+0830 (file line 127) col zFG,yes
+aeg-d-strong-lensing/v3/m000055,z_s (zBG),0.7172,,J_ApJ_682_964_table4.tsv,table4 row J1218+0830 (file line 127) col zBG,yes
+aeg-d-strong-lensing/v3/m000055,M*Chab(<R_E) (MChaBC2),6,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J1218+0830 (file line 117) col MChaBC2; e_=1 E_=2,yes
+aeg-d-strong-lensing/v3/m000055,"M*Sal(<R_E) (MSalBC2) [slider only, not used]",10,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J1218+0830 (file line 117) col MSalBC2; e_=2 E_=3,yes
+aeg-d-strong-lensing/v3/m000055,"R_e [carried, not used]",3.18,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,Table 4 obstable line 1916 col R_e,yes
+aeg-d-strong-lensing/v3/m000055,cosmology,"H0=70, Om=0.3",km/s/Mpc,0805.1931v1.pdf,§1 last paragraph (p.2),yes
+aeg-d-strong-lensing/v3/m000107,theta_E (b_SIE),1.14,arcsec,apjaa9794t2_ascii.txt,Table 2 row SDSSJ1010+3124 (line 21) col 2 b_SIE,yes
+aeg-d-strong-lensing/v3/m000107,log10 M_Ein,11.21,log10 Msun,apjaa9794t2_ascii.txt,Table 2 row SDSSJ1010+3124 (line 21) col 7,yes
+aeg-d-strong-lensing/v3/m000107,log10 M*Chab (total),11.68,log10 Msun,apjaa9794t2_ascii.txt,Table 2 row SDSSJ1010+3124 (line 21) col 8,yes
+aeg-d-strong-lensing/v3/m000107,z_L,0.1668,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1010+3124 (line 52) col 3,yes
+aeg-d-strong-lensing/v3/m000107,z_S [selection only],0.4245,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1010+3124 (line 52) col 4,yes
+aeg-d-strong-lensing/v3/m000107,R_eff (deV),3.26,arcsec,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1010+3124 (line 52) col 8,yes
+aeg-d-strong-lensing/v3/m000107,Classification [selection],E-S-A,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1010+3124 (line 52) col 11,yes
+aeg-d-strong-lensing/v3/m000107,cosmology,"H0=70, Om=0.274",km/s/Mpc,1711.00072v2.pdf,§1 last paragraph,yes
+aeg-d-strong-lensing/v3/m000011,theta_E (bSIE),0.80,arcsec,J_ApJ_682_964_table5.tsv,table5 row J0405-0455 (file line 56) col bSIE,yes
+aeg-d-strong-lensing/v3/m000011,z_l (zFG),0.0753,,J_ApJ_682_964_table4.tsv,table4 row J0405-0455 (file line 70) col zFG,yes
+aeg-d-strong-lensing/v3/m000011,z_s (zBG),0.8098,,J_ApJ_682_964_table4.tsv,table4 row J0405-0455 (file line 70) col zBG,yes
+aeg-d-strong-lensing/v3/m000011,M*Chab(<R_E) (MChaBC2),1,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J0405-0455 (file line 91) col MChaBC2; e_=1 E_=1,yes
+aeg-d-strong-lensing/v3/m000011,"M*Sal(<R_E) (MSalBC2) [slider only, not used]",2,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J0405-0455 (file line 91) col MSalBC2; e_=1 E_=1,yes
+aeg-d-strong-lensing/v3/m000011,"R_e [carried, not used]",1.36,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,Table 4 obstable line 1800 col R_e,yes
+aeg-d-strong-lensing/v3/m000011,cosmology,"H0=70, Om=0.3",km/s/Mpc,0805.1931v1.pdf,§1 last paragraph (p.2),yes
+aeg-d-strong-lensing/v3/m000037,theta_E (bSIE),1.23,arcsec,J_ApJ_682_964_table5.tsv,table5 row J1106+5228 (file line 77) col bSIE,yes
+aeg-d-strong-lensing/v3/m000037,z_l (zFG),0.0955,,J_ApJ_682_964_table4.tsv,table4 row J1106+5228 (file line 109) col zFG,yes
+aeg-d-strong-lensing/v3/m000037,z_s (zBG),0.4069,,J_ApJ_682_964_table4.tsv,table4 row J1106+5228 (file line 109) col zBG,yes
+aeg-d-strong-lensing/v3/m000037,M*Chab(<R_E) (MChaBC2),5,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J1106+5228 (file line 108) col MChaBC2; e_=1 E_=2,yes
+aeg-d-strong-lensing/v3/m000037,"M*Sal(<R_E) (MSalBC2) [slider only, not used]",9,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J1106+5228 (file line 108) col MSalBC2; e_=2 E_=3,yes
+aeg-d-strong-lensing/v3/m000037,"R_e [carried, not used]",1.68,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,Table 4 obstable line 1898 col R_e,yes
+aeg-d-strong-lensing/v3/m000037,cosmology,"H0=70, Om=0.3",km/s/Mpc,0805.1931v1.pdf,§1 last paragraph (p.2),yes
+aeg-d-strong-lensing/v3/m000126,theta_E (b_SIE),1.17,arcsec,apjaa9794t2_ascii.txt,Table 2 row SDSSJ1541+3642 (line 40) col 2 b_SIE,yes
+aeg-d-strong-lensing/v3/m000126,log10 M_Ein,11.04,log10 Msun,apjaa9794t2_ascii.txt,Table 2 row SDSSJ1541+3642 (line 40) col 7,yes
+aeg-d-strong-lensing/v3/m000126,log10 M*Chab (total),11.25,log10 Msun,apjaa9794t2_ascii.txt,Table 2 row SDSSJ1541+3642 (line 40) col 8,yes
+aeg-d-strong-lensing/v3/m000126,z_L,0.1406,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1541+3642 (line 108) col 3,yes
+aeg-d-strong-lensing/v3/m000126,z_S [selection only],0.7389,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1541+3642 (line 108) col 4,yes
+aeg-d-strong-lensing/v3/m000126,R_eff (deV),1.55,arcsec,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1541+3642 (line 108) col 8,yes
+aeg-d-strong-lensing/v3/m000126,Classification [selection],E-S-A,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1541+3642 (line 108) col 11,yes
+aeg-d-strong-lensing/v3/m000126,cosmology,"H0=70, Om=0.274",km/s/Mpc,1711.00072v2.pdf,§1 last paragraph,yes
+aeg-d-strong-lensing/v3/m000089,theta_E (bSIE),1.24,arcsec,J_ApJ_682_964_table5.tsv,table5 row J2300+0022 (file line 106) col bSIE,yes
+aeg-d-strong-lensing/v3/m000089,z_l (zFG),0.2285,,J_ApJ_682_964_table4.tsv,table4 row J2300+0022 (file line 184) col zFG,yes
+aeg-d-strong-lensing/v3/m000089,z_s (zBG),0.4635,,J_ApJ_682_964_table4.tsv,table4 row J2300+0022 (file line 184) col zBG,yes
+aeg-d-strong-lensing/v3/m000089,M*Chab(<R_E) (MChaBC2),10,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J2300+0022 (file line 135) col MChaBC2; e_=2 E_=1,yes
+aeg-d-strong-lensing/v3/m000089,"M*Sal(<R_E) (MSalBC2) [slider only, not used]",18,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J2300+0022 (file line 135) col MSalBC2; e_=3 E_=1,yes
+aeg-d-strong-lensing/v3/m000089,"R_e [carried, not used]",1.83,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,Table 4 obstable line 1987 col R_e,yes
+aeg-d-strong-lensing/v3/m000089,cosmology,"H0=70, Om=0.3",km/s/Mpc,0805.1931v1.pdf,§1 last paragraph (p.2),yes
+aeg-d-strong-lensing/v3/m000109,theta_E (b_SIE),0.59,arcsec,apjaa9794t2_ascii.txt,Table 2 row SDSSJ1040+3626 (line 23) col 2 b_SIE,yes
+aeg-d-strong-lensing/v3/m000109,log10 M_Ein,10.54,log10 Msun,apjaa9794t2_ascii.txt,Table 2 row SDSSJ1040+3626 (line 23) col 7,yes
+aeg-d-strong-lensing/v3/m000109,log10 M*Chab (total),10.99,log10 Msun,apjaa9794t2_ascii.txt,Table 2 row SDSSJ1040+3626 (line 23) col 8,yes
+aeg-d-strong-lensing/v3/m000109,z_L,0.1225,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1040+3626 (line 58) col 3,yes
+aeg-d-strong-lensing/v3/m000109,z_S [selection only],0.2846,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1040+3626 (line 58) col 4,yes
+aeg-d-strong-lensing/v3/m000109,R_eff (deV),1.30,arcsec,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1040+3626 (line 58) col 8,yes
+aeg-d-strong-lensing/v3/m000109,Classification [selection],E-U-A,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ1040+3626 (line 58) col 11,yes
+aeg-d-strong-lensing/v3/m000109,cosmology,"H0=70, Om=0.274",km/s/Mpc,1711.00072v2.pdf,§1 last paragraph,yes
+aeg-d-strong-lensing/v3/m000045,theta_E (bSIE),1.68,arcsec,J_ApJ_682_964_table5.tsv,table5 row J1143-0144 (file line 81) col bSIE,yes
+aeg-d-strong-lensing/v3/m000045,z_l (zFG),0.1060,,J_ApJ_682_964_table4.tsv,table4 row J1143-0144 (file line 117) col zFG,yes
+aeg-d-strong-lensing/v3/m000045,z_s (zBG),0.4019,,J_ApJ_682_964_table4.tsv,table4 row J1143-0144 (file line 117) col zBG,yes
+aeg-d-strong-lensing/v3/m000045,M*Chab(<R_E) (MChaBC2),5,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J1143-0144 (file line 112) col MChaBC2; e_=1 E_=1,yes
+aeg-d-strong-lensing/v3/m000045,"M*Sal(<R_E) (MSalBC2) [slider only, not used]",9,1e10 Msun,J_A+A_501_461_lens.tsv,lens row J1143-0144 (file line 112) col MSalBC2; e_=1 E_=1,yes
+aeg-d-strong-lensing/v3/m000045,"R_e [carried, not used]",4.80,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,Table 4 obstable line 1906 col R_e,yes
+aeg-d-strong-lensing/v3/m000045,cosmology,"H0=70, Om=0.3",km/s/Mpc,0805.1931v1.pdf,§1 last paragraph (p.2),yes
+aeg-d-strong-lensing/v3/m000099,theta_E (b_SIE),1.23,arcsec,apjaa9794t2_ascii.txt,Table 2 row SDSSJ0753+3416 (line 12) col 2 b_SIE,yes
+aeg-d-strong-lensing/v3/m000099,log10 M_Ein,11.05,log10 Msun,apjaa9794t2_ascii.txt,Table 2 row SDSSJ0753+3416 (line 12) col 7,yes
+aeg-d-strong-lensing/v3/m000099,log10 M*Chab (total),11.23,log10 Msun,apjaa9794t2_ascii.txt,Table 2 row SDSSJ0753+3416 (line 12) col 8,yes
+aeg-d-strong-lensing/v3/m000099,z_L,0.1371,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ0753+3416 (line 23) col 3,yes
+aeg-d-strong-lensing/v3/m000099,z_S [selection only],0.9628,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ0753+3416 (line 23) col 4,yes
+aeg-d-strong-lensing/v3/m000099,R_eff (deV),1.89,arcsec,apjaa9794t1_ascii.txt,Table 1 row SDSSJ0753+3416 (line 23) col 8,yes
+aeg-d-strong-lensing/v3/m000099,Classification [selection],E-S-A,,apjaa9794t1_ascii.txt,Table 1 row SDSSJ0753+3416 (line 23) col 11,yes
+aeg-d-strong-lensing/v3/m000099,cosmology,"H0=70, Om=0.274",km/s/Mpc,1711.00072v2.pdf,§1 last paragraph,yes

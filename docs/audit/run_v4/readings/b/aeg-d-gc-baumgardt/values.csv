@@ -1,0 +1,11 @@
+measurement_id,g_obs,g_bar,notes
+aeg-d-gc-baumgardt/v3/m000024,1.257048e-11,3.555759e-11,default Type RV; 2 bins; coverage 0.9955; sigma 1.3571 km/s; W0 4.199999809265137; log10 x_t 0.876 vs Conc 0.8799999952316284; R_h 10.6837 pc; L_V 5.3951e+04 Lsun
+aeg-d-gc-baumgardt/v3/m000049,1.631312e-10,2.156537e-10,default Type RV; 8 bins; coverage 0.9858; sigma 3.1868 km/s; W0 5.300000190734863; log10 x_t 1.093 vs Conc 1.090000033378601; other LOS candidates: D21(cov 0.355); R_h 4.5394 pc; L_V 5.2481e+04 Lsun
+aeg-d-gc-baumgardt/v3/m000046,1.218977e-09,2.080208e-09,default Type RV; 8 bins; coverage 1.0000; sigma 6.4226 km/s; W0 7.5; log10 x_t 1.679 vs Conc 1.6799999475479126; R_h 2.4675 pc; L_V 1.6749e+05 Lsun
+aeg-d-gc-baumgardt/v3/m000037,2.807992e-10,4.866777e-10,default Type RV; 7 bins; coverage 0.9498; sigma 3.5179 km/s; W0 7.0; log10 x_t 1.528 vs Conc 1.5299999713897705; R_h 3.2137 pc; L_V 6.1376e+04 Lsun
+aeg-d-gc-baumgardt/v3/m000025,1.484151e-10,1.931261e-10,default Type RV; 2 bins; coverage 0.8238; sigma 3.5754 km/s; W0 8.800000190734863; log10 x_t 2.066 vs Conc 2.069999933242798; R_h 6.2806 pc; L_V 1.0375e+05 Lsun
+aeg-d-gc-baumgardt/v3/m000043,1.721844e-09,2.492939e-09,default Type RV; 5 bins; coverage 0.9754; sigma 8.9448 km/s; W0 7.0; log10 x_t 1.528 vs Conc 1.5299999713897705; R_h 3.3883 pc; L_V 3.9084e+05 Lsun
+aeg-d-gc-baumgardt/v3/m000003,4.515956e-11,6.175620e-11,default Type RV; 2 bins; coverage 0.9264; sigma 2.4088 km/s; W0 5.800000190734863; log10 x_t 1.206 vs Conc 1.2100000381469727; R_h 9.3691 pc; L_V 7.3790e+04 Lsun
+aeg-d-gc-baumgardt/v3/m000052,1.018594e-08,2.222866e-08,default Type RV; 18 bins; coverage 1.0000; sigma 14.5178 km/s; W0 7.599999904632568; log10 x_t 1.710 vs Conc 1.7100000381469727; other LOS candidates: L15(cov 0.386); R_h 1.5088 pc; L_V 5.0582e+05 Lsun
+aeg-d-gc-baumgardt/v3/m000008,7.350349e-10,1.488563e-09,default Type RV; 13 bins; coverage 1.0000; sigma 4.9686 km/s; W0 7.5; log10 x_t 1.679 vs Conc 1.6799999475479126; other LOS candidates: L13(cov 0.2); R_h 2.4491 pc; L_V 1.2134e+05 Lsun
+aeg-d-gc-baumgardt/v3/m000071,2.599496e-10,3.454969e-10,default Type RV; 5 bins; coverage 0.9854; sigma 3.9773 km/s; W0 4.5; log10 x_t 0.931 vs Conc 0.9300000071525574; R_h 4.4373 pc; L_V 9.2897e+04 Lsun

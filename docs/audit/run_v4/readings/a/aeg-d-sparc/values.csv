@@ -1,0 +1,171 @@
+measurement_id,g_obs,g_bar,notes
+aeg-d-sparc/v3/m003293,8.8654469203e-11,2.2443447958e-11,unc (not audited target): dg_obs=1.204280e-11; point dg_obs=8.065818e-12; dg_bar=4.453196e-12
+aeg-d-sparc/v3/m002710,2.4691651729e-10,1.2836955193e-10,unc (not audited target): dg_obs=6.608906e-11; point dg_obs=2.078214e-11; dg_bar=3.185588e-11
+aeg-d-sparc/v3/m001445,5.5316721505e-10,4.9077623536e-10,unc (not audited target): dg_obs=1.098004e-10; point dg_obs=9.696445e-11; dg_bar=1.116846e-10
+aeg-d-sparc/v3/m000344,2.8908691420e-11,2.9232138890e-12,unc (not audited target): dg_obs=1.457673e-11; point dg_obs=1.239515e-11; dg_bar=4.765065e-13
+aeg-d-sparc/v3/m001153,8.9454175229e-11,6.1717591613e-11,unc (not audited target): dg_obs=1.381850e-11; point dg_obs=5.998692e-12; dg_bar=1.472263e-11
+aeg-d-sparc/v3/m001721,4.7697895837e-10,4.2945843596e-10,unc (not audited target): dg_obs=1.511541e-10; point dg_obs=2.135727e-11; dg_bar=1.071753e-10
+aeg-d-sparc/v3/m001907,5.8666147949e-11,1.4573448559e-11,unc (not audited target): dg_obs=2.074595e-11; point dg_obs=4.405851e-12; dg_bar=3.475380e-12
+aeg-d-sparc/v3/m001751,8.3542816279e-11,4.2479170139e-11,unc (not audited target): dg_obs=2.627848e-11; point dg_obs=1.909550e-12; dg_bar=9.705235e-12
+aeg-d-sparc/v3/m001564,3.5344038927e-11,1.0089442900e-11,unc (not audited target): dg_obs=2.086183e-12; point dg_obs=9.817789e-13; dg_bar=1.845794e-12
+aeg-d-sparc/v3/m003353,2.2169439330e-11,3.7125485909e-12,unc (not audited target): dg_obs=3.775414e-12; point dg_obs=2.452789e-12; dg_bar=3.447344e-13
+aeg-d-sparc/v3/m000146,3.8063478545e-11,3.3661329192e-12,unc (not audited target): dg_obs=1.340614e-11; point dg_obs=1.628707e-12; dg_bar=3.125512e-13
+aeg-d-sparc/v3/m001253,4.0470753271e-11,1.1950719226e-11,unc (not audited target): dg_obs=6.093597e-12; point dg_obs=2.352951e-12; dg_bar=2.737260e-12
+aeg-d-sparc/v3/m002320,2.6957938073e-11,5.4225298179e-12,"unc (not audited target): dg_obs=1.637738e-11; point dg_obs=1.424606e-11; dg_bar=1.422183e-12; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m002888,2.4199723435e-11,5.6707274373e-12,unc (not audited target): dg_obs=3.250505e-12; point dg_obs=1.753694e-12; dg_bar=7.461537e-13
+aeg-d-sparc/v3/m000735,1.7939119743e-10,9.1501388451e-11,unc (not audited target): dg_obs=1.420008e-11; point dg_obs=5.245904e-12; dg_bar=2.272946e-11
+aeg-d-sparc/v3/m002887,2.5414935113e-11,5.5377217999e-12,unc (not audited target): dg_obs=3.481561e-12; point dg_obs=1.964631e-12; dg_bar=7.488665e-13
+aeg-d-sparc/v3/m001315,4.8308923427e-11,1.4770568440e-11,unc (not audited target): dg_obs=7.580172e-12; point dg_obs=3.373049e-12; dg_bar=3.123559e-12
+aeg-d-sparc/v3/m000669,1.0770343992e-10,5.1161911747e-11,unc (not audited target): dg_obs=2.812764e-11; point dg_obs=5.991778e-12; dg_bar=1.270787e-11
+aeg-d-sparc/v3/m001065,7.0040162498e-10,5.7293404721e-10,"unc (not audited target): dg_obs=2.262495e-10; point dg_obs=7.966654e-11; dg_bar=1.436230e-10; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m002738,2.0396794342e-11,1.4388825368e-11,unc (not audited target): dg_obs=1.009783e-11; point dg_obs=9.675402e-12; dg_bar=3.506162e-12
+aeg-d-sparc/v3/m000113,5.2894069660e-11,3.5924339743e-11,unc (not audited target): dg_obs=2.332439e-11; point dg_obs=1.913607e-11; dg_bar=8.774092e-12
+aeg-d-sparc/v3/m000274,2.2650101070e-11,1.0811069569e-10,unc (not audited target): dg_obs=2.597610e-11; point dg_obs=2.557269e-11; dg_bar=2.699651e-11
+aeg-d-sparc/v3/m000722,1.4248828194e-11,4.9405501570e-12,unc (not audited target): dg_obs=2.966672e-12; point dg_obs=2.702871e-12; dg_bar=4.589665e-13
+aeg-d-sparc/v3/m000041,2.0879240881e-11,4.7376313196e-12,unc (not audited target): dg_obs=9.831687e-12; point dg_obs=7.280158e-12; dg_bar=1.003497e-12
+aeg-d-sparc/v3/m000918,2.6161800638e-11,1.9971910259e-12,unc (not audited target): dg_obs=5.701721e-12; point dg_obs=4.977744e-12; dg_bar=2.111406e-13
+aeg-d-sparc/v3/m001054,1.7291328910e-11,3.3698493766e-12,unc (not audited target): dg_obs=1.965210e-12; point dg_obs=6.916532e-13; dg_bar=4.244379e-13
+aeg-d-sparc/v3/m000235,8.0222473225e-11,6.5562057983e-12,unc (not audited target): dg_obs=4.532455e-11; point dg_obs=3.400884e-11; dg_bar=1.370815e-12
+aeg-d-sparc/v3/m002479,2.1195520480e-11,3.6630135962e-12,unc (not audited target): dg_obs=7.555865e-12; point dg_obs=6.171213e-13; dg_bar=3.428324e-13
+aeg-d-sparc/v3/m001914,3.4333161092e-11,6.9725783649e-12,unc (not audited target): dg_obs=1.537496e-11; point dg_obs=1.145610e-12; dg_bar=8.282487e-13
+aeg-d-sparc/v3/m001835,1.1411709815e-10,6.5228186067e-11,unc (not audited target): dg_obs=3.604386e-11; point dg_obs=1.221126e-11; dg_bar=1.583683e-11
+aeg-d-sparc/v3/m003218,2.6835646842e-09,2.0985535097e-09,unc (not audited target): dg_obs=1.141625e-09; point dg_obs=1.996480e-10; dg_bar=5.246222e-10
+aeg-d-sparc/v3/m001819,1.6882515630e-10,9.4053424310e-11,unc (not audited target): dg_obs=8.578601e-11; point dg_obs=6.958601e-11; dg_bar=2.347947e-11
+aeg-d-sparc/v3/m001194,1.3220731196e-10,8.0606574520e-11,unc (not audited target): dg_obs=1.988726e-11; point dg_obs=7.232866e-12; dg_bar=1.959855e-11
+aeg-d-sparc/v3/m001193,1.5530978188e-10,9.5911275365e-11,unc (not audited target): dg_obs=2.310653e-11; point dg_obs=7.765489e-12; dg_bar=2.369342e-11
+aeg-d-sparc/v3/m003234,1.2705205139e-09,8.7590080956e-10,unc (not audited target): dg_obs=5.383545e-10; point dg_obs=8.138317e-11; dg_bar=2.189263e-10
+aeg-d-sparc/v3/m000501,4.1809435465e-11,1.5997360601e-11,unc (not audited target): dg_obs=1.365726e-11; point dg_obs=5.403481e-12; dg_bar=3.849216e-12
+aeg-d-sparc/v3/m000959,7.8821712373e-11,4.1933661312e-11,unc (not audited target): dg_obs=1.810248e-11; point dg_obs=8.910281e-12; dg_bar=9.822075e-12
+aeg-d-sparc/v3/m001221,6.6893642738e-11,3.2862156954e-11,unc (not audited target): dg_obs=1.183583e-11; point dg_obs=7.332572e-12; dg_bar=7.452314e-12
+aeg-d-sparc/v3/m003001,2.5293157662e-11,3.3170963093e-12,unc (not audited target): dg_obs=7.781237e-12; point dg_obs=1.882068e-12; dg_bar=4.086569e-13
+aeg-d-sparc/v3/m001094,1.0324752998e-10,4.1134643898e-11,unc (not audited target): dg_obs=3.183835e-11; point dg_obs=6.265020e-12; dg_bar=9.014041e-12
+aeg-d-sparc/v3/m001123,1.5380923255e-11,1.4396788649e-12,unc (not audited target): dg_obs=1.899627e-12; point dg_obs=1.527770e-12; dg_bar=1.357546e-13
+aeg-d-sparc/v3/m001897,1.3253635239e-11,2.1301691107e-12,unc (not audited target): dg_obs=3.617461e-12; point dg_obs=2.945252e-13; dg_bar=2.174399e-13
+aeg-d-sparc/v3/m001038,7.0525110896e-11,2.5703051621e-11,unc (not audited target): dg_obs=7.720150e-12; point dg_obs=1.820003e-12; dg_bar=5.891529e-12
+aeg-d-sparc/v3/m001660,1.2388300036e-10,1.0086377920e-10,unc (not audited target): dg_obs=1.797967e-11; point dg_obs=6.095044e-12; dg_bar=2.321107e-11
+aeg-d-sparc/v3/m001152,9.8712111669e-11,7.1632638955e-11,unc (not audited target): dg_obs=1.485619e-11; point dg_obs=5.657185e-12; dg_bar=1.716978e-11
+aeg-d-sparc/v3/m002167,5.8896832688e-11,1.4331619636e-11,unc (not audited target): dg_obs=1.898177e-11; point dg_obs=7.049772e-13; dg_bar=3.356577e-12
+aeg-d-sparc/v3/m000443,1.3905847076e-11,4.7653011073e-12,unc (not audited target): dg_obs=4.702617e-12; point dg_obs=1.607612e-12; dg_bar=4.505137e-13
+aeg-d-sparc/v3/m001184,2.1392847058e-10,1.9011657669e-10,unc (not audited target): dg_obs=3.601050e-11; point dg_obs=1.745206e-11; dg_bar=4.614752e-11
+aeg-d-sparc/v3/m002312,2.7962758808e-11,7.9336601912e-12,unc (not audited target): dg_obs=1.242091e-11; point dg_obs=9.168118e-12; dg_bar=1.817754e-12
+aeg-d-sparc/v3/m001311,6.4021925555e-11,2.1951141976e-11,unc (not audited target): dg_obs=1.006378e-11; point dg_obs=4.510636e-12; dg_bar=4.810237e-12
+aeg-d-sparc/v3/m000003,2.6212844287e-12,5.7208794527e-12,unc (not audited target): dg_obs=1.194978e-12; point dg_obs=1.158152e-12; dg_bar=9.990326e-13
+aeg-d-sparc/v3/m002570,4.4853866865e-11,1.0090005668e-11,unc (not audited target): dg_obs=8.048677e-12; point dg_obs=5.026726e-12; dg_bar=2.115791e-12
+aeg-d-sparc/v3/m001695,2.0482821099e-11,3.0750586383e-12,unc (not audited target): dg_obs=1.302249e-12; point dg_obs=7.063042e-13; dg_bar=5.129683e-13
+aeg-d-sparc/v3/m001795,9.3814159722e-11,5.7996670137e-11,unc (not audited target): dg_obs=1.002040e-11; point dg_obs=2.385106e-12; dg_bar=1.310873e-11
+aeg-d-sparc/v3/m000525,3.3733939487e-11,8.6058809180e-12,unc (not audited target): dg_obs=3.833196e-12; point dg_obs=3.265961e-12; dg_bar=1.831507e-12
+aeg-d-sparc/v3/m000885,6.6285939355e-11,2.1938426518e-11,unc (not audited target): dg_obs=2.023539e-11; point dg_obs=2.115509e-12; dg_bar=4.972718e-12
+aeg-d-sparc/v3/m002949,8.2709251944e-11,1.0267864865e-11,"unc (not audited target): dg_obs=8.770346e-12; point dg_obs=8.353360e-12; dg_bar=2.569231e-12; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m001297,2.0281722730e-10,8.5348498544e-11,unc (not audited target): dg_obs=3.513939e-11; point dg_obs=2.055580e-11; dg_bar=2.113792e-11
+aeg-d-sparc/v3/m002295,4.5703297672e-11,1.7512797835e-11,unc (not audited target): dg_obs=1.331882e-11; point dg_obs=5.916500e-12; dg_bar=3.604934e-12
+aeg-d-sparc/v3/m002145,2.6245459164e-10,1.4159082707e-10,unc (not audited target): dg_obs=8.464257e-11; point dg_obs=4.407891e-12; dg_bar=3.518497e-11
+aeg-d-sparc/v3/m001808,5.5842097675e-11,1.9960052976e-11,unc (not audited target): dg_obs=6.246564e-12; point dg_obs=2.336489e-12; dg_bar=4.353206e-12
+aeg-d-sparc/v3/m001866,1.6964285609e-10,7.5590893546e-11,unc (not audited target): dg_obs=9.799288e-12; point dg_obs=5.964126e-12; dg_bar=1.879041e-11
+aeg-d-sparc/v3/m002197,3.5704650055e-10,1.7259856862e-10,"unc (not audited target): dg_obs=7.676991e-11; point dg_obs=1.861524e-11; dg_bar=4.324682e-11; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m002069,2.7939781658e-11,1.2192123058e-11,unc (not audited target): dg_obs=6.662048e-12; point dg_obs=3.179887e-12; dg_bar=2.029510e-12
+aeg-d-sparc/v3/m003049,1.2243788204e-11,6.8607793753e-12,unc (not audited target): dg_obs=1.933486e-12; point dg_obs=1.795175e-12; dg_bar=1.126973e-12
+aeg-d-sparc/v3/m001902,1.1015867799e-11,1.1517469118e-12,unc (not audited target): dg_obs=3.096412e-12; point dg_obs=7.794561e-13; dg_bar=1.181086e-13
+aeg-d-sparc/v3/m000833,2.9630269633e-10,1.2591404360e-10,unc (not audited target): dg_obs=4.407882e-11; point dg_obs=2.030735e-11; dg_bar=3.000131e-11
+aeg-d-sparc/v3/m001006,2.4771723228e-11,2.7117759732e-12,unc (not audited target): dg_obs=2.557713e-12; point dg_obs=1.538114e-12; dg_bar=2.624477e-13
+aeg-d-sparc/v3/m003367,2.1614197428e-11,5.8637688229e-12,unc (not audited target): dg_obs=5.891804e-12; point dg_obs=5.752023e-12; dg_bar=5.591225e-13
+aeg-d-sparc/v3/m001140,1.3038026821e-11,2.0932209817e-12,unc (not audited target): dg_obs=2.944612e-12; point dg_obs=2.298228e-12; dg_bar=2.927374e-13
+aeg-d-sparc/v3/m002059,1.3471674699e-10,7.9185891573e-11,unc (not audited target): dg_obs=2.945637e-11; point dg_obs=8.421363e-12; dg_bar=1.890681e-11
+aeg-d-sparc/v3/m002559,4.9819038489e-11,8.0172925950e-12,unc (not audited target): dg_obs=1.530762e-11; point dg_obs=3.282719e-12; dg_bar=1.423899e-12
+aeg-d-sparc/v3/m002047,2.1111625653e-10,1.6591633022e-10,unc (not audited target): dg_obs=4.426014e-11; point dg_obs=1.499517e-12; dg_bar=4.098096e-11
+aeg-d-sparc/v3/m000381,1.1247786373e-11,3.1074971061e-12,unc (not audited target): dg_obs=1.270901e-12; point dg_obs=8.613170e-13; dg_bar=5.121976e-13
+aeg-d-sparc/v3/m000339,2.9623409362e-11,2.5319797194e-12,"unc (not audited target): dg_obs=1.258210e-11; point dg_obs=9.824599e-12; dg_bar=6.528253e-13; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m001044,3.4296294026e-11,8.5943110891e-12,unc (not audited target): dg_obs=3.757046e-12; point dg_obs=8.966351e-13; dg_bar=1.554750e-12
+aeg-d-sparc/v3/m001380,3.7394793863e-11,3.7455628989e-12,unc (not audited target): dg_obs=4.951878e-11; point dg_obs=8.694522e-12; dg_bar=6.669406e-13
+aeg-d-sparc/v3/m002966,1.1514425271e-10,3.4811945947e-11,unc (not audited target): dg_obs=2.176833e-11; point dg_obs=1.411569e-11; dg_bar=7.878739e-12
+aeg-d-sparc/v3/m001977,6.9198500704e-11,1.0874590569e-11,unc (not audited target): dg_obs=2.221473e-11; point dg_obs=2.572435e-12; dg_bar=2.173868e-12
+aeg-d-sparc/v3/m002007,4.4708481541e-11,6.7164702153e-12,unc (not audited target): dg_obs=1.332312e-11; point dg_obs=4.108347e-12; dg_bar=1.500333e-12
+aeg-d-sparc/v3/m001871,9.8353034022e-11,3.1112701292e-11,unc (not audited target): dg_obs=5.597462e-12; point dg_obs=3.318266e-12; dg_bar=7.560466e-12
+aeg-d-sparc/v3/m002943,1.6471930825e-11,5.6396260496e-12,unc (not audited target): dg_obs=6.012027e-12; point dg_obs=5.156981e-12; dg_bar=9.521133e-13
+aeg-d-sparc/v3/m003073,2.8583902004e-11,1.1957485178e-11,unc (not audited target): dg_obs=6.304120e-12; point dg_obs=5.106990e-12; dg_bar=1.896488e-12
+aeg-d-sparc/v3/m002275,1.0536143223e-10,2.0186558781e-10,unc (not audited target): dg_obs=2.874095e-11; point dg_obs=8.325975e-12; dg_bar=5.041811e-11
+aeg-d-sparc/v3/m000760,1.0922960836e-10,5.0809017591e-11,unc (not audited target): dg_obs=9.403414e-12; point dg_obs=4.885542e-12; dg_bar=1.196332e-11
+aeg-d-sparc/v3/m000790,3.4453187046e-11,6.1450318554e-12,unc (not audited target): dg_obs=3.306503e-12; point dg_obs=2.123756e-12; dg_bar=7.297935e-13
+aeg-d-sparc/v3/m001709,3.4413430563e-11,7.4561491259e-12,unc (not audited target): dg_obs=8.646616e-12; point dg_obs=5.832785e-13; dg_bar=1.505410e-12
+aeg-d-sparc/v3/m001416,5.5534967490e-11,2.9810599694e-11,unc (not audited target): dg_obs=1.732568e-11; point dg_obs=4.682949e-12; dg_bar=6.663570e-12
+aeg-d-sparc/v3/m001158,1.6761050480e-10,9.0420556500e-11,unc (not audited target): dg_obs=2.719473e-11; point dg_obs=9.703766e-12; dg_bar=2.051890e-11
+aeg-d-sparc/v3/m002630,3.5697725392e-10,1.9305523297e-10,unc (not audited target): dg_obs=9.236506e-11; point dg_obs=1.565871e-11; dg_bar=4.820353e-11
+aeg-d-sparc/v3/m002269,1.8566789137e-10,3.4496599187e-10,"unc (not audited target): dg_obs=5.930922e-11; point dg_obs=3.417167e-11; dg_bar=8.625682e-11; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m003227,1.8044875136e-09,1.2355121020e-09,unc (not audited target): dg_obs=7.571302e-10; point dg_obs=4.445658e-11; dg_bar=3.088398e-10
+aeg-d-sparc/v3/m002840,6.7698173683e-11,2.2582981585e-11,unc (not audited target): dg_obs=4.728351e-11; point dg_obs=1.216418e-11; dg_bar=5.558736e-12
+aeg-d-sparc/v3/m001611,2.0198762884e-10,8.4054859408e-11,"unc (not audited target): dg_obs=6.125691e-11; point dg_obs=3.770436e-12; dg_bar=2.115103e-11; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m003091,5.0672311579e-10,4.5428781611e-10,unc (not audited target): dg_obs=1.291317e-10; point dg_obs=6.672155e-12; dg_bar=1.133527e-10
+aeg-d-sparc/v3/m002218,1.0211800082e-10,4.1900828964e-11,unc (not audited target): dg_obs=2.473293e-11; point dg_obs=1.256837e-11; dg_bar=9.810056e-12
+aeg-d-sparc/v3/m000447,9.8218976228e-11,3.3664092291e-11,unc (not audited target): dg_obs=4.494683e-11; point dg_obs=4.440260e-11; dg_bar=8.243329e-12
+aeg-d-sparc/v3/m001382,1.8217668272e-10,6.3510162026e-10,unc (not audited target): dg_obs=3.941572e-11; point dg_obs=3.020928e-11; dg_bar=1.580973e-10
+aeg-d-sparc/v3/m002183,3.7366471524e-11,5.8780627935e-12,unc (not audited target): dg_obs=1.210835e-11; point dg_obs=1.335532e-12; dg_bar=1.337751e-12
+aeg-d-sparc/v3/m002243,6.7108641387e-10,7.4248255288e-10,unc (not audited target): dg_obs=2.444976e-10; point dg_obs=1.571914e-10; dg_bar=1.856124e-10
+aeg-d-sparc/v3/m000844,8.1977187369e-11,1.7401306903e-11,unc (not audited target): dg_obs=1.108972e-11; point dg_obs=2.413773e-12; dg_bar=3.551743e-12
+aeg-d-sparc/v3/m002315,3.0625577494e-11,9.1996023010e-12,"unc (not audited target): dg_obs=1.122612e-11; point dg_obs=6.464502e-12; dg_bar=2.447521e-12; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m000892,4.4728155493e-11,1.1331681384e-11,unc (not audited target): dg_obs=1.372112e-11; point dg_obs=1.966073e-12; dg_bar=2.517566e-12
+aeg-d-sparc/v3/m002444,2.8137589595e-10,2.0263418112e-10,unc (not audited target): dg_obs=8.851257e-11; point dg_obs=1.329101e-11; dg_bar=5.035962e-11
+aeg-d-sparc/v3/m000306,2.7190275560e-11,5.6526430379e-12,unc (not audited target): dg_obs=5.723974e-12; point dg_obs=2.404768e-12; dg_bar=9.070190e-13
+aeg-d-sparc/v3/m003320,2.0481103476e-11,4.5852053883e-12,unc (not audited target): dg_obs=6.682788e-12; point dg_obs=1.625669e-12; dg_bar=5.165149e-13
+aeg-d-sparc/v3/m000045,3.6953330612e-11,8.9757760921e-12,unc (not audited target): dg_obs=1.382575e-11; point dg_obs=7.374704e-12; dg_bar=1.000023e-12
+aeg-d-sparc/v3/m001607,1.8877890095e-10,7.6259039107e-11,"unc (not audited target): dg_obs=5.763082e-11; point dg_obs=7.486060e-12; dg_bar=1.931605e-11; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m001718,3.9928106519e-09,6.5423446531e-09,unc (not audited target): dg_obs=1.320383e-09; point dg_obs=4.175488e-10; dg_bar=1.635547e-09
+aeg-d-sparc/v3/m001643,2.8517030025e-11,4.6423884023e-12,unc (not audited target): dg_obs=9.068447e-12; point dg_obs=2.779508e-12; dg_bar=7.416209e-13
+aeg-d-sparc/v3/m002593,3.7761600414e-10,4.3999463778e-10,"unc (not audited target): dg_obs=1.963861e-10; point dg_obs=6.501224e-11; dg_bar=1.101580e-10; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m001889,2.7498990914e-11,4.2351587190e-12,unc (not audited target): dg_obs=7.484536e-12; point dg_obs=2.400706e-13; dg_bar=6.793928e-13
+aeg-d-sparc/v3/m003086,7.2698991547e-10,6.9184180768e-10,unc (not audited target): dg_obs=1.862701e-10; point dg_obs=2.157518e-11; dg_bar=1.728039e-10
+aeg-d-sparc/v3/m000558,2.8057920270e-11,7.5258967930e-12,unc (not audited target): dg_obs=8.562172e-12; point dg_obs=1.320737e-12; dg_bar=9.868383e-13
+aeg-d-sparc/v3/m001673,1.0428186720e-10,4.5854668299e-11,unc (not audited target): dg_obs=6.550588e-12; point dg_obs=3.447334e-12; dg_bar=1.107578e-11
+aeg-d-sparc/v3/m002306,2.7062654372e-11,5.4253863455e-12,unc (not audited target): dg_obs=7.114656e-12; point dg_obs=8.330223e-13; dg_bar=7.394367e-13
+aeg-d-sparc/v3/m000814,6.3633376511e-10,3.2368836580e-10,"unc (not audited target): dg_obs=8.754074e-11; point dg_obs=2.458280e-11; dg_bar=8.092215e-11; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m001651,2.3969845619e-10,2.4542502040e-10,unc (not audited target): dg_obs=3.408675e-11; point dg_obs=9.526213e-12; dg_bar=6.135626e-11
+aeg-d-sparc/v3/m003390,1.6106800158e-11,2.7592909914e-12,unc (not audited target): dg_obs=4.384379e-12; point dg_obs=4.280065e-12; dg_bar=2.613128e-13
+aeg-d-sparc/v3/m002854,4.2482340887e-11,1.6401522638e-11,unc (not audited target): dg_obs=1.397884e-11; point dg_obs=3.971175e-12; dg_bar=2.995094e-12
+aeg-d-sparc/v3/m002963,2.8644982105e-11,4.3055881133e-12,unc (not audited target): dg_obs=1.644344e-12; point dg_obs=1.359193e-12; dg_bar=4.708090e-13
+aeg-d-sparc/v3/m001594,1.2305893256e-10,3.2874448678e-11,unc (not audited target): dg_obs=3.127244e-11; point dg_obs=3.414160e-12; dg_bar=7.609960e-12
+aeg-d-sparc/v3/m000228,9.2081387269e-12,3.8279708171e-12,unc (not audited target): dg_obs=9.608666e-12; point dg_obs=3.528023e-12; dg_bar=5.021881e-13
+aeg-d-sparc/v3/m000372,1.1275426985e-11,2.7459666501e-12,unc (not audited target): dg_obs=2.505176e-12; point dg_obs=2.323421e-12; dg_bar=5.167518e-13
+aeg-d-sparc/v3/m000409,2.0753333278e-10,1.0941526866e-10,unc (not audited target): dg_obs=2.270681e-11; point dg_obs=9.398054e-12; dg_bar=2.734144e-11
+aeg-d-sparc/v3/m003187,6.4971522868e-11,3.0370787464e-11,unc (not audited target): dg_obs=1.018024e-11; point dg_obs=2.914939e-12; dg_bar=6.969395e-12
+aeg-d-sparc/v3/m002926,2.7022380252e-11,3.4416340751e-12,unc (not audited target): dg_obs=2.462696e-11; point dg_obs=1.147808e-11; dg_bar=5.929296e-13
+aeg-d-sparc/v3/m000300,4.2391939054e-11,6.9067045328e-12,unc (not audited target): dg_obs=9.110224e-12; point dg_obs=4.172808e-12; dg_bar=1.583205e-12
+aeg-d-sparc/v3/m000112,8.4000999182e-11,3.8106541236e-11,unc (not audited target): dg_obs=4.467287e-11; point dg_obs=3.933380e-11; dg_bar=9.366073e-12
+aeg-d-sparc/v3/m002430,4.1352881622e-10,3.4957001462e-10,unc (not audited target): dg_obs=1.332909e-10; point dg_obs=3.501655e-11; dg_bar=8.721524e-11
+aeg-d-sparc/v3/m002837,6.4765405981e-11,2.2673291650e-11,unc (not audited target): dg_obs=1.444754e-11; point dg_obs=1.214351e-11; dg_bar=4.330365e-12
+aeg-d-sparc/v3/m002864,6.2285194713e-11,6.7339078467e-12,unc (not audited target): dg_obs=2.010638e-11; point dg_obs=5.829410e-12; dg_bar=8.256025e-13
+aeg-d-sparc/v3/m000619,1.4042257481e-10,8.7722411004e-11,unc (not audited target): dg_obs=7.673121e-12; point dg_obs=2.946367e-12; dg_bar=2.105478e-11
+aeg-d-sparc/v3/m001119,1.6799720655e-11,1.7321864422e-12,unc (not audited target): dg_obs=2.371034e-12; point dg_obs=2.025172e-12; dg_bar=1.617217e-13
+aeg-d-sparc/v3/m000453,1.8474289497e-10,3.9678805308e-11,unc (not audited target): dg_obs=3.408537e-11; point dg_obs=3.146070e-11; dg_bar=9.481674e-12
+aeg-d-sparc/v3/m002733,6.7773168792e-11,1.1565220929e-11,unc (not audited target): dg_obs=1.731977e-11; point dg_obs=1.858297e-12; dg_bar=2.513510e-12
+aeg-d-sparc/v3/m001035,8.7101989634e-11,3.8184616204e-11,unc (not audited target): dg_obs=9.924642e-12; point dg_obs=3.555183e-12; dg_bar=9.276084e-12
+aeg-d-sparc/v3/m003034,1.1891585621e-10,5.1926567264e-11,unc (not audited target): dg_obs=3.271463e-11; point dg_obs=7.541936e-12; dg_bar=1.230616e-11
+aeg-d-sparc/v3/m000636,3.2825255543e-11,8.9704843768e-12,unc (not audited target): dg_obs=1.023097e-11; point dg_obs=1.335717e-12; dg_bar=1.546335e-12
+aeg-d-sparc/v3/m002233,3.5311119610e-09,5.6325410427e-09,"unc (not audited target): dg_obs=2.215127e-09; point dg_obs=1.983892e-09; dg_bar=1.408143e-09; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m000864,4.9926230441e-10,5.1714853800e-10,unc (not audited target): dg_obs=1.598884e-10; point dg_obs=5.088023e-11; dg_bar=1.292714e-10
+aeg-d-sparc/v3/m003175,1.9380870402e-10,1.3714543332e-10,unc (not audited target): dg_obs=4.179525e-11; point dg_obs=3.000446e-11; dg_bar=3.391085e-11
+aeg-d-sparc/v3/m002082,1.6123606870e-09,1.5954280888e-09,"unc (not audited target): dg_obs=5.392736e-10; point dg_obs=1.454555e-10; dg_bar=3.988914e-10; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m001628,5.1142410247e-11,1.4602250827e-11,unc (not audited target): dg_obs=1.567240e-11; point dg_obs=2.444543e-12; dg_bar=2.509185e-12
+aeg-d-sparc/v3/m000116,7.6804254504e-11,2.8491562487e-11,unc (not audited target): dg_obs=2.097309e-11; point dg_obs=8.056917e-12; dg_bar=6.963904e-12
+aeg-d-sparc/v3/m000679,3.9091810436e-11,1.4142108427e-11,unc (not audited target): dg_obs=1.003891e-11; point dg_obs=1.132478e-12; dg_bar=2.849290e-12
+aeg-d-sparc/v3/m000385,1.3378819462e-11,3.3005920705e-12,unc (not audited target): dg_obs=1.534733e-12; point dg_obs=1.058212e-12; dg_bar=4.536727e-13
+aeg-d-sparc/v3/m000483,2.9888195023e-11,1.0976272914e-11,unc (not audited target): dg_obs=2.613457e-12; point dg_obs=1.969818e-12; dg_bar=1.189619e-12
+aeg-d-sparc/v3/m000090,1.1652808200e-11,2.5220867344e-12,unc (not audited target): dg_obs=3.812092e-12; point dg_obs=3.453976e-13; dg_bar=2.353139e-13
+aeg-d-sparc/v3/m001317,3.8488493902e-11,1.2020029494e-11,unc (not audited target): dg_obs=6.554424e-12; point dg_obs=3.702691e-12; dg_bar=2.541961e-12
+aeg-d-sparc/v3/m002705,2.5458172539e-10,1.4104060918e-10,unc (not audited target): dg_obs=6.498802e-11; point dg_obs=6.278244e-12; dg_bar=3.507154e-11
+aeg-d-sparc/v3/m001766,4.6416019004e-11,1.9967669008e-11,unc (not audited target): dg_obs=1.571631e-11; point dg_obs=5.912869e-12; dg_bar=4.457724e-12
+aeg-d-sparc/v3/m003347,2.6113779413e-11,7.1710613792e-12,unc (not audited target): dg_obs=3.705679e-12; point dg_obs=3.275288e-12; dg_bar=1.083633e-12
+aeg-d-sparc/v3/m000473,3.4794524758e-11,3.5170410584e-12,unc (not audited target): dg_obs=3.050872e-12; point dg_obs=1.790336e-12; dg_bar=5.891318e-13
+aeg-d-sparc/v3/m000120,9.2156260945e-11,2.6319600222e-11,unc (not audited target): dg_obs=2.377187e-11; point dg_obs=5.026705e-12; dg_bar=6.292558e-12
+aeg-d-sparc/v3/m000356,2.5008564670e-11,6.6482586438e-12,unc (not audited target): dg_obs=9.078830e-12; point dg_obs=4.456072e-12; dg_bar=1.513915e-12
+aeg-d-sparc/v3/m000160,2.3172536437e-10,9.3164206654e-11,unc (not audited target): dg_obs=4.628055e-11; point dg_obs=3.049805e-11; dg_bar=2.329096e-11
+aeg-d-sparc/v3/m003304,4.0303509709e-11,9.8179446176e-12,unc (not audited target): dg_obs=6.405161e-12; point dg_obs=4.949554e-12; dg_bar=1.670774e-12
+aeg-d-sparc/v3/m002616,4.4468028942e-11,3.6917828022e-12,unc (not audited target): dg_obs=7.277911e-12; point dg_obs=3.850046e-12; dg_bar=4.040320e-13
+aeg-d-sparc/v3/m000544,2.8684643277e-10,2.1863583798e-10,unc (not audited target): dg_obs=1.196020e-10; point dg_obs=8.261177e-11; dg_bar=5.454910e-11
+aeg-d-sparc/v3/m001233,1.3512130755e-10,9.4019097320e-11,unc (not audited target): dg_obs=1.922204e-11; point dg_obs=4.157579e-12; dg_bar=2.277643e-11
+aeg-d-sparc/v3/m002674,2.3665963143e-09,2.4655425040e-09,"unc (not audited target): dg_obs=6.404241e-10; point dg_obs=2.204006e-10; dg_bar=6.164187e-10; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m001024,1.0748444350e-10,4.9575590117e-11,unc (not audited target): dg_obs=1.801836e-11; point dg_obs=1.392542e-11; dg_bar=1.239362e-11
+aeg-d-sparc/v3/m001987,1.9660856292e-11,4.1153001727e-11,unc (not audited target): dg_obs=7.486344e-12; point dg_obs=3.660640e-12; dg_bar=9.067854e-12
+aeg-d-sparc/v3/m000871,3.9375468367e-10,3.5725382071e-10,unc (not audited target): dg_obs=1.200438e-10; point dg_obs=1.093763e-11; dg_bar=8.845831e-11
+aeg-d-sparc/v3/m001549,2.9505910207e-10,1.0304557881e-10,unc (not audited target): dg_obs=2.258066e-11; point dg_obs=1.654537e-11; dg_bar=2.576139e-11
+aeg-d-sparc/v3/m003303,4.5326526870e-11,1.0406776938e-11,unc (not audited target): dg_obs=9.914709e-12; point dg_obs=8.797554e-12; dg_bar=1.782725e-12
+aeg-d-sparc/v3/m001019,9.7281249742e-11,5.4800418917e-11,"unc (not audited target): dg_obs=2.180728e-11; point dg_obs=1.919525e-11; dg_bar=1.370090e-11; negative velocity component, sign kept per method"
+aeg-d-sparc/v3/m003325,3.9484844668e-11,7.3291337649e-12,unc (not audited target): dg_obs=1.749919e-11; point dg_obs=7.666063e-12; dg_bar=1.804669e-12
+aeg-d-sparc/v3/m000858,4.3968993995e-11,6.3175076306e-12,unc (not audited target): dg_obs=6.191217e-12; point dg_obs=2.151286e-12; dg_bar=9.931976e-13

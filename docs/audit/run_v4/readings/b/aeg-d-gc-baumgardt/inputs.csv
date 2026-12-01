@@ -1,0 +1,241 @@
+measurement_id,input,value,unit,file,place,at_locator
+aeg-d-gc-baumgardt/v3/m000024,"sigma (Type RV, <r>=104.47"")",1.41,km s-1,veldis.html,"velocity-dispersion table, line 3774, column sigma; NStar 33, dsig Up 0.22, dsig Low 0.18",yes
+aeg-d-gc-baumgardt/v3/m000024,<r> (Type RV),104.47,arcsec,veldis.html,"line 3774, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000024,"sigma (Type RV, <r>=413.26"")",1.07,km s-1,veldis.html,"velocity-dispersion table, line 3786, column sigma; NStar 35, dsig Up 0.18, dsig Low 0.15",yes
+aeg-d-gc-baumgardt/v3/m000024,<r> (Type RV),413.26,arcsec,veldis.html,"line 3786, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000024,R_Sun,16.0,kpc,mwgc.dat,"Part I, line 105, ID 'NGC 5466', column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000024,"M_V,t",-6.98,mag,mwgc.dat,"Part II, line 285, ID 'NGC 5466', column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000024,V_t (not used),9.04,mag,mwgc.dat,"Part II, line 285, column V_t",yes
+aeg-d-gc-baumgardt/v3/m000024,W0/gamma,4.2,,J_ApJS_161_304_models.vot,"Cluster MW-NGC5466, Mod K, recno 238, column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000024,r0,109.89,arcsec,J_ApJS_161_304_models.vot,"Cluster MW-NGC5466, Mod K, recno 238, column r0",yes
+aeg-d-gc-baumgardt/v3/m000024,Rh,1.026,log10(pc),J_ApJS_161_304_models.vot,"Cluster MW-NGC5466, Mod K, recno 238, column Rh",yes
+aeg-d-gc-baumgardt/v3/m000024,Dist,15.9,kpc,J_ApJS_161_304_models.vot,"Cluster MW-NGC5466, Mod K, recno 238, column Dist",yes
+aeg-d-gc-baumgardt/v3/m000024,Conc (check only),0.88,,J_ApJS_161_304_models.vot,"Cluster MW-NGC5466, Mod K, recno 238, column Conc",yes
+aeg-d-gc-baumgardt/v3/m000024,(M/L)1,1.919,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC5466, recno 94, column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000024,(M/L)2 (not used),3.159,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC5466, recno 94, column (M/L)2",yes
+aeg-d-gc-baumgardt/v3/m000049,"sigma (Type RV, <r>=14.29"")",3.9,km s-1,veldis.html,"velocity-dispersion table, line 7083, column sigma; NStar 80, dsig Up 0.36, dsig Low 0.32",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> (Type RV),14.29,arcsec,veldis.html,"line 7083, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,"sigma (Type RV, <r>=25.3"")",3.18,km s-1,veldis.html,"velocity-dispersion table, line 7096, column sigma; NStar 80, dsig Up 0.33, dsig Low 0.29",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> (Type RV),25.3,arcsec,veldis.html,"line 7096, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,"sigma (Type RV, <r>=32.9"")",3.71,km s-1,veldis.html,"velocity-dispersion table, line 7108, column sigma; NStar 80, dsig Up 0.35, dsig Low 0.31",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> (Type RV),32.9,arcsec,veldis.html,"line 7108, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,"sigma (Type RV, <r>=60.02"")",4.05,km s-1,veldis.html,"velocity-dispersion table, line 7138, column sigma; NStar 80, dsig Up 0.36, dsig Low 0.32",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> (Type RV),60.02,arcsec,veldis.html,"line 7138, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,"sigma (Type RV, <r>=106.33"")",3.15,km s-1,veldis.html,"velocity-dispersion table, line 7204, column sigma; NStar 80, dsig Up 0.29, dsig Low 0.26",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> (Type RV),106.33,arcsec,veldis.html,"line 7204, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,"sigma (Type RV, <r>=177.13"")",2.68,km s-1,veldis.html,"velocity-dispersion table, line 7216, column sigma; NStar 80, dsig Up 0.25, dsig Low 0.22",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> (Type RV),177.13,arcsec,veldis.html,"line 7216, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,"sigma (Type RV, <r>=297.28"")",2.56,km s-1,veldis.html,"velocity-dispersion table, line 7228, column sigma; NStar 80, dsig Up 0.24, dsig Low 0.21",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> (Type RV),297.28,arcsec,veldis.html,"line 7228, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,"sigma (Type RV, <r>=451.18"")",1.82,km s-1,veldis.html,"velocity-dispersion table, line 7240, column sigma; NStar 12, dsig Up 0.57, dsig Low 0.40",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> (Type RV),451.18,arcsec,veldis.html,"line 7240, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,R_Sun,7.6,kpc,mwgc.dat,"Part I, line 154, ID 'NGC 6362', column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000049,"M_V,t",-6.95,mag,mwgc.dat,"Part II, line 334, ID 'NGC 6362', column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000049,V_t (not used),7.73,mag,mwgc.dat,"Part II, line 334, column V_t",yes
+aeg-d-gc-baumgardt/v3/m000049,W0/gamma,5.3,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6362, Mod K, recno 310, column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000049,r0,75.7,arcsec,J_ApJS_161_304_models.vot,"Cluster MW-NGC6362, Mod K, recno 310, column r0",yes
+aeg-d-gc-baumgardt/v3/m000049,Rh,0.657,log10(pc),J_ApJS_161_304_models.vot,"Cluster MW-NGC6362, Mod K, recno 310, column Rh",yes
+aeg-d-gc-baumgardt/v3/m000049,Dist,7.6,kpc,J_ApJS_161_304_models.vot,"Cluster MW-NGC6362, Mod K, recno 310, column Dist",yes
+aeg-d-gc-baumgardt/v3/m000049,Conc (check only),1.09,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6362, Mod K, recno 310, column Conc",yes
+aeg-d-gc-baumgardt/v3/m000049,(M/L)1,2.16,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6362, recno 129, column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000049,(M/L)2 (not used),3.668,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6362, recno 129, column (M/L)2",yes
+aeg-d-gc-baumgardt/v3/m000046,"sigma (Type RV, <r>=13.23"")",7.81,km s-1,veldis.html,"velocity-dispersion table, line 6636, column sigma; NStar 50, dsig Up 0.86, dsig Low 0.73",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> (Type RV),13.23,arcsec,veldis.html,"line 6636, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,"sigma (Type RV, <r>=54.43"")",6.62,km s-1,veldis.html,"velocity-dispersion table, line 6708, column sigma; NStar 50, dsig Up 0.73, dsig Low 0.62",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> (Type RV),54.43,arcsec,veldis.html,"line 6708, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,"sigma (Type RV, <r>=94.99"")",6.14,km s-1,veldis.html,"velocity-dispersion table, line 6762, column sigma; NStar 50, dsig Up 0.67, dsig Low 0.58",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> (Type RV),94.99,arcsec,veldis.html,"line 6762, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,"sigma (Type RV, <r>=137.85"")",4.94,km s-1,veldis.html,"velocity-dispersion table, line 6774, column sigma; NStar 50, dsig Up 0.55, dsig Low 0.46",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> (Type RV),137.85,arcsec,veldis.html,"line 6774, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,"sigma (Type RV, <r>=182.82"")",4.5,km s-1,veldis.html,"velocity-dispersion table, line 6780, column sigma; NStar 50, dsig Up 0.50, dsig Low 0.43",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> (Type RV),182.82,arcsec,veldis.html,"line 6780, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,"sigma (Type RV, <r>=236.19"")",4.44,km s-1,veldis.html,"velocity-dispersion table, line 6792, column sigma; NStar 50, dsig Up 0.50, dsig Low 0.42",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> (Type RV),236.19,arcsec,veldis.html,"line 6792, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,"sigma (Type RV, <r>=321.8"")",3.16,km s-1,veldis.html,"velocity-dispersion table, line 6798, column sigma; NStar 50, dsig Up 0.36, dsig Low 0.31",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> (Type RV),321.8,arcsec,veldis.html,"line 6798, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,"sigma (Type RV, <r>=570.84"")",3.1,km s-1,veldis.html,"velocity-dispersion table, line 6810, column sigma; NStar 47, dsig Up 0.38, dsig Low 0.32",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> (Type RV),570.84,arcsec,veldis.html,"line 6810, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,R_Sun,8.3,kpc,mwgc.dat,"Part I, line 142, ID 'NGC 6341', column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000046,"M_V,t",-8.21,mag,mwgc.dat,"Part II, line 322, ID 'NGC 6341', column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000046,V_t (not used),6.44,mag,mwgc.dat,"Part II, line 322, column V_t",yes
+aeg-d-gc-baumgardt/v3/m000046,W0/gamma,7.5,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6341, Mod K, recno 304, column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000046,r0,16.15,arcsec,J_ApJS_161_304_models.vot,"Cluster MW-NGC6341, Mod K, recno 304, column r0",yes
+aeg-d-gc-baumgardt/v3/m000046,Rh,0.387,log10(pc),J_ApJS_161_304_models.vot,"Cluster MW-NGC6341, Mod K, recno 304, column Rh",yes
+aeg-d-gc-baumgardt/v3/m000046,Dist,8.2,kpc,J_ApJS_161_304_models.vot,"Cluster MW-NGC6341, Mod K, recno 304, column Dist",yes
+aeg-d-gc-baumgardt/v3/m000046,Conc (check only),1.68,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6341, Mod K, recno 304, column Conc",yes
+aeg-d-gc-baumgardt/v3/m000046,(M/L)1,1.929,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6341, recno 124, column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000046,(M/L)2 (not used),3.169,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6341, recno 124, column (M/L)2",yes
+aeg-d-gc-baumgardt/v3/m000037,"sigma (Type RV, <r>=20.11"")",3.8,km s-1,veldis.html,"velocity-dispersion table, line 5104, column sigma; NStar 60, dsig Up 0.43, dsig Low 0.36",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> (Type RV),20.11,arcsec,veldis.html,"line 5104, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,"sigma (Type RV, <r>=49.82"")",4.21,km s-1,veldis.html,"velocity-dispersion table, line 5122, column sigma; NStar 60, dsig Up 0.44, dsig Low 0.39",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> (Type RV),49.82,arcsec,veldis.html,"line 5122, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,"sigma (Type RV, <r>=88.5"")",3.62,km s-1,veldis.html,"velocity-dispersion table, line 5152, column sigma; NStar 60, dsig Up 0.39, dsig Low 0.34",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> (Type RV),88.5,arcsec,veldis.html,"line 5152, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,"sigma (Type RV, <r>=123.39"")",3.53,km s-1,veldis.html,"velocity-dispersion table, line 5158, column sigma; NStar 60, dsig Up 0.39, dsig Low 0.33",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> (Type RV),123.39,arcsec,veldis.html,"line 5158, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,"sigma (Type RV, <r>=173.0"")",3.02,km s-1,veldis.html,"velocity-dispersion table, line 5170, column sigma; NStar 60, dsig Up 0.31, dsig Low 0.27",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> (Type RV),173.0,arcsec,veldis.html,"line 5170, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,"sigma (Type RV, <r>=242.3"")",2.64,km s-1,veldis.html,"velocity-dispersion table, line 5176, column sigma; NStar 60, dsig Up 0.28, dsig Low 0.25",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> (Type RV),242.3,arcsec,veldis.html,"line 5176, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,"sigma (Type RV, <r>=390.94"")",2.59,km s-1,veldis.html,"velocity-dispersion table, line 5188, column sigma; NStar 43, dsig Up 0.34, dsig Low 0.29",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> (Type RV),390.94,arcsec,veldis.html,"line 5188, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,R_Sun,6.4,kpc,mwgc.dat,"Part I, line 125, ID 'NGC 6171', column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000037,"M_V,t",-7.12,mag,mwgc.dat,"Part II, line 305, ID 'NGC 6171', column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000037,V_t (not used),7.93,mag,mwgc.dat,"Part II, line 305, column V_t",yes
+aeg-d-gc-baumgardt/v3/m000037,W0/gamma,7.0,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6171, Mod K, recno 271, column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000037,r0,35.49,arcsec,J_ApJS_161_304_models.vot,"Cluster MW-NGC6171, Mod K, recno 271, column r0",yes
+aeg-d-gc-baumgardt/v3/m000037,Rh,0.507,log10(pc),J_ApJS_161_304_models.vot,"Cluster MW-NGC6171, Mod K, recno 271, column Rh",yes
+aeg-d-gc-baumgardt/v3/m000037,Dist,6.4,kpc,J_ApJS_161_304_models.vot,"Cluster MW-NGC6171, Mod K, recno 271, column Dist",yes
+aeg-d-gc-baumgardt/v3/m000037,Conc (check only),1.53,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6171, Mod K, recno 271, column Conc",yes
+aeg-d-gc-baumgardt/v3/m000037,(M/L)1,2.089,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6171, recno 108, column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000037,(M/L)2 (not used),3.539,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6171, recno 108, column (M/L)2",yes
+aeg-d-gc-baumgardt/v3/m000025,"sigma (Type RV, <r>=43.41"")",3.62,km s-1,veldis.html,"velocity-dispersion table, line 3793, column sigma; NStar 25, dsig Up 0.64, dsig Low 0.51",yes
+aeg-d-gc-baumgardt/v3/m000025,<r> (Type RV),43.41,arcsec,veldis.html,"line 3793, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000025,"sigma (Type RV, <r>=112.39"")",3.43,km s-1,veldis.html,"velocity-dispersion table, line 3806, column sigma; NStar 25, dsig Up 0.59, dsig Low 0.46",yes
+aeg-d-gc-baumgardt/v3/m000025,<r> (Type RV),112.39,arcsec,veldis.html,"line 3806, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000025,R_Sun,25.2,kpc,mwgc.dat,"Part I, line 106, ID 'NGC 5634', column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000025,"M_V,t",-7.69,mag,mwgc.dat,"Part II, line 286, ID 'NGC 5634', column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000025,V_t (not used),9.47,mag,mwgc.dat,"Part II, line 286, column V_t",yes
+aeg-d-gc-baumgardt/v3/m000025,W0/gamma,8.8,,J_ApJS_161_304_models.vot,"Cluster MW-NGC5634, Mod K, recno 241, column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000025,r0,5.35,arcsec,J_ApJS_161_304_models.vot,"Cluster MW-NGC5634, Mod K, recno 241, column r0",yes
+aeg-d-gc-baumgardt/v3/m000025,Rh,0.798,log10(pc),J_ApJS_161_304_models.vot,"Cluster MW-NGC5634, Mod K, recno 241, column Rh",yes
+aeg-d-gc-baumgardt/v3/m000025,Dist,25.2,kpc,J_ApJS_161_304_models.vot,"Cluster MW-NGC5634, Mod K, recno 241, column Dist",yes
+aeg-d-gc-baumgardt/v3/m000025,Conc (check only),2.07,,J_ApJS_161_304_models.vot,"Cluster MW-NGC5634, Mod K, recno 241, column Conc",yes
+aeg-d-gc-baumgardt/v3/m000025,(M/L)1,1.873,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC5634, recno 95, column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000025,(M/L)2 (not used),3.115,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC5634, recno 95, column (M/L)2",yes
+aeg-d-gc-baumgardt/v3/m000043,"sigma (Type RV, <r>=41.9"")",10.0,km s-1,veldis.html,"velocity-dispersion table, line 6259, column sigma; NStar 63, dsig Up 0.98, dsig Low 0.84",yes
+aeg-d-gc-baumgardt/v3/m000043,<r> (Type RV),41.9,arcsec,veldis.html,"line 6259, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000043,"sigma (Type RV, <r>=77.76"")",9.04,km s-1,veldis.html,"velocity-dispersion table, line 6266, column sigma; NStar 63, dsig Up 0.88, dsig Low 0.76",yes
+aeg-d-gc-baumgardt/v3/m000043,<r> (Type RV),77.76,arcsec,veldis.html,"line 6266, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000043,"sigma (Type RV, <r>=121.19"")",9.71,km s-1,veldis.html,"velocity-dispersion table, line 6272, column sigma; NStar 63, dsig Up 0.95, dsig Low 0.82",yes
+aeg-d-gc-baumgardt/v3/m000043,<r> (Type RV),121.19,arcsec,veldis.html,"line 6272, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000043,"sigma (Type RV, <r>=187.59"")",6.28,km s-1,veldis.html,"velocity-dispersion table, line 6284, column sigma; NStar 63, dsig Up 0.62, dsig Low 0.53",yes
+aeg-d-gc-baumgardt/v3/m000043,<r> (Type RV),187.59,arcsec,veldis.html,"line 6284, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000043,"sigma (Type RV, <r>=351.87"")",5.51,km s-1,veldis.html,"velocity-dispersion table, line 6302, column sigma; NStar 54, dsig Up 0.59, dsig Low 0.51",yes
+aeg-d-gc-baumgardt/v3/m000043,<r> (Type RV),351.87,arcsec,veldis.html,"line 6302, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000043,R_Sun,8.8,kpc,mwgc.dat,"Part I, line 136, ID 'NGC 6273', column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000043,"M_V,t",-9.13,mag,mwgc.dat,"Part II, line 316, ID 'NGC 6273', column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000043,V_t (not used),6.77,mag,mwgc.dat,"Part II, line 316, column V_t",yes
+aeg-d-gc-baumgardt/v3/m000043,W0/gamma,7.0,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6273, Mod K, recno 292, column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000043,r0,27.2,arcsec,J_ApJS_161_304_models.vot,"Cluster MW-NGC6273, Mod K, recno 292, column r0",yes
+aeg-d-gc-baumgardt/v3/m000043,Rh,0.52,log10(pc),J_ApJS_161_304_models.vot,"Cluster MW-NGC6273, Mod K, recno 292, column Rh",yes
+aeg-d-gc-baumgardt/v3/m000043,Dist,8.6,kpc,J_ApJS_161_304_models.vot,"Cluster MW-NGC6273, Mod K, recno 292, column Dist",yes
+aeg-d-gc-baumgardt/v3/m000043,Conc (check only),1.53,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6273, Mod K, recno 292, column Conc",yes
+aeg-d-gc-baumgardt/v3/m000043,(M/L)1,1.868,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6273, recno 116, column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000043,(M/L)2 (not used),3.123,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6273, recno 116, column (M/L)2",yes
+aeg-d-gc-baumgardt/v3/m000003,"sigma (Type RV, <r>=80.73"")",2.54,km s-1,veldis.html,"velocity-dispersion table, line 314, column sigma; NStar 37, dsig Up 0.38, dsig Low 0.31",yes
+aeg-d-gc-baumgardt/v3/m000003,<r> (Type RV),80.73,arcsec,veldis.html,"line 314, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000003,"sigma (Type RV, <r>=242.98"")",1.95,km s-1,veldis.html,"velocity-dispersion table, line 326, column sigma; NStar 31, dsig Up 0.33, dsig Low 0.28",yes
+aeg-d-gc-baumgardt/v3/m000003,<r> (Type RV),242.98,arcsec,veldis.html,"line 326, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000003,R_Sun,18.8,kpc,mwgc.dat,"Part I, line 108, ID 'IC 4499', column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000003,"M_V,t",-7.32,mag,mwgc.dat,"Part II, line 288, ID 'IC 4499', column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000003,V_t (not used),9.76,mag,mwgc.dat,"Part II, line 288, column V_t",yes
+aeg-d-gc-baumgardt/v3/m000003,W0/gamma,5.8,,J_ApJS_161_304_models.vot,"Cluster MW-IC4499, Mod K, recno 184, column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000003,r0,54.9,arcsec,J_ApJS_161_304_models.vot,"Cluster MW-IC4499, Mod K, recno 184, column r0",yes
+aeg-d-gc-baumgardt/v3/m000003,Rh,0.974,log10(pc),J_ApJS_161_304_models.vot,"Cluster MW-IC4499, Mod K, recno 184, column Rh",yes
+aeg-d-gc-baumgardt/v3/m000003,Dist,18.9,kpc,J_ApJS_161_304_models.vot,"Cluster MW-IC4499, Mod K, recno 184, column Dist",yes
+aeg-d-gc-baumgardt/v3/m000003,Conc (check only),1.21,,J_ApJS_161_304_models.vot,"Cluster MW-IC4499, Mod K, recno 184, column Conc",yes
+aeg-d-gc-baumgardt/v3/m000003,(M/L)1,1.874,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-IC4499, recno 72, column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000003,(M/L)2 (not used),3.138,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-IC4499, recno 72, column (M/L)2",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=7.6"")",17.86,km s-1,veldis.html,"velocity-dispersion table, line 7510, column sigma; NStar 300, dsig Up 0.77, dsig Low 0.71",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),7.6,arcsec,veldis.html,"line 7510, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=13.31"")",17.68,km s-1,veldis.html,"velocity-dispersion table, line 7522, column sigma; NStar 300, dsig Up 0.75, dsig Low 0.70",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),13.31,arcsec,veldis.html,"line 7522, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=16.63"")",15.41,km s-1,veldis.html,"velocity-dispersion table, line 7528, column sigma; NStar 300, dsig Up 0.66, dsig Low 0.62",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),16.63,arcsec,veldis.html,"line 7528, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=19.52"")",15.13,km s-1,veldis.html,"velocity-dispersion table, line 7546, column sigma; NStar 300, dsig Up 0.65, dsig Low 0.61",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),19.52,arcsec,veldis.html,"line 7546, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=22.48"")",15.23,km s-1,veldis.html,"velocity-dispersion table, line 7552, column sigma; NStar 300, dsig Up 0.65, dsig Low 0.62",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),22.48,arcsec,veldis.html,"line 7552, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=25.15"")",15.84,km s-1,veldis.html,"velocity-dispersion table, line 7564, column sigma; NStar 300, dsig Up 0.68, dsig Low 0.64",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),25.15,arcsec,veldis.html,"line 7564, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=28.03"")",15.24,km s-1,veldis.html,"velocity-dispersion table, line 7576, column sigma; NStar 300, dsig Up 0.66, dsig Low 0.61",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),28.03,arcsec,veldis.html,"line 7576, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=30.92"")",14.62,km s-1,veldis.html,"velocity-dispersion table, line 7588, column sigma; NStar 300, dsig Up 0.63, dsig Low 0.59",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),30.92,arcsec,veldis.html,"line 7588, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=33.78"")",14.73,km s-1,veldis.html,"velocity-dispersion table, line 7600, column sigma; NStar 300, dsig Up 0.64, dsig Low 0.59",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),33.78,arcsec,veldis.html,"line 7600, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=37.11"")",13.41,km s-1,veldis.html,"velocity-dispersion table, line 7618, column sigma; NStar 300, dsig Up 0.58, dsig Low 0.54",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),37.11,arcsec,veldis.html,"line 7618, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=41.03"")",13.26,km s-1,veldis.html,"velocity-dispersion table, line 7636, column sigma; NStar 300, dsig Up 0.57, dsig Low 0.54",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),41.03,arcsec,veldis.html,"line 7636, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=47.52"")",13.79,km s-1,veldis.html,"velocity-dispersion table, line 7660, column sigma; NStar 300, dsig Up 0.59, dsig Low 0.55",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),47.52,arcsec,veldis.html,"line 7660, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=55.06"")",13.23,km s-1,veldis.html,"velocity-dispersion table, line 7690, column sigma; NStar 300, dsig Up 0.57, dsig Low 0.53",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),55.06,arcsec,veldis.html,"line 7690, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=67.49"")",11.85,km s-1,veldis.html,"velocity-dispersion table, line 7726, column sigma; NStar 100, dsig Up 0.91, dsig Low 0.80",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),67.49,arcsec,veldis.html,"line 7726, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=94.32"")",10.92,km s-1,veldis.html,"velocity-dispersion table, line 7774, column sigma; NStar 100, dsig Up 0.82, dsig Low 0.73",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),94.32,arcsec,veldis.html,"line 7774, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=138.45"")",8.39,km s-1,veldis.html,"velocity-dispersion table, line 7798, column sigma; NStar 100, dsig Up 0.63, dsig Low 0.56",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),138.45,arcsec,veldis.html,"line 7798, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=200.86"")",8.48,km s-1,veldis.html,"velocity-dispersion table, line 7810, column sigma; NStar 100, dsig Up 0.64, dsig Low 0.57",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),200.86,arcsec,veldis.html,"line 7810, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,"sigma (Type RV, <r>=348.42"")",5.71,km s-1,veldis.html,"velocity-dispersion table, line 7828, column sigma; NStar 88, dsig Up 0.46, dsig Low 0.41",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> (Type RV),348.42,arcsec,veldis.html,"line 7828, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,R_Sun,9.9,kpc,mwgc.dat,"Part I, line 159, ID 'NGC 6388', column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000052,"M_V,t",-9.41,mag,mwgc.dat,"Part II, line 339, ID 'NGC 6388', column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000052,V_t (not used),6.72,mag,mwgc.dat,"Part II, line 339, column V_t",yes
+aeg-d-gc-baumgardt/v3/m000052,W0/gamma,7.6,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6388, Mod K, recno 316, column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000052,r0,7.8,arcsec,J_ApJS_161_304_models.vot,"Cluster MW-NGC6388, Mod K, recno 316, column r0",yes
+aeg-d-gc-baumgardt/v3/m000052,Rh,0.183,log10(pc),J_ApJS_161_304_models.vot,"Cluster MW-NGC6388, Mod K, recno 316, column Rh",yes
+aeg-d-gc-baumgardt/v3/m000052,Dist,10.0,kpc,J_ApJS_161_304_models.vot,"Cluster MW-NGC6388, Mod K, recno 316, column Dist",yes
+aeg-d-gc-baumgardt/v3/m000052,Conc (check only),1.71,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6388, Mod K, recno 316, column Conc",yes
+aeg-d-gc-baumgardt/v3/m000052,(M/L)1,2.552,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6388, recno 132, column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000052,(M/L)2 (not used),4.396,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6388, recno 132, column (M/L)2",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=3.29"")",6.89,km s-1,veldis.html,"velocity-dispersion table, line 1736, column sigma; NStar 50, dsig Up 0.80, dsig Low 0.68",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),3.29,arcsec,veldis.html,"line 1736, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=6.53"")",5.17,km s-1,veldis.html,"velocity-dispersion table, line 1748, column sigma; NStar 50, dsig Up 0.61, dsig Low 0.52",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),6.53,arcsec,veldis.html,"line 1748, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=8.9"")",5.42,km s-1,veldis.html,"velocity-dispersion table, line 1754, column sigma; NStar 50, dsig Up 0.65, dsig Low 0.55",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),8.9,arcsec,veldis.html,"line 1754, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=13.58"")",5.51,km s-1,veldis.html,"velocity-dispersion table, line 1766, column sigma; NStar 150, dsig Up 0.38, dsig Low 0.34",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),13.58,arcsec,veldis.html,"line 1766, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=20.27"")",5.88,km s-1,veldis.html,"velocity-dispersion table, line 1772, column sigma; NStar 150, dsig Up 0.40, dsig Low 0.36",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),20.27,arcsec,veldis.html,"line 1772, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=26.99"")",5.71,km s-1,veldis.html,"velocity-dispersion table, line 1778, column sigma; NStar 150, dsig Up 0.38, dsig Low 0.34",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),26.99,arcsec,veldis.html,"line 1778, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=33.82"")",4.57,km s-1,veldis.html,"velocity-dispersion table, line 1790, column sigma; NStar 150, dsig Up 0.32, dsig Low 0.29",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),33.82,arcsec,veldis.html,"line 1790, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=41.24"")",4.92,km s-1,veldis.html,"velocity-dispersion table, line 1796, column sigma; NStar 150, dsig Up 0.34, dsig Low 0.31",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),41.24,arcsec,veldis.html,"line 1796, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=50.97"")",5.24,km s-1,veldis.html,"velocity-dispersion table, line 1802, column sigma; NStar 150, dsig Up 0.36, dsig Low 0.33",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),50.97,arcsec,veldis.html,"line 1802, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=105.43"")",3.83,km s-1,veldis.html,"velocity-dispersion table, line 1820, column sigma; NStar 150, dsig Up 0.25, dsig Low 0.23",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),105.43,arcsec,veldis.html,"line 1820, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=179.58"")",2.62,km s-1,veldis.html,"velocity-dispersion table, line 1838, column sigma; NStar 50, dsig Up 0.32, dsig Low 0.27",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),179.58,arcsec,veldis.html,"line 1838, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=232.15"")",2.52,km s-1,veldis.html,"velocity-dispersion table, line 1844, column sigma; NStar 50, dsig Up 0.31, dsig Low 0.26",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),232.15,arcsec,veldis.html,"line 1844, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,"sigma (Type RV, <r>=480.85"")",2.5,km s-1,veldis.html,"velocity-dispersion table, line 1856, column sigma; NStar 47, dsig Up 0.33, dsig Low 0.28",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> (Type RV),480.85,arcsec,veldis.html,"line 1856, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,R_Sun,12.9,kpc,mwgc.dat,"Part I, line 83, ID 'NGC 1904', column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000008,"M_V,t",-7.86,mag,mwgc.dat,"Part II, line 263, ID 'NGC 1904', column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000008,V_t (not used),7.73,mag,mwgc.dat,"Part II, line 263, column V_t",yes
+aeg-d-gc-baumgardt/v3/m000008,W0/gamma,7.5,,J_ApJS_161_304_models.vot,"Cluster MW-NGC1904, Mod K, recno 196, column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000008,r0,10.31,arcsec,J_ApJS_161_304_models.vot,"Cluster MW-NGC1904, Mod K, recno 196, column r0",yes
+aeg-d-gc-baumgardt/v3/m000008,Rh,0.389,log10(pc),J_ApJS_161_304_models.vot,"Cluster MW-NGC1904, Mod K, recno 196, column Rh",yes
+aeg-d-gc-baumgardt/v3/m000008,Dist,12.9,kpc,J_ApJS_161_304_models.vot,"Cluster MW-NGC1904, Mod K, recno 196, column Dist",yes
+aeg-d-gc-baumgardt/v3/m000008,Conc (check only),1.68,,J_ApJS_161_304_models.vot,"Cluster MW-NGC1904, Mod K, recno 196, column Conc",yes
+aeg-d-gc-baumgardt/v3/m000008,(M/L)1,1.877,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC1904, recno 78, column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000008,(M/L)2 (not used),3.146,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC1904, recno 78, column (M/L)2",yes
+aeg-d-gc-baumgardt/v3/m000071,"sigma (Type RV, <r>=51.03"")",4.29,km s-1,veldis.html,"velocity-dispersion table, line 11340, column sigma; NStar 110, dsig Up 0.33, dsig Low 0.29",yes
+aeg-d-gc-baumgardt/v3/m000071,<r> (Type RV),51.03,arcsec,veldis.html,"line 11340, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000071,"sigma (Type RV, <r>=122.97"")",4.06,km s-1,veldis.html,"velocity-dispersion table, line 11370, column sigma; NStar 110, dsig Up 0.30, dsig Low 0.27",yes
+aeg-d-gc-baumgardt/v3/m000071,<r> (Type RV),122.97,arcsec,veldis.html,"line 11370, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000071,"sigma (Type RV, <r>=190.59"")",4.05,km s-1,veldis.html,"velocity-dispersion table, line 11382, column sigma; NStar 110, dsig Up 0.30, dsig Low 0.27",yes
+aeg-d-gc-baumgardt/v3/m000071,<r> (Type RV),190.59,arcsec,veldis.html,"line 11382, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000071,"sigma (Type RV, <r>=280.84"")",3.81,km s-1,veldis.html,"velocity-dispersion table, line 11394, column sigma; NStar 110, dsig Up 0.28, dsig Low 0.25",yes
+aeg-d-gc-baumgardt/v3/m000071,<r> (Type RV),280.84,arcsec,veldis.html,"line 11394, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000071,"sigma (Type RV, <r>=513.23"")",3.15,km s-1,veldis.html,"velocity-dispersion table, line 11406, column sigma; NStar 102, dsig Up 0.25, dsig Low 0.23",yes
+aeg-d-gc-baumgardt/v3/m000071,<r> (Type RV),513.23,arcsec,veldis.html,"line 11406, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000071,R_Sun,5.4,kpc,mwgc.dat,"Part I, line 216, ID 'NGC 6809', column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000071,"M_V,t",-7.57,mag,mwgc.dat,"Part II, line 396, ID 'NGC 6809', column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000071,V_t (not used),6.32,mag,mwgc.dat,"Part II, line 396, column V_t",yes
+aeg-d-gc-baumgardt/v3/m000071,W0/gamma,4.5,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6809, Mod K, recno 379, column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000071,r0,126.41,arcsec,J_ApJS_161_304_models.vot,"Cluster MW-NGC6809, Mod K, recno 379, column r0",yes
+aeg-d-gc-baumgardt/v3/m000071,Rh,0.639,log10(pc),J_ApJS_161_304_models.vot,"Cluster MW-NGC6809, Mod K, recno 379, column Rh",yes
+aeg-d-gc-baumgardt/v3/m000071,Dist,5.3,kpc,J_ApJS_161_304_models.vot,"Cluster MW-NGC6809, Mod K, recno 379, column Dist",yes
+aeg-d-gc-baumgardt/v3/m000071,Conc (check only),0.93,,J_ApJS_161_304_models.vot,"Cluster MW-NGC6809, Mod K, recno 379, column Conc",yes
+aeg-d-gc-baumgardt/v3/m000071,(M/L)1,1.868,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6809, recno 169, column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000071,(M/L)2 (not used),3.114,Msun/Lsun (V),J_ApJS_161_304_clusters.vot,"Cluster MW-NGC6809, recno 169, column (M/L)2",yes

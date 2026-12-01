@@ -1,0 +1,86 @@
+measurement_id,input,value,unit,file,place,at_locator
+aeg-d-dwarfs/v3/m000038,sigma,11.84,km/s,1408.5597v1.pdf,"p.5, Sect. 2.1: sigma_sys = 11.84 +/- 0.45 km/s",yes
+aeg-d-dwarfs/v3/m000038,"r_h (Sersic, 2D half-light)",20.1,arcmin,1809.07801v1.tar.gz Fornax_main.tex; 1809.07801v1.pdf,tex l.106 Table 1 Sersic column; PDF p.4 Table 1; best fit stated l.333,yes
+aeg-d-dwarfs/v3/m000038,ellipticity,0.31,,1809.07801v1.tar.gz Fornax_main.tex; 1809.07801v1.pdf,tex l.97 Table 1 Sersic column; PDF p.4 Table 1,yes
+aeg-d-dwarfs/v3/m000038,distance modulus,20.770,mag,2204.09699v2.pdf,p.13 Sect. 7 (<mu0> = 20.770 +/- 0.042 stat +/- 0.024 sys); also p.1 abstract,yes
+aeg-d-dwarfs/v3/m000038,M_V,-13.46,mag,1806.06891v1.pdf,"PDF p.28 Table 6, Primary Sample row 4 Fornax, col MV",yes
+aeg-d-dwarfs/v3/m000038,D_T1 (R),147.0,kpc,1806.06891v1.pdf,"PDF p.22 Table 1, Primary Sample row 4 Fornax, col R",yes
+aeg-d-dwarfs/v3/m000038,[Fe/H],-1.04,dex,1310.0814v2.pdf,"p.12 Table 4, Milky Way dSphs row Fornax, col <[Fe/H]>",yes
+aeg-d-dwarfs/v3/m000038,Upsilon_V,2.089,Msun/Lsun,J_ApJS_161_304_clusters.vot,"MW rows (148; logAge 10.11; 100 unique [Fe/H]), (M/L)1 linearly interpolated at [Fe/H]=-1.04",yes
+aeg-d-dwarfs/v3/m000038,M_HI (Putman Table 1),< 3.4E+03,Msun,apjabe391t1_mrt.txt,"row ""Fornax"" (line 131), l_MHI=""<"": upper limit, no gas term",yes
+aeg-d-dwarfs/v3/m000005,sigma,12.4,km/s,1302.6590v1.pdf,"p.27 Table 4, row And VI, col sigma_v (12.4 +1.5/-1.3)",yes
+aeg-d-dwarfs/v3/m000005,r_1/2 (circularised),1.8,arcmin,astro-ph_0511004v1.pdf,"p.10 Table 4, row Andromeda VI, col r1/2 (arcmin)",yes
+aeg-d-dwarfs/v3/m000005,distance modulus,24.60,mag,2206.02801v2.pdf,"p.15 Table 5, row And VI, col mu",yes
+aeg-d-dwarfs/v3/m000005,M_V,-11.5,mag,astro-ph_0511004v1.pdf,"p.10 Table 4, row Andromeda VI, col MV (de-reddened)",yes
+aeg-d-dwarfs/v3/m000005,(m-M)0 McConnachie 2005,24.47,mag,astro-ph_0410489v1.pdf,p.23 Table 2 row And VI; also p.9 Sect. 3.10,yes
+aeg-d-dwarfs/v3/m000005,[Fe/H],-1.5,dex,1302.6590v1.pdf,"p.27 Table 4, row And VI, col [Fe/H]spec",yes
+aeg-d-dwarfs/v3/m000005,Upsilon_V,1.888,Msun/Lsun,J_ApJS_161_304_clusters.vot,"MW rows (148; logAge 10.11; 100 unique [Fe/H]), (M/L)1 linearly interpolated at [Fe/H]=-1.5",yes
+aeg-d-dwarfs/v3/m000005,M_HI (Putman Table 1),< 2.4E+04,Msun,apjabe391t1_mrt.txt,"row ""Andromeda VI"" (line 174), l_MHI=""<"": upper limit, no gas term",yes
+aeg-d-dwarfs/v3/m000058,sigma,< 3.4 (90% C.L.) and < 4.2 (95% C.L.),km/s,1703.02978v2.pdf,p.6 Table 3 and Sect. 3.4 (two upper limits printed); abstract p.1 quotes the 90% one,yes
+aeg-d-dwarfs/v3/m000058,"r_h,exp",2.5,arcmin,1710.06444v1.pdf,"p.5 Table 1, col Tri II, row rh,exp (arcmin)",yes
+aeg-d-dwarfs/v3/m000058,ellipticity,0.3,,1710.06444v1.pdf,"p.5 Table 1, col Tri II, row epsilon",yes
+aeg-d-dwarfs/v3/m000058,distance modulus,17.27,mag,1710.06444v1.pdf,"p.5 Table 1, col Tri II, row m - M",yes
+aeg-d-dwarfs/v3/m000058,"m_V,0",15.97,mag,2402.08731v1.pdf,"p.9 Table 2, row Tri II, col mV (from extinction-corrected photometry, Sect. 3.2)",yes
+aeg-d-dwarfs/v3/m000058,[Fe/H],-2.24,dex,1703.02978v2.pdf,"p.6 Table 3, row <[Fe/H]>",yes
+aeg-d-dwarfs/v3/m000058,Upsilon_V,1.922,Msun/Lsun,J_ApJS_161_304_clusters.vot,"MW rows (148; logAge 10.11; 100 unique [Fe/H]), (M/L)1 linearly interpolated at [Fe/H]=-2.24",yes
+aeg-d-dwarfs/v3/m000058,M_HI (Putman Table 1),< 107,Msun,apjabe391t1_mrt.txt,"row ""Triangulum II"" (line 93), l_MHI=""<"": upper limit, no gas term",yes
+aeg-d-dwarfs/v3/m000035,sigma,9.55,km/s,2602.10200v2.pdf,"p.32 Table A1, row Dra, col 14 sigma_sys (+0.26/-0.25)",yes
+aeg-d-dwarfs/v3/m000035,"r_e,s",9.93,arcmin,1806.06891v1.pdf,"PDF p.27 Table 5, Primary Sample row 39 Draco, col re,s (arcmin)",yes
+aeg-d-dwarfs/v3/m000035,ellipticity eps_s,0.30,,1806.06891v1.pdf,"PDF p.27 Table 5, row Draco, col eps (same row as re,s)",yes
+aeg-d-dwarfs/v3/m000035,distance modulus,19.557,mag,2404.01394v1.pdf,"p.10 Table 5, final rows: mu_Draco = 19.557 +/- 0.026 (stat) +/- 0.031 (syst)",yes
+aeg-d-dwarfs/v3/m000035,M_V,-8.71,mag,1806.06891v1.pdf,"PDF p.28 Table 6, row 39 Draco, col MV",yes
+aeg-d-dwarfs/v3/m000035,D_T1 (R),76.0,kpc,1806.06891v1.pdf,"PDF p.22 Table 1, row 39 Draco, col R",yes
+aeg-d-dwarfs/v3/m000035,[Fe/H],-2.20,dex,2602.10202v1.pdf,"p.17 Table A1, row Draco Dra, col 16 [Fe/H]",yes
+aeg-d-dwarfs/v3/m000035,Upsilon_V,1.9158,Msun/Lsun,J_ApJS_161_304_clusters.vot,"MW rows (148; logAge 10.11; 100 unique [Fe/H]), (M/L)1 linearly interpolated at [Fe/H]=-2.2",yes
+aeg-d-dwarfs/v3/m000035,M_HI (Putman Table 1),< 592,Msun,apjabe391t1_mrt.txt,"row ""Draco"" (line 114), l_MHI=""<"": upper limit, no gas term",yes
+aeg-d-dwarfs/v3/m000007,sigma,10.9,km/s,1112.1067v3.pdf,"p.9 Table 3, row And IX, col sigma_LOS (10.9 +/- 2.0)",yes
+aeg-d-dwarfs/v3/m000007,r_h,2.0,arcmin,1610.01158v1.pdf,"p.9 Table 1, row And IX, col rh (arcmin) (2.0 +0.3/-0.2)",yes
+aeg-d-dwarfs/v3/m000007,ellipticity,0.00,,1610.01158v1.pdf,"p.9 Table 1, row And IX, col epsilon (0.00 +0.16/-0.00)",yes
+aeg-d-dwarfs/v3/m000007,distance modulus,24.23,mag,2206.02801v2.pdf,"p.15 Table 5, row And IX, col mu",yes
+aeg-d-dwarfs/v3/m000007,"m_V,0",15.6,mag,1610.01158v1.pdf,"p.9 Table 2, row And IX, col mV,0",yes
+aeg-d-dwarfs/v3/m000007,[Fe/H],-2.03,dex,2004.03425v1.pdf,"p.23 Table 6, row And IX, col <[Fe/H]>",yes
+aeg-d-dwarfs/v3/m000007,Upsilon_V,1.8892,Msun/Lsun,J_ApJS_161_304_clusters.vot,"MW rows (148; logAge 10.11; 100 unique [Fe/H]), (M/L)1 linearly interpolated at [Fe/H]=-2.03",yes
+aeg-d-dwarfs/v3/m000007,M_HI (Putman Table 1),< 5.5E+04,Msun,apjabe391t1_mrt.txt,"row ""Andromeda IX"" (line 168), l_MHI=""<"": upper limit, no gas term",yes
+aeg-d-dwarfs/v3/m000040,sigma (upper limit),4.11,km/s,2602.10200v2.pdf,"p.32 Table A1, row Hyd2, col 17 sigma95 (cols 14-16 = -999)",yes
+aeg-d-dwarfs/v3/m000040,"r_e,s",1.50,arcmin,1806.06891v1.pdf,"PDF p.27 Table 5, Secondary Sample row 9 Hydra II, col re,s",yes
+aeg-d-dwarfs/v3/m000040,ellipticity eps_s,0.17,,1806.06891v1.pdf,"PDF p.27 Table 5, Secondary row Hydra II, col eps",yes
+aeg-d-dwarfs/v3/m000040,distance,151,kpc,1510.05539v2.pdf,"p.17 Sect. 4: ""151 +/- 8 kpc from the Sun""",yes
+aeg-d-dwarfs/v3/m000040,"m_V,0",15.80,mag,2402.08731v1.pdf,"p.9 Table 2, row Hya II, col mV",yes
+aeg-d-dwarfs/v3/m000040,[Fe/H],-2.41,dex,2602.10202v1.pdf,"p.17 Table A1, row Hydra 2 Hyd2, col 16",yes
+aeg-d-dwarfs/v3/m000040,Upsilon_V,1.931,Msun/Lsun,J_ApJS_161_304_clusters.vot,"MW rows (148; logAge 10.11; 100 unique [Fe/H]), (M/L)1 linearly interpolated at [Fe/H]=-2.41; beyond table range (min [Fe/H]=-2.29), end value 1.931 used (beyond_source_range)",yes
+aeg-d-dwarfs/v3/m000040,M_HI (Putman Table 1),< 3.2E+03,Msun,apjabe391t1_mrt.txt,"row ""Hydra II"" (line 132), l_MHI=""<"": upper limit, no gas term",yes
+aeg-d-dwarfs/v3/m000028,sigma,1.92,km/s,2602.10200v2.pdf,"p.32 Table A1, row Boo2, col 14 (+0.77/-0.6)",yes
+aeg-d-dwarfs/v3/m000028,"r_e,s",3.05,arcmin,1806.06891v1.pdf,"PDF p.27 Table 5, Primary row 29 Bootes II, col re,s",yes
+aeg-d-dwarfs/v3/m000028,ellipticity eps_s,0.24,,1806.06891v1.pdf,"PDF p.27 Table 5, row Bootes II, col eps",yes
+aeg-d-dwarfs/v3/m000028,distance modulus,18.1,mag,0712.3054v2.pdf,"p.11 Table 1, row (m - M), col Measured",yes
+aeg-d-dwarfs/v3/m000028,M_V,-2.94,mag,1806.06891v1.pdf,"PDF p.28 Table 6, row 29 Bootes II, col MV",yes
+aeg-d-dwarfs/v3/m000028,D_T1 (R),42.0,kpc,1806.06891v1.pdf,"PDF p.22 Table 1, row 29 Bootes II, col R",yes
+aeg-d-dwarfs/v3/m000028,[Fe/H],-2.51,dex,2602.10202v1.pdf,"p.17 Table A1, row Bootes II Boo2, col 16",yes
+aeg-d-dwarfs/v3/m000028,Upsilon_V,1.931,Msun/Lsun,J_ApJS_161_304_clusters.vot,"MW rows (148; logAge 10.11; 100 unique [Fe/H]), (M/L)1 linearly interpolated at [Fe/H]=-2.51; beyond table range (min [Fe/H]=-2.29), end value 1.931 used (beyond_source_range)",yes
+aeg-d-dwarfs/v3/m000028,M_HI (Putman Table 1),< 185,Msun,apjabe391t1_mrt.txt,"row ""Bootes II"" (line 99), l_MHI=""<"": upper limit, no gas term",yes
+aeg-d-dwarfs/v3/m000001,sigma,10.2,km/s,1112.1067v3.pdf,"p.9 Table 3, row And I, col sigma_LOS (10.2 +/- 1.9*; * = possible M31 substructure contamination)",yes
+aeg-d-dwarfs/v3/m000001,r_h,3.9,arcmin,1610.01158v1.pdf,"p.9 Table 1, row And I, col rh (arcmin)",yes
+aeg-d-dwarfs/v3/m000001,ellipticity,0.28,,1610.01158v1.pdf,"p.9 Table 1, row And I, col epsilon",yes
+aeg-d-dwarfs/v3/m000001,distance modulus,24.45,mag,2206.02801v2.pdf,"p.15 Table 5, row And I, col mu",yes
+aeg-d-dwarfs/v3/m000001,"m_V,0",13.1,mag,1610.01158v1.pdf,"p.9 Table 2, row And I, col mV,0",yes
+aeg-d-dwarfs/v3/m000001,[Fe/H],-1.51,dex,1912.02186v1.pdf,"p.13 Table 4, row And I, col <[Fe/H]>",yes
+aeg-d-dwarfs/v3/m000001,Upsilon_V,1.886,Msun/Lsun,J_ApJS_161_304_clusters.vot,"MW rows (148; logAge 10.11; 100 unique [Fe/H]), (M/L)1 linearly interpolated at [Fe/H]=-1.51",yes
+aeg-d-dwarfs/v3/m000001,M_HI (Putman Table 1),< 7.5E+04,Msun,apjabe391t1_mrt.txt,"row ""Andromeda I"" (line 161), l_MHI=""<"": upper limit, no gas term",yes
+aeg-d-dwarfs/v3/m000052,sigma,3.72,km/s,2602.10200v2.pdf,"p.34 Table A1, row Pisc2, col 14 (+1.98/-1.33)",yes
+aeg-d-dwarfs/v3/m000052,"a_h,exp",1.31,arcmin,2204.01917v2.pdf,"p.7 Table 2 (Pisces II), Exponential block, col This Work, row ah,exp (arcmin) (1.31 +0.10/-0.09)",yes
+aeg-d-dwarfs/v3/m000052,ellipticity eps_exp,0.37,,2204.01917v2.pdf,"p.7 Table 2, Exponential block, This Work, row eps_exp",yes
+aeg-d-dwarfs/v3/m000052,distance modulus,21.31,mag,1111.6608v2.pdf,"p.16 Table 5, row Pisces II, col Adopted (m-M)0 ([Fe/H]=-2.0); table also prints 21.36 (M92) and 21.22 (M3/M13)",yes
+aeg-d-dwarfs/v3/m000052,"m_V,0",17.03,mag,2204.01917v2.pdf,"PDF p.12 Table 3, col Psc II, row mV",yes
+aeg-d-dwarfs/v3/m000052,[Fe/H],-2.45,dex,1506.01021v2.pdf,"p.10 Table 3, col Pisces II, row <[Fe/H]>",yes
+aeg-d-dwarfs/v3/m000052,Upsilon_V,1.931,Msun/Lsun,J_ApJS_161_304_clusters.vot,"MW rows (148; logAge 10.11; 100 unique [Fe/H]), (M/L)1 linearly interpolated at [Fe/H]=-2.45; beyond table range (min [Fe/H]=-2.29), end value 1.931 used (beyond_source_range)",yes
+aeg-d-dwarfs/v3/m000052,M_HI (Putman Table 1),< 1.6E+03,Msun,apjabe391t1_mrt.txt,"row ""Pisces II"" (line 136), l_MHI=""<"": upper limit, no gas term",yes
+aeg-d-dwarfs/v3/m000050,sigma,9.3,km/s,1612.01560v1.pdf,p.10 Sect. 5: intrinsic dispersion 9.3 +/- 0.7 km/s after correcting for velocity gradient,yes
+aeg-d-dwarfs/v3/m000050,R_1/2,2.30,arcmin,1205.2704v1.pdf,"p.3 Table 1, row R1/2",yes
+aeg-d-dwarfs/v3/m000050,ellipticity e,0.3,,1205.2704v1.pdf,"p.3 Table 1, row e (note: beyond 4.5 arcmin)",yes
+aeg-d-dwarfs/v3/m000050,distance modulus,23.06,mag,1205.2704v1.pdf,"p.3 Table 1, row (m-M)0",yes
+aeg-d-dwarfs/v3/m000050,M_V,-9.9,mag,1991AJ....102..130V.pdf,"journal p.136 (PDF p.7), Sect. 8: ""We then adopt M_V = -9.9 +/- 0.4"" (checked on page image)",yes
+aeg-d-dwarfs/v3/m000050,(m-M)0 van de Rydt,23.1,mag,1991AJ....102..130V.pdf,"journal p.134 (PDF p.5), Sect. 4: ""(m-M)0 = 23.1 +/- 0.1"" (checked on page image)",yes
+aeg-d-dwarfs/v3/m000050,[Fe/H],-1.49,dex,1612.01560v1.pdf,p.12 Sect. 6: mean [Fe/H] = -1.49 +/- 0.04; also abstract p.1,yes
+aeg-d-dwarfs/v3/m000050,Upsilon_V,1.89,Msun/Lsun,J_ApJS_161_304_clusters.vot,"MW rows (148; logAge 10.11; 100 unique [Fe/H]), (M/L)1 linearly interpolated at [Fe/H]=-1.49",yes
+aeg-d-dwarfs/v3/m000050,M_HI (Putman Table 1),1.2E+05,Msun,apjabe391t1_mrt.txt,"row ""Phoenix"" (line 146), l_MHI blank (detection), flag 22",yes
+aeg-d-dwarfs/v3/m000050,Dist (Putman Table 1),415,kpc,apjabe391t1_mrt.txt,"row ""Phoenix"" (line 146), col Dist",yes

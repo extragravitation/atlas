@@ -1,0 +1,75 @@
+measurement_id,input,value,unit,file,place,at_locator
+aeg-d-strong-lensing/v3/m000039,theta_E (bSIE),1.49,arcsec,J_ApJ_682_964_table5.tsv,"table5, row Name=J1112+0826 (recno 32, file line 78), column bSIE",yes
+aeg-d-strong-lensing/v3/m000039,z_l (zFG),0.2730,,J_ApJ_682_964_table4.tsv,"table4, row Name=J1112+0826 (recno 53, file line 111), column zFG",yes
+aeg-d-strong-lensing/v3/m000039,z_s (zBG),0.6295,,J_ApJ_682_964_table4.tsv,"table4, row Name=J1112+0826 (recno 53, file line 111), column zBG",yes
+aeg-d-strong-lensing/v3/m000039,M_star(<R_E) Chabrier BC03 (MChaBC2; E_/e_),18 (+2 -1),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J1112+0826 (recno 28, file line 109), columns MChaBC2, E_MChaBC2, e_MChaBC2",yes
+aeg-d-strong-lensing/v3/m000039,M_star(<R_E) Salpeter BC03 (MSalBC2; E_/e_) [IMF slider upper end only; not used],31 (+3 -3),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J1112+0826 (recno 28, file line 109), columns MSalBC2, E_MSalBC2, e_MSalBC2",yes
+aeg-d-strong-lensing/v3/m000039,R_e (de Vaucouleurs) [carried only; not used],1.50,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,"Table 4 (obstable), line 1900, R_e column (8th field); same value in VizieR table4 Re",yes
+aeg-d-strong-lensing/v3/m000039,"cosmology H0, Omega_m","70, 0.3","km s-1 Mpc-1, -",0805.1931v1.pdf,"§1 last paragraph (""Throughout this work ... OmegaM=0.3, OmegaL=0.7, H0=70"")",yes
+aeg-d-strong-lensing/v3/m000055,theta_E (bSIE),1.45,arcsec,J_ApJ_682_964_table5.tsv,"table5, row Name=J1218+0830 (recno 40, file line 86), column bSIE",yes
+aeg-d-strong-lensing/v3/m000055,z_l (zFG),0.1350,,J_ApJ_682_964_table4.tsv,"table4, row Name=J1218+0830 (recno 69, file line 127), column zFG",yes
+aeg-d-strong-lensing/v3/m000055,z_s (zBG),0.7172,,J_ApJ_682_964_table4.tsv,"table4, row Name=J1218+0830 (recno 69, file line 127), column zBG",yes
+aeg-d-strong-lensing/v3/m000055,M_star(<R_E) Chabrier BC03 (MChaBC2; E_/e_),6 (+2 -1),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J1218+0830 (recno 36, file line 117), columns MChaBC2, E_MChaBC2, e_MChaBC2",yes
+aeg-d-strong-lensing/v3/m000055,M_star(<R_E) Salpeter BC03 (MSalBC2; E_/e_) [IMF slider upper end only; not used],10 (+3 -2),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J1218+0830 (recno 36, file line 117), columns MSalBC2, E_MSalBC2, e_MSalBC2",yes
+aeg-d-strong-lensing/v3/m000055,R_e (de Vaucouleurs) [carried only; not used],3.18,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,"Table 4 (obstable), line 1916, R_e column (8th field); same value in VizieR table4 Re",yes
+aeg-d-strong-lensing/v3/m000055,"cosmology H0, Omega_m","70, 0.3","km s-1 Mpc-1, -",0805.1931v1.pdf,"§1 last paragraph (""Throughout this work ... OmegaM=0.3, OmegaL=0.7, H0=70"")",yes
+aeg-d-strong-lensing/v3/m000107,theta_E (b_SIE),1.14,arcsec,apjaa9794t2_ascii.txt,"Table 2, row SDSSJ1010+3124 (file line 21), column 2 b_SIE",yes
+aeg-d-strong-lensing/v3/m000107,log10 M_Ein,11.21,log10(Msun),apjaa9794t2_ascii.txt,"Table 2, row SDSSJ1010+3124 (file line 21), column 7 'log_10 (M_Ein/M_sun)'",yes
+aeg-d-strong-lensing/v3/m000107,z_l (z_L),0.1668,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1010+3124 (file line 52), column 3 z_L",yes
+aeg-d-strong-lensing/v3/m000107,z_s (z_S) [not used in value; M_E printed],0.4245,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1010+3124 (file line 52), column 4 z_S",yes
+aeg-d-strong-lensing/v3/m000107,log10 M*_Chab (total),11.68,log10(Msun),apjaa9794t2_ascii.txt,"Table 2, row SDSSJ1010+3124 (file line 21), column 8 (LaTeX header log10 M*^Chab/Msun)",yes
+aeg-d-strong-lensing/v3/m000107,R_eff (de Vaucouleurs),3.26,arcsec,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1010+3124 (file line 52), column 8 R_eff",yes
+aeg-d-strong-lensing/v3/m000107,classification,E-S-A,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1010+3124 (file line 52), column 11",yes
+aeg-d-strong-lensing/v3/m000107,"cosmology H0, Omega_m","70, 0.274","km s-1 Mpc-1, -",1711.00072v2.pdf,"§1 last paragraph (""Omega_m=0.274, Omega_L=0.726 and H0=70"")",yes
+aeg-d-strong-lensing/v3/m000011,theta_E (bSIE),0.80,arcsec,J_ApJ_682_964_table5.tsv,"table5, row Name=J0405-0455 (recno 10, file line 56), column bSIE",yes
+aeg-d-strong-lensing/v3/m000011,z_l (zFG),0.0753,,J_ApJ_682_964_table4.tsv,"table4, row Name=J0405-0455 (recno 12, file line 70), column zFG",yes
+aeg-d-strong-lensing/v3/m000011,z_s (zBG),0.8098,,J_ApJ_682_964_table4.tsv,"table4, row Name=J0405-0455 (recno 12, file line 70), column zBG",yes
+aeg-d-strong-lensing/v3/m000011,M_star(<R_E) Chabrier BC03 (MChaBC2; E_/e_),1 (+1 -1),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J0405-0455 (recno 10, file line 91), columns MChaBC2, E_MChaBC2, e_MChaBC2",yes
+aeg-d-strong-lensing/v3/m000011,M_star(<R_E) Salpeter BC03 (MSalBC2; E_/e_) [IMF slider upper end only; not used],2 (+1 -1),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J0405-0455 (recno 10, file line 91), columns MSalBC2, E_MSalBC2, e_MSalBC2",yes
+aeg-d-strong-lensing/v3/m000011,R_e (de Vaucouleurs) [carried only; not used],1.36,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,"Table 4 (obstable), line 1800, R_e column (8th field); same value in VizieR table4 Re",yes
+aeg-d-strong-lensing/v3/m000011,"cosmology H0, Omega_m","70, 0.3","km s-1 Mpc-1, -",0805.1931v1.pdf,"§1 last paragraph (""Throughout this work ... OmegaM=0.3, OmegaL=0.7, H0=70"")",yes
+aeg-d-strong-lensing/v3/m000037,theta_E (bSIE),1.23,arcsec,J_ApJ_682_964_table5.tsv,"table5, row Name=J1106+5228 (recno 31, file line 77), column bSIE",yes
+aeg-d-strong-lensing/v3/m000037,z_l (zFG),0.0955,,J_ApJ_682_964_table4.tsv,"table4, row Name=J1106+5228 (recno 51, file line 109), column zFG",yes
+aeg-d-strong-lensing/v3/m000037,z_s (zBG),0.4069,,J_ApJ_682_964_table4.tsv,"table4, row Name=J1106+5228 (recno 51, file line 109), column zBG",yes
+aeg-d-strong-lensing/v3/m000037,M_star(<R_E) Chabrier BC03 (MChaBC2; E_/e_),5 (+2 -1),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J1106+5228 (recno 27, file line 108), columns MChaBC2, E_MChaBC2, e_MChaBC2",yes
+aeg-d-strong-lensing/v3/m000037,M_star(<R_E) Salpeter BC03 (MSalBC2; E_/e_) [IMF slider upper end only; not used],9 (+3 -2),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J1106+5228 (recno 27, file line 108), columns MSalBC2, E_MSalBC2, e_MSalBC2",yes
+aeg-d-strong-lensing/v3/m000037,R_e (de Vaucouleurs) [carried only; not used],1.68,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,"Table 4 (obstable), line 1898, R_e column (8th field); same value in VizieR table4 Re",yes
+aeg-d-strong-lensing/v3/m000037,"cosmology H0, Omega_m","70, 0.3","km s-1 Mpc-1, -",0805.1931v1.pdf,"§1 last paragraph (""Throughout this work ... OmegaM=0.3, OmegaL=0.7, H0=70"")",yes
+aeg-d-strong-lensing/v3/m000126,theta_E (b_SIE),1.17,arcsec,apjaa9794t2_ascii.txt,"Table 2, row SDSSJ1541+3642 (file line 40), column 2 b_SIE",yes
+aeg-d-strong-lensing/v3/m000126,log10 M_Ein,11.04,log10(Msun),apjaa9794t2_ascii.txt,"Table 2, row SDSSJ1541+3642 (file line 40), column 7 'log_10 (M_Ein/M_sun)'",yes
+aeg-d-strong-lensing/v3/m000126,z_l (z_L),0.1406,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1541+3642 (file line 108), column 3 z_L",yes
+aeg-d-strong-lensing/v3/m000126,z_s (z_S) [not used in value; M_E printed],0.7389,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1541+3642 (file line 108), column 4 z_S",yes
+aeg-d-strong-lensing/v3/m000126,log10 M*_Chab (total),11.25,log10(Msun),apjaa9794t2_ascii.txt,"Table 2, row SDSSJ1541+3642 (file line 40), column 8 (LaTeX header log10 M*^Chab/Msun)",yes
+aeg-d-strong-lensing/v3/m000126,R_eff (de Vaucouleurs),1.55,arcsec,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1541+3642 (file line 108), column 8 R_eff",yes
+aeg-d-strong-lensing/v3/m000126,classification,E-S-A,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1541+3642 (file line 108), column 11",yes
+aeg-d-strong-lensing/v3/m000126,"cosmology H0, Omega_m","70, 0.274","km s-1 Mpc-1, -",1711.00072v2.pdf,"§1 last paragraph (""Omega_m=0.274, Omega_L=0.726 and H0=70"")",yes
+aeg-d-strong-lensing/v3/m000089,theta_E (bSIE),1.24,arcsec,J_ApJ_682_964_table5.tsv,"table5, row Name=J2300+0022 (recno 60, file line 106), column bSIE",yes
+aeg-d-strong-lensing/v3/m000089,z_l (zFG),0.2285,,J_ApJ_682_964_table4.tsv,"table4, row Name=J2300+0022 (recno 126, file line 184), column zFG",yes
+aeg-d-strong-lensing/v3/m000089,z_s (zBG),0.4635,,J_ApJ_682_964_table4.tsv,"table4, row Name=J2300+0022 (recno 126, file line 184), column zBG",yes
+aeg-d-strong-lensing/v3/m000089,M_star(<R_E) Chabrier BC03 (MChaBC2; E_/e_),10 (+1 -2),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J2300+0022 (recno 54, file line 135), columns MChaBC2, E_MChaBC2, e_MChaBC2",yes
+aeg-d-strong-lensing/v3/m000089,M_star(<R_E) Salpeter BC03 (MSalBC2; E_/e_) [IMF slider upper end only; not used],18 (+1 -3),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J2300+0022 (recno 54, file line 135), columns MSalBC2, E_MSalBC2, e_MSalBC2",yes
+aeg-d-strong-lensing/v3/m000089,R_e (de Vaucouleurs) [carried only; not used],1.83,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,"Table 4 (obstable), line 1987, R_e column (8th field); same value in VizieR table4 Re",yes
+aeg-d-strong-lensing/v3/m000089,"cosmology H0, Omega_m","70, 0.3","km s-1 Mpc-1, -",0805.1931v1.pdf,"§1 last paragraph (""Throughout this work ... OmegaM=0.3, OmegaL=0.7, H0=70"")",yes
+aeg-d-strong-lensing/v3/m000109,theta_E (b_SIE),0.59,arcsec,apjaa9794t2_ascii.txt,"Table 2, row SDSSJ1040+3626 (file line 23), column 2 b_SIE",yes
+aeg-d-strong-lensing/v3/m000109,log10 M_Ein,10.54,log10(Msun),apjaa9794t2_ascii.txt,"Table 2, row SDSSJ1040+3626 (file line 23), column 7 'log_10 (M_Ein/M_sun)'",yes
+aeg-d-strong-lensing/v3/m000109,z_l (z_L),0.1225,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1040+3626 (file line 58), column 3 z_L",yes
+aeg-d-strong-lensing/v3/m000109,z_s (z_S) [not used in value; M_E printed],0.2846,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1040+3626 (file line 58), column 4 z_S",yes
+aeg-d-strong-lensing/v3/m000109,log10 M*_Chab (total),10.99,log10(Msun),apjaa9794t2_ascii.txt,"Table 2, row SDSSJ1040+3626 (file line 23), column 8 (LaTeX header log10 M*^Chab/Msun)",yes
+aeg-d-strong-lensing/v3/m000109,R_eff (de Vaucouleurs),1.30,arcsec,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1040+3626 (file line 58), column 8 R_eff",yes
+aeg-d-strong-lensing/v3/m000109,classification,E-U-A,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ1040+3626 (file line 58), column 11",yes
+aeg-d-strong-lensing/v3/m000109,"cosmology H0, Omega_m","70, 0.274","km s-1 Mpc-1, -",1711.00072v2.pdf,"§1 last paragraph (""Omega_m=0.274, Omega_L=0.726 and H0=70"")",yes
+aeg-d-strong-lensing/v3/m000045,theta_E (bSIE),1.68,arcsec,J_ApJ_682_964_table5.tsv,"table5, row Name=J1143-0144 (recno 35, file line 81), column bSIE",yes
+aeg-d-strong-lensing/v3/m000045,z_l (zFG),0.1060,,J_ApJ_682_964_table4.tsv,"table4, row Name=J1143-0144 (recno 59, file line 117), column zFG",yes
+aeg-d-strong-lensing/v3/m000045,z_s (zBG),0.4019,,J_ApJ_682_964_table4.tsv,"table4, row Name=J1143-0144 (recno 59, file line 117), column zBG",yes
+aeg-d-strong-lensing/v3/m000045,M_star(<R_E) Chabrier BC03 (MChaBC2; E_/e_),5 (+1 -1),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J1143-0144 (recno 31, file line 112), columns MChaBC2, E_MChaBC2, e_MChaBC2",yes
+aeg-d-strong-lensing/v3/m000045,M_star(<R_E) Salpeter BC03 (MSalBC2; E_/e_) [IMF slider upper end only; not used],9 (+1 -1),1e10 Msun,J_A+A_501_461_lens.tsv,"lens table, row SLACS=J1143-0144 (recno 31, file line 112), columns MSalBC2, E_MSalBC2, e_MSalBC2",yes
+aeg-d-strong-lensing/v3/m000045,R_e (de Vaucouleurs) [carried only; not used],4.80,arcsec,0805.1931v1.tar.gz:ms_arxiv.tex,"Table 4 (obstable), line 1906, R_e column (8th field); same value in VizieR table4 Re",yes
+aeg-d-strong-lensing/v3/m000045,"cosmology H0, Omega_m","70, 0.3","km s-1 Mpc-1, -",0805.1931v1.pdf,"§1 last paragraph (""Throughout this work ... OmegaM=0.3, OmegaL=0.7, H0=70"")",yes
+aeg-d-strong-lensing/v3/m000099,theta_E (b_SIE),1.23,arcsec,apjaa9794t2_ascii.txt,"Table 2, row SDSSJ0753+3416 (file line 12), column 2 b_SIE",yes
+aeg-d-strong-lensing/v3/m000099,log10 M_Ein,11.05,log10(Msun),apjaa9794t2_ascii.txt,"Table 2, row SDSSJ0753+3416 (file line 12), column 7 'log_10 (M_Ein/M_sun)'",yes
+aeg-d-strong-lensing/v3/m000099,z_l (z_L),0.1371,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ0753+3416 (file line 23), column 3 z_L",yes
+aeg-d-strong-lensing/v3/m000099,z_s (z_S) [not used in value; M_E printed],0.9628,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ0753+3416 (file line 23), column 4 z_S",yes
+aeg-d-strong-lensing/v3/m000099,log10 M*_Chab (total),11.23,log10(Msun),apjaa9794t2_ascii.txt,"Table 2, row SDSSJ0753+3416 (file line 12), column 8 (LaTeX header log10 M*^Chab/Msun)",yes
+aeg-d-strong-lensing/v3/m000099,R_eff (de Vaucouleurs),1.89,arcsec,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ0753+3416 (file line 23), column 8 R_eff",yes
+aeg-d-strong-lensing/v3/m000099,classification,E-S-A,,apjaa9794t1_ascii.txt,"Table 1, row SDSSJ0753+3416 (file line 23), column 11",yes
+aeg-d-strong-lensing/v3/m000099,"cosmology H0, Omega_m","70, 0.274","km s-1 Mpc-1, -",1711.00072v2.pdf,"§1 last paragraph (""Omega_m=0.274, Omega_L=0.726 and H0=70"")",yes

@@ -1,0 +1,11 @@
+measurement_id,g_obs,g_bar,notes
+aeg-d-kids1000-rar/v3/m000012,1.084669e-11,7.1310e-13,kids_bright data row 12 (file line 13); 4G*1Msun/pc^2=5.575329e-13; g_obs=4G*ESD_t/bias; g_obs err (point-scale)=1.0073e-12; plotted=yes
+aeg-d-kids1000-rar/v3/m000033,4.624101e-13,4.3030e-15,gama data row 3 (file line 4); 4G*1Msun/pc^2=5.575329e-13; g_obs=4G*ESD_t/bias; g_obs err (point-scale)=3.4832e-13; plotted=yes
+aeg-d-kids1000-rar/v3/m000044,1.492072e-11,2.2200e-12,gama data row 14 (file line 15); 4G*1Msun/pc^2=5.575329e-13; g_obs=4G*ESD_t/bias; g_obs err (point-scale)=7.7568e-12; plotted=yes
+aeg-d-kids1000-rar/v3/m000002,7.138703e-13,2.4388e-15,kids_bright data row 2 (file line 3); 4G*1Msun/pc^2=5.575329e-13; g_obs=4G*ESD_t/bias; g_obs err (point-scale)=6.8507e-14; plotted=no (D-103 isolation rows 1-8)
+aeg-d-kids1000-rar/v3/m000035,1.053005e-12,1.3396e-14,gama data row 5 (file line 6); 4G*1Msun/pc^2=5.575329e-13; g_obs=4G*ESD_t/bias; g_obs err (point-scale)=6.0596e-13; plotted=yes
+aeg-d-kids1000-rar/v3/m000031,2.692734e-13,1.3822e-15,gama data row 1 (file line 2); 4G*1Msun/pc^2=5.575329e-13; g_obs=4G*ESD_t/bias; g_obs err (point-scale)=2.0300e-13; plotted=yes
+aeg-d-kids1000-rar/v3/m000014,1.862819e-11,2.2200e-12,kids_bright data row 14 (file line 15); 4G*1Msun/pc^2=5.575329e-13; g_obs=4G*ESD_t/bias; g_obs err (point-scale)=1.7547e-12; plotted=yes
+aeg-d-kids1000-rar/v3/m000036,1.457449e-12,2.3635e-14,gama data row 6 (file line 7); 4G*1Msun/pc^2=5.575329e-13; g_obs=4G*ESD_t/bias; g_obs err (point-scale)=8.0284e-13; plotted=yes
+aeg-d-kids1000-rar/v3/m000013,1.442736e-11,1.2582e-12,kids_bright data row 13 (file line 14); 4G*1Msun/pc^2=5.575329e-13; g_obs=4G*ESD_t/bias; g_obs err (point-scale)=1.3268e-12; plotted=yes
+aeg-d-kids1000-rar/v3/m000042,9.546797e-12,7.1310e-13,gama data row 12 (file line 13); 4G*1Msun/pc^2=5.575329e-13; g_obs=4G*ESD_t/bias; g_obs err (point-scale)=4.3773e-12; plotted=yes
