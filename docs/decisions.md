@@ -2848,6 +2848,19 @@ The values are unaffected. The package is merged but not released.
 
 **Data seen.** The audit v4 Part B findings (`run_v4/partB/`), the built site at `f005b03`, and the Salucci 2019 title read at arXiv:1811.08843.
 
+## D-128 — Dwarfs: which confidence level when a source prints more than one upper limit
+
+**Ruling (2026-12-01 13:26, UTC−06:00, JvH).** "go as recommended". **Proposed by** Claude (2026-12-01), to fix the one blocking method gap of audit v4 (Triangulum II, m000058; `AUDIT_RESULT_v4.md` §2.4). **Adopted unchanged.**
+
+**Rules.**
+1. **The rule.** Where a paper prints an upper limit on σ at more than one confidence level, the level the paper quotes as its result (in its abstract) is used. The level used is recorded on every limit row (`x_dwarfs_sigma_limit_level`) and shown on the system page, in both layers.
+2. **Effect.** In dwarfs v3 the rule covers two rows, and both already follow it: Segue 2 (Kirby et al. 2013, "with 90% (95%) confidence is σv < 2.2 (2.6) km s⁻¹", abstract) and Triangulum II (Kirby et al. 2017, "σv < 3.4 km s⁻¹ (90% C.L.)", abstract; Table 3 also prints < 4.2 at 95 %). **No value changes and no new package version is needed.** The methods text gains the rule.
+3. **The other five limit rows** (Draco II, Aquarius III, Hydra II, Reticulum III, Andromeda XII) have sources that print one level only, or none (D-062). Read 2026-12-01 in the packet copies, hash-verified: Cerny et al. 2026 (95 % credible), Geha et al. 2026 (σ95 column), Fritz et al. 2019 (90th percentile), Collins et al. 2013 (no limit; D-062).
+
+**Alternative rejected.** Always use the highest level printed (95 %). It would move two points (Segue 2 2.2 → 2.6, Triangulum II 3.4 → 4.2 km s⁻¹), override the authors' headline results, still leave a mix of levels, and need a new package version.
+
+**Data seen.** The seven upper-limit rows of dwarfs v3, their recorded levels, and the sources' printed limits. The rule does not depend on any g value.
+
 ## Release record — v0.3 (2026-11-27)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.

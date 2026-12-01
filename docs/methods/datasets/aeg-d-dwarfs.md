@@ -40,6 +40,7 @@ Each input is read from the paper and place in the per-system table (§7). The l
 1. **σ.**
    - The value as printed. Where the paper prints the same σ at two precisions, the more precise printing is used; the locator names it.
    - **An upper limit is used at its stated value,** and the row's g_obs is an upper limit (`limit = upper`).
+   - **Where a paper prints the limit at more than one confidence level,** the level the paper quotes as its result (in its abstract) is used (D-128). The level used is recorded on every limit row (`x_dwarfs_sigma_limit_level`) and shown on the system page. In v3 this applies to Segue 2 (Kirby et al. 2013: 90 %, not 95 %) and Triangulum II (Kirby et al. 2017: 90 %, not 95 %); the other limit rows' sources print one level only.
    - **A best value of 0 with no stated limit** becomes an upper limit equal to 0 plus the printed upper error (D-062).
 2. **Circularised radius.**
    - If r_h is measured along the major axis, R_h = r_h √(1 − ε). If the paper prints it already circularised (for example an "effective geometric radius"), R_h = r_h.
