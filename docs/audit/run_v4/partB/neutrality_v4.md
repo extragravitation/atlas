@@ -2,7 +2,7 @@
 
 Audited state: the build of `f005b03`. Readers: two fresh AI agents (reader 1, reader 2), working independently, on the 32 pages of `pages.txt` (plan §3.3, with the six per-dataset methods pages, which v4 lists). Term scan: `term_scan.py` v2 (SHA-256 `32ec3774…`), 657 files, 255 occurrences, classified by a fresh agent. The raw files are in `reader1/`, `reader2/` and `terms/`, unedited.
 
-**Status: findings logged; resolutions proposed by Claude, awaiting JvH's ruling.** Part B passes only when no deciding finding is left unresolved (§3.4).
+**Status: resolved.** JvH accepted every proposed resolution (D-127, 2026-12-01). The changes are in the pull request that records D-127. Part B passes once it is merged (§3.4).
 
 ## Counts
 

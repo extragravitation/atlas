@@ -1,6 +1,7 @@
 // Build-time access to the repository's data: packages, registry, systems. Everything the site
 // shows is read from these files; nothing is typed into the site by hand.
 import fs from 'node:fs';
+import { applyWording } from './wording.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseECSV } from './ecsv.mjs';
@@ -71,6 +72,7 @@ export function loadAtlas() {
       });
     }
   }
+  for (const d of datasets) applyWording(d); // D-127: corrected wording of released package text, shown as such
   const ORDER = ['aeg-d-sparc', 'aeg-d-gc-baumgardt', 'aeg-d-dwarfs', 'aeg-d-strong-lensing', 'aeg-d-xcop', 'aeg-d-kids1000-rar'];
   const vnum = (v) => Number(String(v).replace(/^v/, '')) || 0;
   datasets.sort((a, b) => (ORDER.indexOf(a.name) + 1 || 99) - (ORDER.indexOf(b.name) + 1 || 99) || vnum(a.version) - vnum(b.version));

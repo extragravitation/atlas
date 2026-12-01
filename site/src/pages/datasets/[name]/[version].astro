@@ -1,6 +1,7 @@
 ---
 // One data package: what it is, how it was converted and tested, its assumptions, its known
 // issues and its files. Rendered from the package's own documents and tables.
+import { shownFrom } from '../../../lib/wording.mjs';
 import Base from '../../../layouts/Base.astro';
 import L from '../../../components/L.astro';
 import Layer from '../../../components/Layer.astro';
@@ -72,7 +73,8 @@ const toc = [['summary', 'Summary'], ['validation', 'Validation'], ...(lens ? [[
 
       <h2 id="summary"><L t="Summary" p="In short" /></h2>
       <Layer as="div" class="para"><Fragment slot="t"><Quote text={d.dp.description} /></Fragment><Fragment slot="p">{summaryP}</Fragment></Layer>
-      {/D-097/.test(d.dp.description || '') && <Layer as="p" class="small"><Fragment slot="t">The equilibrium rule above (D-097 to D-100) is so far written for velocity-dispersion data. <a href={decisionUrl('D-109')}>D-109</a> rule 3 extends one written equilibrium test, frozen before it is applied, to hydrostatic X-ray masses and rotation curves; two independent readers apply it to the X-COP sources after v0.2, then to SPARC. Until then X-COP's A2319 stays plotted, flagged with its source's statement (<a href={`${base}systems/aeg-s-000183/#flag`}>A2319</a>).</Fragment><Fragment slot="p">The rule that keeps unsettled systems off the map is so far written for this kind of measurement only. One test for every method is to be applied after version 0.2. Until then a galaxy cluster whose source says its gas is not settled (<a href={`${base}systems/aeg-s-000183/#flag`}>A2319</a>) stays on the map, with a note.</Fragment></Layer>}
+      {d.wording?.length > 0 && <details class="small"><summary><L t="Wording corrected on this site (D-127)" p="Some words corrected on this page" /></summary><Layer><Fragment slot="t"><p>The released files of this version keep their original wording; the site shows the corrections below, from the version 4 audit's neutrality review, and the next re-issue carries them.</p><ul>{d.wording.map((w) => <li>{shownFrom(w)} → “{w.to}” ({w.finding})</li>)}</ul></Fragment><Fragment slot="p"><p>A neutrality check found words on this page that suggest a cause or say more than the source. We show corrected words here; the downloadable files change at the next version.</p></Fragment></Layer></details>}
+      {/D-097/.test(d.dp.description || '') && <Layer as="p" class="small"><Fragment slot="t">The equilibrium rule above (D-097 to D-100) is so far written for velocity-dispersion data. <a href={decisionUrl('D-109')}>D-109</a> rule 3 extends one written equilibrium test, frozen before it is applied, to hydrostatic X-ray masses and rotation curves; two independent readers apply it to the X-COP sources, then to SPARC. It was deferred (D-112 rule 5) and is scheduled as the first methods item after v0.4 (D-127). Until then X-COP's A2319 stays plotted, flagged with its source's statement (<a href={`${base}systems/aeg-s-000183/#flag`}>A2319</a>).</Fragment><Fragment slot="p">The rule that keeps unsettled systems off the map is so far written for this kind of measurement only. One test for every method is to be applied after version 0.2. Until then a galaxy cluster whose source says its gas is not settled (<a href={`${base}systems/aeg-s-000183/#flag`}>A2319</a>) stays on the map, with a note.</Fragment></Layer>}
       <dl class="facts">
         <div><dt><L t="Method" p="How it was measured" /></dt><dd><L t={lab.method_t} p={lab.method_p} /></dd></div>
         <div><dt>Channel</dt><dd>{channels.join(', ')}</dd></div>
@@ -125,7 +127,7 @@ const toc = [['summary', 'Summary'], ['validation', 'Validation'], ...(lens ? [[
           <thead><tr><th class="l">Assumption</th><th class="l">Status</th><th class="l">Scope</th><th>Default</th><th>Range</th><th class="l">Sources</th></tr></thead>
           <tbody>
             {d.assumptions.map((a) => { const e = a.datasets[d.key], k = assumptionLabel(a.id).kind; return <tr>
-              <td class="l" style="white-space:normal;min-width:180px"><L t={a.name_technical} p={a.name_plain || a.name_technical} /><br><code class="small">{a.id}</code></td>
+              <td class="l" style="white-space:normal;min-width:180px"><L t={a.name_technical} p={a.name_plain || a.name_technical} /><br>{/halo/.test(a.id) ? <span class="small muted"><L t="Registry identifier not shown: it uses a word the Atlas does not use as description; it is in assumptions.json and changes at re-issue (D-127)." p="Its file name uses a word we do not use, so it is not shown here; it changes at the next version." /></span> : <code class="small">{a.id}</code>}</td>
               <td class="l">{a.adjustable ? (a.status === 'confirmed' ? 'adjustable' : a.status) : 'fixed'}</td>
               <td class="l">{a.scope === 'system' ? 'per system' : a.scope === 'dataset' ? 'whole dataset' : '–'}</td>
               <td>{typeof e.default === 'number' ? fmtParam(k, e.default) : e.default}</td>

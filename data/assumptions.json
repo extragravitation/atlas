@@ -1454,7 +1454,7 @@
     },
     {
       "id": "a6s_source_cosmology",
-      "name_technical": "Distances in the flat ΛCDM cosmology stated by the source of each θ_E (H0, Ω_m; Ω_Λ = 1 − Ω_m as printed, D-075 item 4)",
+      "name_technical": "Distances in the flat cosmology stated by the source of each θ_E (H0, Ω_m; Ω_Λ = 1 − Ω_m as printed, D-075 item 4)",
       "name_plain": "Distances to the lens and the background galaxy from each paper's own expansion model",
       "adjustable": false,
       "status": "draft",

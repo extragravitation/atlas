@@ -48,6 +48,7 @@ const licText = (l) => !l || typeof l !== 'object' ? null
 // repeated here; it stays in the package file and changes at re-issue.
 const T4 = /\b(halo(e?s)?|dark\s+matter)\b/i;
 const invText = (x) => { const t = x.citation || x.note || ''; return T4.test(t) ? null : t; };
+import { inventoryStatus } from '../lib/wording.mjs';
 ---
 {d.md.source ? (
   <>
@@ -84,7 +85,7 @@ const invText = (x) => { const t = x.citation || x.note || ''; return T4.test(t)
 
     {inv.length > 0 && <>
       <h3><L t="Detected matter counted in g_bar" p="Which matter goes into the pull from detected matter" /></h3>
-      <ul class="small">{inv.map((x) => <li><b>{x.component}</b>: {status(x.status)}{invText(x) ? <>. <span><Quote text={invText(x)} pkgDir={repoDir} /></span></> : (x.citation || x.note) && <>. The package’s note for this component is in <a href={blob('datapackage.json')}>datapackage.json</a>; its wording is corrected at re-issue (audit finding T4).</>}</li>)}</ul>
+      <ul class="small">{inv.map((x) => <li><b>{x.component}</b>: {inventoryStatus(x) || status(x.status)}{invText(x) ? <>. <span><Quote text={invText(x)} pkgDir={repoDir} /></span></> : (x.citation || x.note) && <>. The package’s note for this component is in <a href={blob('datapackage.json')}>datapackage.json</a>; its wording is corrected at re-issue (audit finding T4).</>}</li>)}</ul>
       {d.dp.x_baryon_inventory_note && <div class="small para"><Quote text={d.dp.x_baryon_inventory_note} pkgDir={repoDir} /></div>}
     </>}
 
