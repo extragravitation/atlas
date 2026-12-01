@@ -1,0 +1,11 @@
+measurement_id,g_obs,g_bar,notes
+aeg-d-dwarfs/v3/m000038,1.476346e-11,3.387718e-12,"Munoz route m_V,0=7.3766; D=142.561 kpc; R_h=16.6963 arcmin (semi-major assumed, Sersic eps 0.31); L_V=1.98317e7; Upsilon_V=2.0890; no gas (Putman upper limit)"
+aeg-d-dwarfs/v3/m000005,2.574403e-11,1.525133e-12,"R_h circularised 1.8 arcmin; m_V,0=-11.5+24.47=12.97; D=831.764 kpc; L_V=3.90841e6; Upsilon_V=1.8880; no gas (upper limit)"
+aeg-d-dwarfs/v3/m000058,,7.254814e-14,"method incomplete: g_obs not computed. Kirby 2017 prints two upper limits (<3.4 km/s 90% C.L., <4.2 km/s 95% C.L.) and the method does not say which confidence level to use. g_bar computed: D=28.4446 kpc, R_h=2.09165 arcmin, L_V=288.403, Upsilon_V=1.9220, no gas"
+aeg-d-dwarfs/v3/m000035,3.374540e-11,5.909699e-13,"Munoz route m_V,0=10.6941; D=81.5455 kpc; R_h=8.30803 arcmin; L_V=305605; Upsilon_V=1.9158; no gas"
+aeg-d-dwarfs/v3/m000007,2.122898e-11,1.096653e-13,eps printed 0.00(+0.16-0.00) used as 0; D=701.455 kpc; L_V=246604; Upsilon_V=1.8892; no gas
+aeg-d-dwarfs/v3/m000040,2.052016e-11,1.996960e-13,"g_obs is an upper limit (sigma <4.11 km/s, 95%); D=151 kpc (mu=20.8949); R_h=1.36657 arcmin; L_V=9505.04; [Fe/H]=-2.41 below table min -2.29: Upsilon_V=1.931 end value (beyond_source_range); no gas"
+aeg-d-dwarfs/v3/m000028,8.336847e-12,9.370036e-14,"Munoz route m_V,0=15.1762; D=41.6869 kpc; R_h=2.65893 arcmin; L_V=1286.83; [Fe/H]=-2.51 beyond table range: Upsilon_V=1.931 (beyond_source_range); no gas"
+aeg-d-dwarfs/v3/m000001,1.015256e-11,3.998809e-13,D=776.247 kpc; R_h=3.30926 arcmin; L_V=3.01995e6; Upsilon_V=1.8860; no gas
+aeg-d-dwarfs/v3/m000052,1.824947e-11,1.111092e-13,distance: Sand 2012 Table 5 row prints three moduli; used the paper's Adopted column 21.31 (locator names no column; see gaps.md); D=182.81 kpc; R_h=1.03978 arcmin; L_V=4487.45; [Fe/H]=-2.45 beyond range: Upsilon_V=1.931 (beyond_source_range); no gas
+aeg-d-dwarfs/v3/m000050,2.752923e-11,1.196770e-12,"m_V,0=-9.9+23.1=13.2; D=409.261 kpc; R_h=1.92432 arcmin; L_V=765597; Upsilon_V=1.8900; gas detection: M_gas=1.33*1.2e5*(409.261/415)^2=155216, half inside r_half; g_bar_stars=1.08083e-12, g_bar_gas_cold=1.15940e-13"

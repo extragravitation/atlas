@@ -1,0 +1,19 @@
+{
+ "n": 220,
+ "counts": {
+  "material discrepancies": 0,
+  "provenance failures": 0,
+  "blocking method gaps": 1
+ },
+ "upper_bounds": {
+  "material discrepancies": 0.013524673398400522,
+  "provenance failures": 0.013524673398400522,
+  "blocking method gaps": 0.021380411799144794
+ },
+ "non-blocking method gaps": 0,
+ "not verified": 0,
+ "pending adjudication": [],
+ "provenance not checked": [],
+ "verdict": "pass",
+ "strict verdict": "not pass"
+}

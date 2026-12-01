@@ -1,0 +1,11 @@
+measurement_id,g_obs,g_bar,notes
+aeg-d-strong-lensing/v3/m000039,1.618078e-09,6.512383e-10,R_E=6.21058 kpc; M_E=4.47768e+11 Msun (computed); M*=1.800e+11 Msun printed; gas hot 0.0012 M*
+aeg-d-strong-lensing/v3/m000055,1.889594e-09,6.955662e-10,R_E=3.46954 kpc; M_E=1.63193e+11 Msun (computed); M*=6.000e+10 Msun printed; gas hot 0.0012 M*
+aeg-d-strong-lensing/v3/m000107,2.122320e-09,1.517849e-09,R_E=3.26362 kpc; M_E=10^11.21 Msun (printed); f_deV=0.24205 (b4=7.6692494); M*(<R_E)=1.1585e+11 Msun; gas hot 0.0012 M*
+aeg-d-strong-lensing/v3/m000011,2.783963e-09,1.067801e-09,R_E=1.14320 kpc; M_E=2.61032e+10 Msun (computed); M*=1.000e+10 Msun printed; gas hot 0.0012 M*
+aeg-d-strong-lensing/v3/m000037,2.672679e-09,1.471404e-09,R_E=2.17763 kpc; M_E=9.09297e+10 Msun (computed); M*=5.000e+10 Msun printed; gas hot 0.0012 M*
+aeg-d-strong-lensing/v3/m000126,1.810558e-09,1.244771e-09,R_E=2.90535 kpc; M_E=10^11.04 Msun (printed); f_deV=0.42341 (b4=7.6692494); M*(<R_E)=7.5293e+10 Msun; gas hot 0.0012 M*
+aeg-d-strong-lensing/v3/m000089,2.028713e-09,6.789406e-10,R_E=4.53367 kpc; M_E=2.99164e+11 Msun (computed); M*=1.000e+11 Msun printed; gas hot 0.0012 M*
+aeg-d-strong-lensing/v3/m000109,2.849570e-09,2.392156e-09,R_E=1.30231 kpc; M_E=10^10.54 Msun (printed); f_deV=0.29750 (b4=7.6692494); M*(<R_E)=2.9073e+10 Msun; gas hot 0.0012 M*
+aeg-d-strong-lensing/v3/m000045,2.540407e-09,6.558130e-10,R_E=3.26183 kpc; M_E=1.93916e+11 Msun (computed); M*=5.000e+10 Msun printed; gas hot 0.0012 M*
+aeg-d-strong-lensing/v3/m000099,1.749524e-09,1.019784e-09,R_E=2.98982 kpc; M_E=10^11.05 Msun (printed); f_deV=0.38465 (b4=7.6692494); M*(<R_E)=6.5323e+10 Msun; gas hot 0.0012 M*

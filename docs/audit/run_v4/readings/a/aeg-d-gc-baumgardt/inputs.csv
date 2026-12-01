@@ -1,0 +1,451 @@
+measurement_id,input,value,unit,file,place,at_locator
+aeg-d-gc-baumgardt/v3/m000024,W0/gamma,4.20,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC5466, Mod=K (recno 238, line 578), column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000024,r0,109.890,arcsec,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC5466, Mod=K (recno 238, line 578), column r0",yes
+aeg-d-gc-baumgardt/v3/m000024,Rh,1.026,log(pc),J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC5466, Mod=K (recno 238, line 578), column Rh",yes
+aeg-d-gc-baumgardt/v3/m000024,Dist,15.9,kpc,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC5466, Mod=K (recno 238, line 578), column Dist",yes
+aeg-d-gc-baumgardt/v3/m000024,Conc,0.88,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC5466, Mod=K (recno 238, line 578), column Conc [model check only]",yes
+aeg-d-gc-baumgardt/v3/m000024,(M/L)1,1.919,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC5466 (recno 94, line 254), column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000024,(M/L)2,3.159,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC5466 (recno 94, line 254), column (M/L)2 [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000024,R_Sun,16.0,kpc,mwgc.dat,"Part I, line 105 (ID 'NGC 5466'), column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000024,"M_V,t",-6.98,mag,mwgc.dat,"Part II, line 285 (ID 'NGC 5466'), column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000024,V_t,9.04,mag,mwgc.dat,"Part II, line 285 (ID 'NGC 5466'), column V_t [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000024,<r> [RV bin <r>=104.47],104.47,arcsec,veldis.html,"velocity-dispersion table, NGC 5466 block, Type RV, row at line 3774, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000024,NStar [RV bin <r>=104.47],33,count,veldis.html,"velocity-dispersion table, NGC 5466 block, Type RV, row at line 3774, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000024,sigma [RV bin <r>=104.47],1.41,km/s,veldis.html,"velocity-dispersion table, NGC 5466 block, Type RV, row at line 3774, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000024,dsigma_Up [RV bin <r>=104.47],0.22,km/s,veldis.html,"velocity-dispersion table, NGC 5466 block, Type RV, row at line 3774, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000024,dsigma_Low [RV bin <r>=104.47],0.18,km/s,veldis.html,"velocity-dispersion table, NGC 5466 block, Type RV, row at line 3774, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000024,<r> [RV bin <r>=413.26],413.26,arcsec,veldis.html,"velocity-dispersion table, NGC 5466 block, Type RV, row at line 3786, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000024,NStar [RV bin <r>=413.26],35,count,veldis.html,"velocity-dispersion table, NGC 5466 block, Type RV, row at line 3786, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000024,sigma [RV bin <r>=413.26],1.07,km/s,veldis.html,"velocity-dispersion table, NGC 5466 block, Type RV, row at line 3786, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000024,dsigma_Up [RV bin <r>=413.26],0.18,km/s,veldis.html,"velocity-dispersion table, NGC 5466 block, Type RV, row at line 3786, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000024,dsigma_Low [RV bin <r>=413.26],0.15,km/s,veldis.html,"velocity-dispersion table, NGC 5466 block, Type RV, row at line 3786, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000049,W0/gamma,5.30,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6362, Mod=K (recno 310, line 650), column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000049,r0,75.700,arcsec,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6362, Mod=K (recno 310, line 650), column r0",yes
+aeg-d-gc-baumgardt/v3/m000049,Rh,0.657,log(pc),J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6362, Mod=K (recno 310, line 650), column Rh",yes
+aeg-d-gc-baumgardt/v3/m000049,Dist,7.6,kpc,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6362, Mod=K (recno 310, line 650), column Dist",yes
+aeg-d-gc-baumgardt/v3/m000049,Conc,1.09,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6362, Mod=K (recno 310, line 650), column Conc [model check only]",yes
+aeg-d-gc-baumgardt/v3/m000049,(M/L)1,2.160,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6362 (recno 129, line 289), column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000049,(M/L)2,3.668,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6362 (recno 129, line 289), column (M/L)2 [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000049,R_Sun,7.6,kpc,mwgc.dat,"Part I, line 154 (ID 'NGC 6362'), column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000049,"M_V,t",-6.95,mag,mwgc.dat,"Part II, line 334 (ID 'NGC 6362'), column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000049,V_t,7.73,mag,mwgc.dat,"Part II, line 334 (ID 'NGC 6362'), column V_t [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> [RV bin <r>=14.29],14.29,arcsec,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7083, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,NStar [RV bin <r>=14.29],80,count,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7083, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000049,sigma [RV bin <r>=14.29],3.90,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7083, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Up [RV bin <r>=14.29],0.36,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7083, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Low [RV bin <r>=14.29],0.32,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7083, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> [RV bin <r>=25.30],25.30,arcsec,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7096, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,NStar [RV bin <r>=25.30],80,count,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7096, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000049,sigma [RV bin <r>=25.30],3.18,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7096, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Up [RV bin <r>=25.30],0.33,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7096, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Low [RV bin <r>=25.30],0.29,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7096, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> [RV bin <r>=32.90],32.90,arcsec,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7108, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,NStar [RV bin <r>=32.90],80,count,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7108, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000049,sigma [RV bin <r>=32.90],3.71,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7108, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Up [RV bin <r>=32.90],0.35,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7108, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Low [RV bin <r>=32.90],0.31,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7108, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> [RV bin <r>=60.02],60.02,arcsec,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7138, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,NStar [RV bin <r>=60.02],80,count,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7138, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000049,sigma [RV bin <r>=60.02],4.05,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7138, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Up [RV bin <r>=60.02],0.36,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7138, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Low [RV bin <r>=60.02],0.32,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7138, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> [RV bin <r>=106.33],106.33,arcsec,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7204, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,NStar [RV bin <r>=106.33],80,count,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7204, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000049,sigma [RV bin <r>=106.33],3.15,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7204, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Up [RV bin <r>=106.33],0.29,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7204, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Low [RV bin <r>=106.33],0.26,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7204, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> [RV bin <r>=177.13],177.13,arcsec,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7216, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,NStar [RV bin <r>=177.13],80,count,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7216, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000049,sigma [RV bin <r>=177.13],2.68,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7216, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Up [RV bin <r>=177.13],0.25,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7216, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Low [RV bin <r>=177.13],0.22,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7216, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> [RV bin <r>=297.28],297.28,arcsec,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7228, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,NStar [RV bin <r>=297.28],80,count,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7228, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000049,sigma [RV bin <r>=297.28],2.56,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7228, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Up [RV bin <r>=297.28],0.24,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7228, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Low [RV bin <r>=297.28],0.21,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7228, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000049,<r> [RV bin <r>=451.18],451.18,arcsec,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7240, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000049,NStar [RV bin <r>=451.18],12,count,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7240, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000049,sigma [RV bin <r>=451.18],1.82,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7240, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Up [RV bin <r>=451.18],0.57,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7240, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000049,dsigma_Low [RV bin <r>=451.18],0.40,km/s,veldis.html,"velocity-dispersion table, NGC 6362 block, Type RV, row at line 7240, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000046,W0/gamma,7.50,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6341, Mod=K (recno 304, line 644), column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000046,r0,16.150,arcsec,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6341, Mod=K (recno 304, line 644), column r0",yes
+aeg-d-gc-baumgardt/v3/m000046,Rh,0.387,log(pc),J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6341, Mod=K (recno 304, line 644), column Rh",yes
+aeg-d-gc-baumgardt/v3/m000046,Dist,8.2,kpc,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6341, Mod=K (recno 304, line 644), column Dist",yes
+aeg-d-gc-baumgardt/v3/m000046,Conc,1.68,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6341, Mod=K (recno 304, line 644), column Conc [model check only]",yes
+aeg-d-gc-baumgardt/v3/m000046,(M/L)1,1.929,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6341 (recno 124, line 284), column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000046,(M/L)2,3.169,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6341 (recno 124, line 284), column (M/L)2 [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000046,R_Sun,8.3,kpc,mwgc.dat,"Part I, line 142 (ID 'NGC 6341'), column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000046,"M_V,t",-8.21,mag,mwgc.dat,"Part II, line 322 (ID 'NGC 6341'), column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000046,V_t,6.44,mag,mwgc.dat,"Part II, line 322 (ID 'NGC 6341'), column V_t [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> [RV bin <r>=13.23],13.23,arcsec,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6636, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,NStar [RV bin <r>=13.23],50,count,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6636, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000046,sigma [RV bin <r>=13.23],7.81,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6636, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Up [RV bin <r>=13.23],0.86,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6636, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Low [RV bin <r>=13.23],0.73,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6636, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> [RV bin <r>=54.43],54.43,arcsec,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6708, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,NStar [RV bin <r>=54.43],50,count,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6708, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000046,sigma [RV bin <r>=54.43],6.62,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6708, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Up [RV bin <r>=54.43],0.73,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6708, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Low [RV bin <r>=54.43],0.62,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6708, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> [RV bin <r>=94.99],94.99,arcsec,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6762, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,NStar [RV bin <r>=94.99],50,count,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6762, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000046,sigma [RV bin <r>=94.99],6.14,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6762, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Up [RV bin <r>=94.99],0.67,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6762, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Low [RV bin <r>=94.99],0.58,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6762, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> [RV bin <r>=137.85],137.85,arcsec,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6774, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,NStar [RV bin <r>=137.85],50,count,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6774, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000046,sigma [RV bin <r>=137.85],4.94,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6774, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Up [RV bin <r>=137.85],0.55,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6774, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Low [RV bin <r>=137.85],0.46,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6774, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> [RV bin <r>=182.82],182.82,arcsec,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6780, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,NStar [RV bin <r>=182.82],50,count,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6780, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000046,sigma [RV bin <r>=182.82],4.50,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6780, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Up [RV bin <r>=182.82],0.50,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6780, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Low [RV bin <r>=182.82],0.43,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6780, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> [RV bin <r>=236.19],236.19,arcsec,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6792, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,NStar [RV bin <r>=236.19],50,count,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6792, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000046,sigma [RV bin <r>=236.19],4.44,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6792, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Up [RV bin <r>=236.19],0.50,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6792, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Low [RV bin <r>=236.19],0.42,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6792, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> [RV bin <r>=321.80],321.80,arcsec,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6798, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,NStar [RV bin <r>=321.80],50,count,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6798, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000046,sigma [RV bin <r>=321.80],3.16,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6798, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Up [RV bin <r>=321.80],0.36,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6798, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Low [RV bin <r>=321.80],0.31,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6798, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000046,<r> [RV bin <r>=570.84],570.84,arcsec,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6810, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000046,NStar [RV bin <r>=570.84],47,count,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6810, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000046,sigma [RV bin <r>=570.84],3.10,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6810, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Up [RV bin <r>=570.84],0.38,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6810, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000046,dsigma_Low [RV bin <r>=570.84],0.32,km/s,veldis.html,"velocity-dispersion table, NGC 6341 block, Type RV, row at line 6810, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000037,W0/gamma,7.00,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6171, Mod=K (recno 271, line 611), column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000037,r0,35.490,arcsec,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6171, Mod=K (recno 271, line 611), column r0",yes
+aeg-d-gc-baumgardt/v3/m000037,Rh,0.507,log(pc),J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6171, Mod=K (recno 271, line 611), column Rh",yes
+aeg-d-gc-baumgardt/v3/m000037,Dist,6.4,kpc,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6171, Mod=K (recno 271, line 611), column Dist",yes
+aeg-d-gc-baumgardt/v3/m000037,Conc,1.53,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6171, Mod=K (recno 271, line 611), column Conc [model check only]",yes
+aeg-d-gc-baumgardt/v3/m000037,(M/L)1,2.089,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6171 (recno 108, line 268), column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000037,(M/L)2,3.539,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6171 (recno 108, line 268), column (M/L)2 [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000037,R_Sun,6.4,kpc,mwgc.dat,"Part I, line 125 (ID 'NGC 6171'), column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000037,"M_V,t",-7.12,mag,mwgc.dat,"Part II, line 305 (ID 'NGC 6171'), column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000037,V_t,7.93,mag,mwgc.dat,"Part II, line 305 (ID 'NGC 6171'), column V_t [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> [RV bin <r>=20.11],20.11,arcsec,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5104, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,NStar [RV bin <r>=20.11],60,count,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5104, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000037,sigma [RV bin <r>=20.11],3.80,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5104, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Up [RV bin <r>=20.11],0.43,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5104, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Low [RV bin <r>=20.11],0.36,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5104, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> [RV bin <r>=49.82],49.82,arcsec,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5122, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,NStar [RV bin <r>=49.82],60,count,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5122, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000037,sigma [RV bin <r>=49.82],4.21,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5122, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Up [RV bin <r>=49.82],0.44,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5122, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Low [RV bin <r>=49.82],0.39,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5122, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> [RV bin <r>=88.50],88.50,arcsec,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5152, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,NStar [RV bin <r>=88.50],60,count,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5152, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000037,sigma [RV bin <r>=88.50],3.62,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5152, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Up [RV bin <r>=88.50],0.39,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5152, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Low [RV bin <r>=88.50],0.34,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5152, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> [RV bin <r>=123.39],123.39,arcsec,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5158, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,NStar [RV bin <r>=123.39],60,count,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5158, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000037,sigma [RV bin <r>=123.39],3.53,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5158, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Up [RV bin <r>=123.39],0.39,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5158, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Low [RV bin <r>=123.39],0.33,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5158, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> [RV bin <r>=173.00],173.00,arcsec,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5170, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,NStar [RV bin <r>=173.00],60,count,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5170, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000037,sigma [RV bin <r>=173.00],3.02,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5170, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Up [RV bin <r>=173.00],0.31,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5170, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Low [RV bin <r>=173.00],0.27,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5170, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> [RV bin <r>=242.30],242.30,arcsec,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5176, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,NStar [RV bin <r>=242.30],60,count,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5176, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000037,sigma [RV bin <r>=242.30],2.64,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5176, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Up [RV bin <r>=242.30],0.28,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5176, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Low [RV bin <r>=242.30],0.25,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5176, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000037,<r> [RV bin <r>=390.94],390.94,arcsec,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5188, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000037,NStar [RV bin <r>=390.94],43,count,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5188, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000037,sigma [RV bin <r>=390.94],2.59,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5188, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Up [RV bin <r>=390.94],0.34,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5188, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000037,dsigma_Low [RV bin <r>=390.94],0.29,km/s,veldis.html,"velocity-dispersion table, NGC 6171 block, Type RV, row at line 5188, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000025,W0/gamma,8.80,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC5634, Mod=K (recno 241, line 581), column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000025,r0,5.350,arcsec,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC5634, Mod=K (recno 241, line 581), column r0",yes
+aeg-d-gc-baumgardt/v3/m000025,Rh,0.798,log(pc),J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC5634, Mod=K (recno 241, line 581), column Rh",yes
+aeg-d-gc-baumgardt/v3/m000025,Dist,25.2,kpc,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC5634, Mod=K (recno 241, line 581), column Dist",yes
+aeg-d-gc-baumgardt/v3/m000025,Conc,2.07,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC5634, Mod=K (recno 241, line 581), column Conc [model check only]",yes
+aeg-d-gc-baumgardt/v3/m000025,(M/L)1,1.873,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC5634 (recno 95, line 255), column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000025,(M/L)2,3.115,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC5634 (recno 95, line 255), column (M/L)2 [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000025,R_Sun,25.2,kpc,mwgc.dat,"Part I, line 106 (ID 'NGC 5634'), column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000025,"M_V,t",-7.69,mag,mwgc.dat,"Part II, line 286 (ID 'NGC 5634'), column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000025,V_t,9.47,mag,mwgc.dat,"Part II, line 286 (ID 'NGC 5634'), column V_t [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000025,<r> [RV bin <r>=43.41],43.41,arcsec,veldis.html,"velocity-dispersion table, NGC 5634 block, Type RV, row at line 3793, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000025,NStar [RV bin <r>=43.41],25,count,veldis.html,"velocity-dispersion table, NGC 5634 block, Type RV, row at line 3793, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000025,sigma [RV bin <r>=43.41],3.62,km/s,veldis.html,"velocity-dispersion table, NGC 5634 block, Type RV, row at line 3793, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000025,dsigma_Up [RV bin <r>=43.41],0.64,km/s,veldis.html,"velocity-dispersion table, NGC 5634 block, Type RV, row at line 3793, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000025,dsigma_Low [RV bin <r>=43.41],0.51,km/s,veldis.html,"velocity-dispersion table, NGC 5634 block, Type RV, row at line 3793, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000025,<r> [RV bin <r>=112.39],112.39,arcsec,veldis.html,"velocity-dispersion table, NGC 5634 block, Type RV, row at line 3806, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000025,NStar [RV bin <r>=112.39],25,count,veldis.html,"velocity-dispersion table, NGC 5634 block, Type RV, row at line 3806, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000025,sigma [RV bin <r>=112.39],3.43,km/s,veldis.html,"velocity-dispersion table, NGC 5634 block, Type RV, row at line 3806, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000025,dsigma_Up [RV bin <r>=112.39],0.59,km/s,veldis.html,"velocity-dispersion table, NGC 5634 block, Type RV, row at line 3806, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000025,dsigma_Low [RV bin <r>=112.39],0.46,km/s,veldis.html,"velocity-dispersion table, NGC 5634 block, Type RV, row at line 3806, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000043,W0/gamma,7.00,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6273, Mod=K (recno 292, line 632), column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000043,r0,27.200,arcsec,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6273, Mod=K (recno 292, line 632), column r0",yes
+aeg-d-gc-baumgardt/v3/m000043,Rh,0.520,log(pc),J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6273, Mod=K (recno 292, line 632), column Rh",yes
+aeg-d-gc-baumgardt/v3/m000043,Dist,8.6,kpc,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6273, Mod=K (recno 292, line 632), column Dist",yes
+aeg-d-gc-baumgardt/v3/m000043,Conc,1.53,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6273, Mod=K (recno 292, line 632), column Conc [model check only]",yes
+aeg-d-gc-baumgardt/v3/m000043,(M/L)1,1.868,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6273 (recno 116, line 276), column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000043,(M/L)2,3.123,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6273 (recno 116, line 276), column (M/L)2 [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000043,R_Sun,8.8,kpc,mwgc.dat,"Part I, line 136 (ID 'NGC 6273'), column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000043,"M_V,t",-9.13,mag,mwgc.dat,"Part II, line 316 (ID 'NGC 6273'), column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000043,V_t,6.77,mag,mwgc.dat,"Part II, line 316 (ID 'NGC 6273'), column V_t [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000043,<r> [RV bin <r>=41.90],41.90,arcsec,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6259, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000043,NStar [RV bin <r>=41.90],63,count,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6259, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000043,sigma [RV bin <r>=41.90],10.00,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6259, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000043,dsigma_Up [RV bin <r>=41.90],0.98,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6259, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000043,dsigma_Low [RV bin <r>=41.90],0.84,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6259, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000043,<r> [RV bin <r>=77.76],77.76,arcsec,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6266, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000043,NStar [RV bin <r>=77.76],63,count,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6266, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000043,sigma [RV bin <r>=77.76],9.04,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6266, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000043,dsigma_Up [RV bin <r>=77.76],0.88,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6266, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000043,dsigma_Low [RV bin <r>=77.76],0.76,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6266, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000043,<r> [RV bin <r>=121.19],121.19,arcsec,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6272, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000043,NStar [RV bin <r>=121.19],63,count,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6272, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000043,sigma [RV bin <r>=121.19],9.71,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6272, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000043,dsigma_Up [RV bin <r>=121.19],0.95,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6272, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000043,dsigma_Low [RV bin <r>=121.19],0.82,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6272, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000043,<r> [RV bin <r>=187.59],187.59,arcsec,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6284, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000043,NStar [RV bin <r>=187.59],63,count,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6284, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000043,sigma [RV bin <r>=187.59],6.28,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6284, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000043,dsigma_Up [RV bin <r>=187.59],0.62,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6284, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000043,dsigma_Low [RV bin <r>=187.59],0.53,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6284, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000043,<r> [RV bin <r>=351.87],351.87,arcsec,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6302, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000043,NStar [RV bin <r>=351.87],54,count,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6302, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000043,sigma [RV bin <r>=351.87],5.51,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6302, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000043,dsigma_Up [RV bin <r>=351.87],0.59,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6302, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000043,dsigma_Low [RV bin <r>=351.87],0.51,km/s,veldis.html,"velocity-dispersion table, NGC 6273 block, Type RV, row at line 6302, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000003,W0/gamma,5.80,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-IC4499, Mod=K (recno 184, line 524), column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000003,r0,54.900,arcsec,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-IC4499, Mod=K (recno 184, line 524), column r0",yes
+aeg-d-gc-baumgardt/v3/m000003,Rh,0.974,log(pc),J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-IC4499, Mod=K (recno 184, line 524), column Rh",yes
+aeg-d-gc-baumgardt/v3/m000003,Dist,18.9,kpc,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-IC4499, Mod=K (recno 184, line 524), column Dist",yes
+aeg-d-gc-baumgardt/v3/m000003,Conc,1.21,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-IC4499, Mod=K (recno 184, line 524), column Conc [model check only]",yes
+aeg-d-gc-baumgardt/v3/m000003,(M/L)1,1.874,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-IC4499 (recno 72, line 232), column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000003,(M/L)2,3.138,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-IC4499 (recno 72, line 232), column (M/L)2 [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000003,R_Sun,18.8,kpc,mwgc.dat,"Part I, line 108 (ID 'IC 4499'), column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000003,"M_V,t",-7.32,mag,mwgc.dat,"Part II, line 288 (ID 'IC 4499'), column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000003,V_t,9.76,mag,mwgc.dat,"Part II, line 288 (ID 'IC 4499'), column V_t [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000003,<r> [RV bin <r>=80.73],80.73,arcsec,veldis.html,"velocity-dispersion table, IC 4499 block, Type RV, row at line 314, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000003,NStar [RV bin <r>=80.73],37,count,veldis.html,"velocity-dispersion table, IC 4499 block, Type RV, row at line 314, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000003,sigma [RV bin <r>=80.73],2.54,km/s,veldis.html,"velocity-dispersion table, IC 4499 block, Type RV, row at line 314, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000003,dsigma_Up [RV bin <r>=80.73],0.38,km/s,veldis.html,"velocity-dispersion table, IC 4499 block, Type RV, row at line 314, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000003,dsigma_Low [RV bin <r>=80.73],0.31,km/s,veldis.html,"velocity-dispersion table, IC 4499 block, Type RV, row at line 314, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000003,<r> [RV bin <r>=242.98],242.98,arcsec,veldis.html,"velocity-dispersion table, IC 4499 block, Type RV, row at line 326, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000003,NStar [RV bin <r>=242.98],31,count,veldis.html,"velocity-dispersion table, IC 4499 block, Type RV, row at line 326, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000003,sigma [RV bin <r>=242.98],1.95,km/s,veldis.html,"velocity-dispersion table, IC 4499 block, Type RV, row at line 326, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000003,dsigma_Up [RV bin <r>=242.98],0.33,km/s,veldis.html,"velocity-dispersion table, IC 4499 block, Type RV, row at line 326, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000003,dsigma_Low [RV bin <r>=242.98],0.28,km/s,veldis.html,"velocity-dispersion table, IC 4499 block, Type RV, row at line 326, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,W0/gamma,7.60,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6388, Mod=K (recno 316, line 656), column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000052,r0,7.800,arcsec,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6388, Mod=K (recno 316, line 656), column r0",yes
+aeg-d-gc-baumgardt/v3/m000052,Rh,0.183,log(pc),J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6388, Mod=K (recno 316, line 656), column Rh",yes
+aeg-d-gc-baumgardt/v3/m000052,Dist,10.0,kpc,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6388, Mod=K (recno 316, line 656), column Dist",yes
+aeg-d-gc-baumgardt/v3/m000052,Conc,1.71,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6388, Mod=K (recno 316, line 656), column Conc [model check only]",yes
+aeg-d-gc-baumgardt/v3/m000052,(M/L)1,2.552,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6388 (recno 132, line 292), column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000052,(M/L)2,4.396,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6388 (recno 132, line 292), column (M/L)2 [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000052,R_Sun,9.9,kpc,mwgc.dat,"Part I, line 159 (ID 'NGC 6388'), column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000052,"M_V,t",-9.41,mag,mwgc.dat,"Part II, line 339 (ID 'NGC 6388'), column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000052,V_t,6.72,mag,mwgc.dat,"Part II, line 339 (ID 'NGC 6388'), column V_t [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=7.60],7.60,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7510, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=7.60],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7510, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=7.60],17.86,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7510, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=7.60],0.77,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7510, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=7.60],0.71,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7510, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=13.31],13.31,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7522, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=13.31],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7522, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=13.31],17.68,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7522, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=13.31],0.75,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7522, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=13.31],0.70,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7522, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=16.63],16.63,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7528, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=16.63],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7528, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=16.63],15.41,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7528, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=16.63],0.66,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7528, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=16.63],0.62,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7528, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=19.52],19.52,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7546, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=19.52],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7546, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=19.52],15.13,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7546, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=19.52],0.65,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7546, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=19.52],0.61,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7546, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=22.48],22.48,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7552, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=22.48],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7552, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=22.48],15.23,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7552, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=22.48],0.65,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7552, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=22.48],0.62,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7552, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=25.15],25.15,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7564, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=25.15],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7564, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=25.15],15.84,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7564, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=25.15],0.68,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7564, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=25.15],0.64,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7564, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=28.03],28.03,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7576, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=28.03],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7576, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=28.03],15.24,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7576, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=28.03],0.66,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7576, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=28.03],0.61,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7576, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=30.92],30.92,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7588, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=30.92],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7588, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=30.92],14.62,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7588, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=30.92],0.63,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7588, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=30.92],0.59,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7588, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=33.78],33.78,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7600, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=33.78],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7600, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=33.78],14.73,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7600, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=33.78],0.64,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7600, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=33.78],0.59,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7600, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=37.11],37.11,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7618, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=37.11],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7618, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=37.11],13.41,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7618, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=37.11],0.58,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7618, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=37.11],0.54,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7618, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=41.03],41.03,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7636, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=41.03],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7636, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=41.03],13.26,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7636, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=41.03],0.57,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7636, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=41.03],0.54,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7636, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=47.52],47.52,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7660, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=47.52],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7660, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=47.52],13.79,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7660, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=47.52],0.59,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7660, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=47.52],0.55,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7660, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=55.06],55.06,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7690, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=55.06],300,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7690, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=55.06],13.23,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7690, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=55.06],0.57,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7690, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=55.06],0.53,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7690, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=67.49],67.49,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7726, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=67.49],100,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7726, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=67.49],11.85,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7726, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=67.49],0.91,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7726, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=67.49],0.80,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7726, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=94.32],94.32,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7774, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=94.32],100,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7774, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=94.32],10.92,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7774, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=94.32],0.82,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7774, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=94.32],0.73,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7774, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=138.45],138.45,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7798, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=138.45],100,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7798, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=138.45],8.39,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7798, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=138.45],0.63,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7798, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=138.45],0.56,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7798, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=200.86],200.86,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7810, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=200.86],100,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7810, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=200.86],8.48,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7810, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=200.86],0.64,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7810, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=200.86],0.57,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7810, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000052,<r> [RV bin <r>=348.42],348.42,arcsec,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7828, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000052,NStar [RV bin <r>=348.42],88,count,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7828, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000052,sigma [RV bin <r>=348.42],5.71,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7828, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Up [RV bin <r>=348.42],0.46,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7828, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000052,dsigma_Low [RV bin <r>=348.42],0.41,km/s,veldis.html,"velocity-dispersion table, NGC 6388 block, Type RV, row at line 7828, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,W0/gamma,7.50,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC1904, Mod=K (recno 196, line 536), column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000008,r0,10.310,arcsec,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC1904, Mod=K (recno 196, line 536), column r0",yes
+aeg-d-gc-baumgardt/v3/m000008,Rh,0.389,log(pc),J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC1904, Mod=K (recno 196, line 536), column Rh",yes
+aeg-d-gc-baumgardt/v3/m000008,Dist,12.9,kpc,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC1904, Mod=K (recno 196, line 536), column Dist",yes
+aeg-d-gc-baumgardt/v3/m000008,Conc,1.68,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC1904, Mod=K (recno 196, line 536), column Conc [model check only]",yes
+aeg-d-gc-baumgardt/v3/m000008,(M/L)1,1.877,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC1904 (recno 78, line 238), column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000008,(M/L)2,3.146,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC1904 (recno 78, line 238), column (M/L)2 [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000008,R_Sun,12.9,kpc,mwgc.dat,"Part I, line 83 (ID 'NGC 1904'), column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000008,"M_V,t",-7.86,mag,mwgc.dat,"Part II, line 263 (ID 'NGC 1904'), column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000008,V_t,7.73,mag,mwgc.dat,"Part II, line 263 (ID 'NGC 1904'), column V_t [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=3.29],3.29,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1736, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=3.29],50,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1736, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=3.29],6.89,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1736, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=3.29],0.80,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1736, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=3.29],0.68,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1736, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=6.53],6.53,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1748, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=6.53],50,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1748, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=6.53],5.17,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1748, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=6.53],0.61,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1748, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=6.53],0.52,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1748, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=8.90],8.90,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1754, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=8.90],50,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1754, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=8.90],5.42,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1754, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=8.90],0.65,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1754, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=8.90],0.55,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1754, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=13.58],13.58,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1766, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=13.58],150,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1766, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=13.58],5.51,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1766, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=13.58],0.38,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1766, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=13.58],0.34,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1766, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=20.27],20.27,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1772, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=20.27],150,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1772, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=20.27],5.88,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1772, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=20.27],0.40,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1772, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=20.27],0.36,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1772, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=26.99],26.99,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1778, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=26.99],150,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1778, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=26.99],5.71,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1778, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=26.99],0.38,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1778, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=26.99],0.34,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1778, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=33.82],33.82,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1790, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=33.82],150,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1790, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=33.82],4.57,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1790, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=33.82],0.32,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1790, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=33.82],0.29,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1790, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=41.24],41.24,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1796, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=41.24],150,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1796, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=41.24],4.92,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1796, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=41.24],0.34,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1796, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=41.24],0.31,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1796, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=50.97],50.97,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1802, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=50.97],150,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1802, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=50.97],5.24,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1802, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=50.97],0.36,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1802, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=50.97],0.33,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1802, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=105.43],105.43,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1820, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=105.43],150,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1820, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=105.43],3.83,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1820, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=105.43],0.25,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1820, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=105.43],0.23,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1820, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=179.58],179.58,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1838, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=179.58],50,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1838, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=179.58],2.62,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1838, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=179.58],0.32,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1838, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=179.58],0.27,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1838, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=232.15],232.15,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1844, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=232.15],50,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1844, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=232.15],2.52,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1844, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=232.15],0.31,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1844, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=232.15],0.26,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1844, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000008,<r> [RV bin <r>=480.85],480.85,arcsec,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1856, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000008,NStar [RV bin <r>=480.85],47,count,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1856, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000008,sigma [RV bin <r>=480.85],2.50,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1856, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Up [RV bin <r>=480.85],0.33,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1856, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000008,dsigma_Low [RV bin <r>=480.85],0.28,km/s,veldis.html,"velocity-dispersion table, NGC 1904 block, Type RV, row at line 1856, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000071,W0/gamma,4.50,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6809, Mod=K (recno 379, line 719), column W0/gamma",yes
+aeg-d-gc-baumgardt/v3/m000071,r0,126.410,arcsec,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6809, Mod=K (recno 379, line 719), column r0",yes
+aeg-d-gc-baumgardt/v3/m000071,Rh,0.639,log(pc),J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6809, Mod=K (recno 379, line 719), column Rh",yes
+aeg-d-gc-baumgardt/v3/m000071,Dist,5.3,kpc,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6809, Mod=K (recno 379, line 719), column Dist",yes
+aeg-d-gc-baumgardt/v3/m000071,Conc,0.93,dimensionless,J_ApJS_161_304_models.vot,"TABLEDATA row Cluster=MW-NGC6809, Mod=K (recno 379, line 719), column Conc [model check only]",yes
+aeg-d-gc-baumgardt/v3/m000071,(M/L)1,1.868,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6809 (recno 169, line 329), column (M/L)1",yes
+aeg-d-gc-baumgardt/v3/m000071,(M/L)2,3.114,M_sun/L_sun (V),J_ApJS_161_304_clusters.vot,"TABLEDATA row Cluster=MW-NGC6809 (recno 169, line 329), column (M/L)2 [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000071,R_Sun,5.4,kpc,mwgc.dat,"Part I, line 216 (ID 'NGC 6809'), column R_Sun",yes
+aeg-d-gc-baumgardt/v3/m000071,"M_V,t",-7.57,mag,mwgc.dat,"Part II, line 396 (ID 'NGC 6809'), column M_V,t",yes
+aeg-d-gc-baumgardt/v3/m000071,V_t,6.32,mag,mwgc.dat,"Part II, line 396 (ID 'NGC 6809'), column V_t [listed, not used in g]",yes
+aeg-d-gc-baumgardt/v3/m000071,<r> [RV bin <r>=51.03],51.03,arcsec,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11340, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000071,NStar [RV bin <r>=51.03],110,count,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11340, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000071,sigma [RV bin <r>=51.03],4.29,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11340, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000071,dsigma_Up [RV bin <r>=51.03],0.33,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11340, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000071,dsigma_Low [RV bin <r>=51.03],0.29,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11340, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000071,<r> [RV bin <r>=122.97],122.97,arcsec,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11370, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000071,NStar [RV bin <r>=122.97],110,count,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11370, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000071,sigma [RV bin <r>=122.97],4.06,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11370, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000071,dsigma_Up [RV bin <r>=122.97],0.30,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11370, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000071,dsigma_Low [RV bin <r>=122.97],0.27,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11370, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000071,<r> [RV bin <r>=190.59],190.59,arcsec,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11382, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000071,NStar [RV bin <r>=190.59],110,count,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11382, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000071,sigma [RV bin <r>=190.59],4.05,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11382, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000071,dsigma_Up [RV bin <r>=190.59],0.30,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11382, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000071,dsigma_Low [RV bin <r>=190.59],0.27,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11382, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000071,<r> [RV bin <r>=280.84],280.84,arcsec,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11394, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000071,NStar [RV bin <r>=280.84],110,count,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11394, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000071,sigma [RV bin <r>=280.84],3.81,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11394, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000071,dsigma_Up [RV bin <r>=280.84],0.28,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11394, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000071,dsigma_Low [RV bin <r>=280.84],0.25,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11394, column dsigma_Low",yes
+aeg-d-gc-baumgardt/v3/m000071,<r> [RV bin <r>=513.23],513.23,arcsec,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11406, column <r>",yes
+aeg-d-gc-baumgardt/v3/m000071,NStar [RV bin <r>=513.23],102,count,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11406, column NStar",yes
+aeg-d-gc-baumgardt/v3/m000071,sigma [RV bin <r>=513.23],3.15,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11406, column sigma",yes
+aeg-d-gc-baumgardt/v3/m000071,dsigma_Up [RV bin <r>=513.23],0.25,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11406, column dsigma_Up",yes
+aeg-d-gc-baumgardt/v3/m000071,dsigma_Low [RV bin <r>=513.23],0.23,km/s,veldis.html,"velocity-dispersion table, NGC 6809 block, Type RV, row at line 11406, column dsigma_Low",yes

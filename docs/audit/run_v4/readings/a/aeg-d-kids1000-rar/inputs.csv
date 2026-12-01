@@ -1,0 +1,41 @@
+measurement_id,input,value,unit,file,place,at_locator
+aeg-d-kids1000-rar/v3/m000012,g_bar (Radius column),7.1310e-13,m/s^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 12 (file line 13), column 1",yes
+aeg-d-kids1000-rar/v3/m000012,ESD_t,1.9169e+01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 12 (file line 13), column 2",yes
+aeg-d-kids1000-rar/v3/m000012,error on ESD_t,1.7802e+00,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 12 (file line 13), column 4",yes
+aeg-d-kids1000-rar/v3/m000012,bias (1+K),9.8531e-01,dimensionless,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 12 (file line 13), column 5",yes
+aeg-d-kids1000-rar/v3/m000033,g_bar (Radius column),4.3030e-15,m/s^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 3 (file line 4), column 1",yes
+aeg-d-kids1000-rar/v3/m000033,ESD_t,8.1736e-01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 3 (file line 4), column 2",yes
+aeg-d-kids1000-rar/v3/m000033,error on ESD_t,6.1569e-01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 3 (file line 4), column 4",yes
+aeg-d-kids1000-rar/v3/m000033,bias (1+K),9.8550e-01,dimensionless,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 3 (file line 4), column 5",yes
+aeg-d-kids1000-rar/v3/m000044,g_bar (Radius column),2.2200e-12,m/s^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 14 (file line 15), column 1",yes
+aeg-d-kids1000-rar/v3/m000044,ESD_t,2.6374e+01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 14 (file line 15), column 2",yes
+aeg-d-kids1000-rar/v3/m000044,error on ESD_t,1.3711e+01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 14 (file line 15), column 4",yes
+aeg-d-kids1000-rar/v3/m000044,bias (1+K),9.8550e-01,dimensionless,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 14 (file line 15), column 5",yes
+aeg-d-kids1000-rar/v3/m000002,g_bar (Radius column),2.4388e-15,m/s^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 2 (file line 3), column 1",yes
+aeg-d-kids1000-rar/v3/m000002,ESD_t,1.2616e+00,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 2 (file line 3), column 2",yes
+aeg-d-kids1000-rar/v3/m000002,error on ESD_t,1.2107e-01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 2 (file line 3), column 4",yes
+aeg-d-kids1000-rar/v3/m000002,bias (1+K),9.8531e-01,dimensionless,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 2 (file line 3), column 5",yes
+aeg-d-kids1000-rar/v3/m000035,g_bar (Radius column),1.3396e-14,m/s^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 5 (file line 6), column 1",yes
+aeg-d-kids1000-rar/v3/m000035,ESD_t,1.8613e+00,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 5 (file line 6), column 2",yes
+aeg-d-kids1000-rar/v3/m000035,error on ESD_t,1.0711e+00,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 5 (file line 6), column 4",yes
+aeg-d-kids1000-rar/v3/m000035,bias (1+K),9.8550e-01,dimensionless,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 5 (file line 6), column 5",yes
+aeg-d-kids1000-rar/v3/m000031,g_bar (Radius column),1.3822e-15,m/s^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 1 (file line 2), column 1",yes
+aeg-d-kids1000-rar/v3/m000031,ESD_t,4.7597e-01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 1 (file line 2), column 2",yes
+aeg-d-kids1000-rar/v3/m000031,error on ESD_t,3.5882e-01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 1 (file line 2), column 4",yes
+aeg-d-kids1000-rar/v3/m000031,bias (1+K),9.8550e-01,dimensionless,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 1 (file line 2), column 5",yes
+aeg-d-kids1000-rar/v3/m000014,g_bar (Radius column),2.2200e-12,m/s^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 14 (file line 15), column 1",yes
+aeg-d-kids1000-rar/v3/m000014,ESD_t,3.2921e+01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 14 (file line 15), column 2",yes
+aeg-d-kids1000-rar/v3/m000014,error on ESD_t,3.1010e+00,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 14 (file line 15), column 4",yes
+aeg-d-kids1000-rar/v3/m000014,bias (1+K),9.8531e-01,dimensionless,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 14 (file line 15), column 5",yes
+aeg-d-kids1000-rar/v3/m000036,g_bar (Radius column),2.3635e-14,m/s^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 6 (file line 7), column 1",yes
+aeg-d-kids1000-rar/v3/m000036,ESD_t,2.5762e+00,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 6 (file line 7), column 2",yes
+aeg-d-kids1000-rar/v3/m000036,error on ESD_t,1.4191e+00,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 6 (file line 7), column 4",yes
+aeg-d-kids1000-rar/v3/m000036,bias (1+K),9.8550e-01,dimensionless,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 6 (file line 7), column 5",yes
+aeg-d-kids1000-rar/v3/m000013,g_bar (Radius column),1.2582e-12,m/s^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 13 (file line 14), column 1",yes
+aeg-d-kids1000-rar/v3/m000013,ESD_t,2.5497e+01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 13 (file line 14), column 2",yes
+aeg-d-kids1000-rar/v3/m000013,error on ESD_t,2.3448e+00,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 13 (file line 14), column 4",yes
+aeg-d-kids1000-rar/v3/m000013,bias (1+K),9.8531e-01,dimensionless,brouwer2021_rar.tar,"member Fig-4-5-C1_RAR-KiDS-isolated_Nobins.txt, data row 13 (file line 14), column 5",yes
+aeg-d-kids1000-rar/v3/m000042,g_bar (Radius column),7.1310e-13,m/s^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 12 (file line 13), column 1",yes
+aeg-d-kids1000-rar/v3/m000042,ESD_t,1.6875e+01,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 12 (file line 13), column 2",yes
+aeg-d-kids1000-rar/v3/m000042,error on ESD_t,7.7374e+00,h70*M_sun/pc^2,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 12 (file line 13), column 4",yes
+aeg-d-kids1000-rar/v3/m000042,bias (1+K),9.8550e-01,dimensionless,brouwer2021_rar.tar,"member Fig-4-C1_RAR-GAMA-isolated_Nobins.txt, data row 12 (file line 13), column 5",yes
