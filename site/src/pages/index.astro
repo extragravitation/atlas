@@ -70,7 +70,7 @@ const CONCEPT_DOI = '10.5281/zenodo.23864355';
   <div class="front">
     <section class="intro">
       <p class="kicker"><L t="v0.3 · preliminary · not peer reviewed" p="Early version · not yet reviewed by outside experts" /></p>
-      <h1 class="headline"><L t="Observed accelerations, compared with the Newtonian prediction from detected baryons" p="How strongly things pull, compared with what their visible matter should give" /></h1>
+      <h1 class="headline"><L t="Observed accelerations, compared with the Newtonian prediction from detected baryons" p="How strongly things pull, compared with what their detected matter should give" /></h1>
       <p class="lede"><L t={`${total.toLocaleString('en')} measurements from ${nWords} published datasets, from star clusters to galaxy clusters. Each point sets the acceleration observed against the acceleration Newtonian gravity predicts from the stars and gas detected. The Atlas describes the comparison and takes no side on the cause.`} p={`${total.toLocaleString('en')} measurements, from small star clusters to giant clusters of galaxies. On the dashed line, the pull matches what Newton’s gravity predicts from the stars and gas we can see. Above it, the pull is stronger; below it, weaker. The Atlas describes this; it doesn’t take sides on why.`} /></p>
     </section>
 
@@ -84,8 +84,8 @@ const CONCEPT_DOI = '10.5281/zenodo.23864355';
             <rect x={ML} y={MT} width={pw} height={ph} style="fill:var(--panel)" />
             <Fragment set:html={svg} />
             <text x={f1(lx)} y={f1(ly)} class="lbl" transform={`rotate(-${ang.toFixed(1)} ${f1(lx)} ${f1(ly)})`}><tspan data-l="t">g_obs = g_bar</tspan><tspan data-l="p">no extra pull</tspan></text>
-            <text x={f1(ML + pw / 2)} y={H - 8} text-anchor="middle" class="axis short"><tspan data-l="t">log g_bar (m s⁻²)</tspan><tspan data-l="p">Pull from visible matter</tspan></text>
-            <text x={f1(ML + pw / 2)} y={H - 8} text-anchor="middle" class="axis long"><tspan data-l="t">log g_bar, Newtonian acceleration from detected baryons (m s⁻²)</tspan><tspan data-l="p">Pull from the visible matter (log scale)</tspan></text>
+            <text x={f1(ML + pw / 2)} y={H - 8} text-anchor="middle" class="axis short"><tspan data-l="t">log g_bar (m s⁻²)</tspan><tspan data-l="p">Pull from detected matter</tspan></text>
+            <text x={f1(ML + pw / 2)} y={H - 8} text-anchor="middle" class="axis long"><tspan data-l="t">log g_bar, Newtonian acceleration from detected baryons (m s⁻²)</tspan><tspan data-l="p">Pull from the detected matter (log scale)</tspan></text>
             <text x="22" y={f1(MT + ph / 2)} text-anchor="middle" class="axis short" transform={`rotate(-90 22 ${f1(MT + ph / 2)})`}><tspan data-l="t">log g_obs (m s⁻²)</tspan><tspan data-l="p">Observed pull</tspan></text>
             <text x="22" y={f1(MT + ph / 2)} text-anchor="middle" class="axis long" transform={`rotate(-90 22 ${f1(MT + ph / 2)})`}><tspan data-l="t">log g_obs, observed acceleration (m s⁻²)</tspan><tspan data-l="p">Observed pull (log scale)</tspan></text>
           </svg>
@@ -102,7 +102,7 @@ const CONCEPT_DOI = '10.5281/zenodo.23864355';
           <h2><L t="Reading the chart" p="How to read it" /></h2>
           <ul>
             <li><L t="Each point is one published measurement, traced to its source." p="Each dot is one real measurement from a published study." /></li>
-            <li><L t="On the dashed line, the observed acceleration equals the Newtonian prediction from detected baryons." p="On the line, the pull is what the visible matter gives." /></li>
+            <li><L t="On the dashed line, the observed acceleration equals the Newtonian prediction from detected baryons." p="On the line, the pull is what the detected matter gives." /></li>
             <li><L t="Above it, more acceleration is observed than the detected baryons predict; below it, less." p="Above the line, the pull is stronger than that; below it, weaker." /></li>
             <li><L t="Motions and light-bending are separate channels, drawn with different marks and never merged." p="Motions and light-bending are measured differently, so they get different marks." /></li>
           </ul>

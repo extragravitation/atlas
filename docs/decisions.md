@@ -2814,6 +2814,40 @@ The values are unaffected. The package is merged but not released.
 - **Rule 3a, added.** A property derived from the same measurements as g_obs is excluded, because its correlation with the offset is partly built in. For SPARC this removes V_flat, which is read from the same rotation curve.
 - **Rule 2, clarified.** Upper limits are left out of the offsets: an upper limit is not a value, so it has no offset. Points not plotted at the sources' defaults (g ≤ 0) are not in the envelope count "left out at a range end"; the map's own note already counts them.
 
+## D-127 — Audit v4 Part B: the neutrality findings resolved
+
+**Ruling (2026-12-01 12:53, UTC−06:00, JvH).** "I accept the proposals", in answer to the resolutions Claude proposed in `docs/audit/run_v4/partB/neutrality_v4.md` (#275). **Proposed by** Claude (2026-12-01). **Adopted unchanged.**
+
+**Rules.**
+1. **Changed (N1 to N9, N13):**
+   - KiDS-1000: "halo" wording and the `hot_gas_halo` identifier are no longer shown in the Atlas's voice;
+   - the plain map and About texts no longer presume an excess or a mass;
+   - "detected matter", not "visible matter", on the front page;
+   - Salucci 2019 is cited by its quoted title;
+   - "flat cosmology", not "flat ΛCDM", in the strong-lens distance assumption;
+   - X-COP: the central galaxy's stellar mass is labelled as from a dynamical mass-to-light ratio, in both layers;
+   - Methods no longer ties the lenses to a "research tradition".
+2. **Released package text is not edited.** Where the wording is in a released package file, the site shows the corrected wording (`site/src/lib/wording.mjs`), and the dataset page lists every correction. The next re-issue of each package carries them. The build fails if a listed original is no longer found.
+3. **N10:** the globular-cluster summary quotes the source ("could be due to the ongoing tidal disruption"). The exclusions of D-097 to D-100 stay as ruled. Whether hedged source wording should remove a system from the map is decided with N11.
+4. **N11:** the equilibrium rule still applies only to dispersion data, as the pages disclose. The D-109 rule 3 equilibrium test is scheduled as the **first methods item after v0.4**, and the pages say so instead of "after v0.2".
+5. **N12:** no change to the site name (D-001; D-122 B3).
+6. **Errors of fact from questions 4 to 6, fixed:**
+   - "Two people read the paper" (lens pages) becomes "Two AI readers";
+   - the X-COP v2 plain result no longer says "passed";
+   - GC v2 is no longer called current;
+   - the plain v3 audit paragraph says that Claude made the final calls, not blind;
+   - the Reproduction tile states what its denominator counts;
+   - "Error bars are one sigma" is qualified for X-COP;
+   - the X-COP summary no longer says "non-parametric" (D-119).
+7. **Open, reported, not deciding:**
+   - the remaining plain-layer gaps (dataset-page titles and column sections, status-block labels, measurement-table headers, Methods "Display choices", the Tests account template, the Known issues expert text);
+   - the count in issue #156: its record lists 10 systems and 9 measurements, which one reader read as nine galaxies;
+   - quotation marks on the two D-097 lines the term classifier flagged.
+
+   They go in one follow-up pull request. The Systematics lens binning (Q4) stays as ruled in D-126.
+
+**Data seen.** The audit v4 Part B findings (`run_v4/partB/`), the built site at `f005b03`, and the Salucci 2019 title read at arXiv:1811.08843.
+
 ## Release record — v0.3 (2026-11-27)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.

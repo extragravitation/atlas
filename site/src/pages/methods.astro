@@ -165,7 +165,7 @@ const toc = [['stance', 'Stance'], ['quantities', 'What is measured'], ['baselin
           <li><b>KiDS-1000.</b> g_obs: from the source’s one-sigma excess-surface-density error (bias-corrected, as released); the full released covariance is in the download. g_bar: no uncertainty released; the ±0.2 dex systematic is stated on every point.</li>
           <li><b>Globular clusters, dwarf galaxies and strong lenses.</b> Each uncertainty is listed with its scale, size and source in the dataset page's <i>Uncertainties by scale</i> table, from the package's uncertainty-terms table (data standard 2.2.0).</li>
         </ul>
-        <p>Error bars on the figures carry the terms that apply to one point only. Terms shared by a whole system or dataset move many points together, so they are listed on the dataset pages rather than drawn (D-083). Where a source gives no uncertainty, none is drawn, and the page says so. Error bars are one sigma. The system pages also draw the full published range of each assumption, independent of the current settings.</p>
+        <p>Error bars on the figures carry the terms that apply to one point only. Terms shared by a whole system or dataset move many points together, so they are listed on the dataset pages rather than drawn (D-083). Where a source gives no uncertainty, none is drawn, and the page says so. Error bars are one sigma where the source states one sigma; where it does not state the confidence level (X-COP), they are drawn as released, and the dataset page says so. The system pages also draw the full published range of each assumption, independent of the current settings.</p>
       </Fragment><Fragment slot="p">
         <p>Most numbers come with an uncertainty, shown as a bar or a shaded band. Some do not: where a study gives none, none is drawn, and we say so. Uncertainties that move a whole galaxy or a whole dataset at once are listed on the dataset pages instead of drawn as bars. On each system’s page you can also see how far the values could move across the full published range of each assumption.</p>
       </Fragment></Layer>
@@ -186,16 +186,16 @@ const toc = [['stance', 'Stance'], ['quantities', 'What is measured'], ['baselin
 
       <h2 id="lenses"><L t="Lenses" p="Different views of the same data" /></h2>
       <Layer><Fragment slot="t">
-        <p>Each lens is a different framing of the same measurements (D-030); none is privileged as the true picture, and each comes from a research tradition.</p>
+        <p>Each lens is a different framing of the same measurements (D-030); none is privileged as the true picture. Each is a form in which the same quantities appear in published work across accounts.</p>
         <ul>
-          <li><b>Acceleration</b>: g_obs against g_bar. This plane is the one used in published studies of the radial acceleration relation.</li>
+          <li><b>Acceleration</b>: g_obs against g_bar, the two quantities the Atlas records, with nothing derived from them.</li>
           <li><b>Mass</b>: spherical-equivalent enclosed mass M(&lt;r) = g r² / G, observed against baryonic. It is a change of units, written as mass because many published studies use that form; it does not say that the difference is mass. For flattened systems the spherical-equivalent mass is a convention, not the true enclosed mass; the ratio at each point equals g_obs / g_bar.</li>
           <li><b>Scale</b>: log (g_obs / g_bar) against radius, across all scales.</li>
           <li><b>Speed</b>: equivalent circular speed √(g_obs r) against radius; for disc galaxies, their rotation curves.</li>
           <li><b>Surface density</b>: needs the observables recorded under data standard 2.0 and arrives with the next packages.</li>
         </ul>
       </Fragment><Fragment slot="p">
-        <p>Different research traditions look at the same measurements in different ways: as pulls, as masses, against distance, or as orbital speeds. The Atlas shows them all, side by side, and says where each view comes from.</p>
+        <p>Published studies show the same measurements in different ways: as pulls, as masses, against distance, or as orbital speeds. The Atlas shows them all, side by side. Showing the pull as a mass is only a change of units: it does not say that the difference is mass.</p>
       </Fragment></Layer>
 
       <h2 id="display"><L t="Display choices" p="Why the charts look the way they do" /></h2>
