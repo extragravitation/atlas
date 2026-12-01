@@ -114,7 +114,7 @@ const CONCEPT_DOI = '10.5281/zenodo.23864355';
 
     <section class="status card" aria-labelledby="status-h">
       <h2 id="status-h" class="kicker"><L t="Release status" p="How far along this is" /></h2>
-      <p><L t="Preliminary and not peer reviewed. A second frozen audit (v3; 220 random rows, AI readers, 2026-11-26) reproduced every sampled value from its source, but fails on provenance: 3 rows recorded the wrong place for an input (95 % upper bound 3.5 %, above the 2.5 % threshold). Those records are corrected; the result stands as observed. Its neutrality check passes after fixes." p="This is an early version and hasn’t been checked by outside experts. Our second check of 220 random numbers, done with AI readers, found every number right, but 3 records pointed to the wrong place in a paper, which is more than our limit allows. We fixed them, and we report the result as it came out." /></p>
+      <p><L t="Preliminary and not peer reviewed. The third frozen audit (v4; 220 random rows, AI readers, 2026-12-01) passes: no wrong value and no provenance failure; one row (Triangulum II) shows a gap in the written method (95 % upper bound 2.1 %, within the 2.5 % threshold). Its neutrality check passes after fixes. Under the stricter rule of zero findings, neither part passes; both results are reported as observed." p="This is an early version and hasn’t been checked by outside experts. Our third check of 220 random numbers, done with AI readers, passed: every number was right and every source record held. One method description was incomplete, and some wording was fixed. We report the result as it came out." /></p>
       <a href={`${base}reproduction/#audit`}><L t="Read the audit result →" p="See our check →" /></a>
     </section>
 
