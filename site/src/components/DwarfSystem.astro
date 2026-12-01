@@ -78,7 +78,7 @@ const FLAG_T = {
     <div><dt><L t="g_bar: stars / gas" p="From stars / from gas" /></dt><dd>{e10(def.g_bar_stars)} / {e10(def.g_bar_gas_cold)} × 10⁻¹⁰ m s⁻²</dd></div>
     <div><dt>g_obs / g_bar</dt><dd>{limit ? '< ' : ''}{(def.g_obs / def.g_bar).toFixed(2)}</dd></div>
     <div><dt>r½ (3D half-light)</dt><dd>{(def.r_kpc * 1000).toFixed(1)} pc</dd></div>
-    <div><dt>σ (published)</dt><dd>{limit ? '< ' : ''}{fmt(def.x_dwarfs_sigma)} km s⁻¹ <span class="small">{limit ? `(upper limit, ${def.x_dwarfs_sigma_limit_level})` : `(−${def.x_dwarfs_sigma_err_lo} / +${def.x_dwarfs_sigma_err_hi})`}{sig ? ` · ${sig.source_ref.replace(' (reading/sigma_selection_v3.csv)', '')}` : ''}</span></dd></div>
+    <div><dt><L t="σ (published)" p="Star speed spread (published)" /></dt><dd>{limit ? '< ' : ''}{fmt(def.x_dwarfs_sigma)} km s⁻¹ <span class="small">{limit ? <L t={`(upper limit, ${def.x_dwarfs_sigma_limit_level}; D-128)`} p={`(at most this; the paper's confidence level: ${def.x_dwarfs_sigma_limit_level})`} /> : `(−${def.x_dwarfs_sigma_err_lo} / +${def.x_dwarfs_sigma_err_hi})`}{sig ? ` · ${sig.source_ref.replace(' (reading/sigma_selection_v3.csv)', '')}` : ''}</span></dd></div>
     <div><dt>Υ_V</dt><dd>{fmt(def.x_dwarfs_upsilon_v)} <span class="small">(<L t="slider range" p="could be" /> {fmt(def.x_dwarfs_upsilon_v_low)} – {fmt(def.x_dwarfs_upsilon_v_high)}, D-060)</span></dd></div>
   </dl>
 ) : (
