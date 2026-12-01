@@ -1,0 +1,33 @@
+page,reviewed,notes
+index.html,yes,"Both layers read, plus chart labels and legend. No findings. The plain text says 'visible matter' where other pages say 'detected matter' (allowed by the vocabulary)."
+map/index.html,yes,"Read all lenses, sliders, legends and captions in both layers. 4 findings (plain Mass/Ratio/Scale wording; quintile binning in Systematics). The plain Systematics caption also says 'its extra pull sits above ... or below', which is a minor presumption of an excess."
+about/index.html,yes,"Read all sections and the changelog (the changelog is expert-only, and the page says so). 2 findings. The review list is balanced, two per account."
+methods/index.html,yes,"Read all. 2 parity findings. The plain 'Conversion steps' calls the AI-reader audit 'outside-style'; the expert text calls it an 'independent audit' (accuracy point, not neutrality)."
+methods/aeg-d-dwarfs/index.html,yes,Read the main text and the plain summary; the per-system input table was sampled only (locator text). 1 finding (one-sided equilibrium exclusion).
+methods/aeg-d-gc-baumgardt/index.html,yes,"Read all. 1 finding (exclusion on a hedged 'could be due to' source statement). The 0.80 coverage cut is a pre-registered quality threshold, not flagged."
+methods/aeg-d-kids1000-rar/index.html,yes,Read all. No findings.
+methods/aeg-d-sparc/index.html,yes,Read all. No findings.
+methods/aeg-d-strong-lensing/index.html,yes,Read all. No findings. The z<0.30 cut is justified as a scope (epoch) gap and fixed in advance; not flagged.
+methods/aeg-d-xcop/index.html,yes,Read all. 1 finding (plain layer omits the dynamical M/L in g_bar).
+known-issues/index.html,yes,Read all 20 issues (ID lists skimmed). 1 finding (the expert layer has no descriptions).
+for-data-providers/index.html,yes,Read all. No findings.
+coverage/index.html,yes,"Read all, including the frozen taxonomy and protocol. No findings. The A0 'anomalous acceleration' in frozen text already carries a D-122 note."
+reproduction/index.html,yes,"Read the summary, the per-dataset headings and the audit section; the per-test detail was skimmed. 1 finding (3,750 denominator). Note: the audit headings say 'Independent audit' / 'An outside check' though the readers were AI agents adjudicated by Claude; disclosed in the text, but the headings overclaim."
+tests/index.html,yes,Read all. No findings. The template is symmetric between accounts.
+datasets/index.html,yes,Read all. No findings.
+datasets/aeg-d-dwarfs/v3/index.html,yes,"Read the prose sections (summary, reproduction result, assumptions, flags, selection, baryon inventory); the uncertainty table, columns and 113-file list were skimmed. 1 finding."
+datasets/aeg-d-gc-baumgardt/v3/index.html,yes,Read the prose sections; the tables and 169-file list were skimmed. 1 finding.
+datasets/aeg-d-kids1000-rar/v3/index.html,yes,"Read all prose and the uncertainty and assumption tables. 2 findings ('assumed halo', 'hot_gas_halo')."
+datasets/aeg-d-sparc/v3/index.html,yes,Read the prose and the selection figure caption. No findings.
+datasets/aeg-d-strong-lensing/v3/index.html,yes,"Read the summary, the lens-flow table, reasons, selection and baryon inventory; the check tables were skimmed. No neutrality findings. Note: the count of lenses 'listed with no measurements' (118) includes 107 epoch-gap lenses described elsewhere as 'recorded in full'."
+datasets/aeg-d-xcop/v3/index.html,yes,"Read the prose, assumptions, flags, selection and inventory. 1 finding (BCG dynamical M/L labelled 'measured'). Note: the summary keeps v2's text 'g_obs from the source's non-parametric hydrostatic reconstruction', which D-119 says the source does not state."
+systems/aeg-s-000102/index.html,yes,"Read all; the measurement rows were skimmed. 1 finding (expert-only table headers, % column)."
+systems/aeg-s-000083/index.html,yes,Same template as aeg-s-000102; checked headings and the title. The same table-header issue applies (counted under 000102).
+systems/aeg-s-000182/index.html,yes,Read all (recorded-only cluster). No findings. 'NFW fits' is the source's method name (allowed).
+systems/aeg-s-000181/index.html,yes,"Read the notes, uncertainty table and inventory. 1 finding (plain gloss hides the dynamical/lensing basis of the BCG M/L)."
+systems/aeg-s-000441/index.html,yes,Read all. No findings.
+systems/aeg-s-000588/index.html,yes,Read all. 1 finding ('Two people read'). Note: the page says 'recorded in full' and also 'No g_obs or g_bar is computed' (internal contradiction).
+systems/aeg-s-000285/index.html,yes,Read all (recorded-only GC). No findings.
+systems/aeg-s-000209/index.html,yes,"Read the status block, inputs and uncertainties. The status-block parity issue applies (counted under 000349)."
+systems/aeg-s-000381/index.html,yes,"Read the status, notes and inputs. The status-block parity issue applies (counted under 000349)."
+systems/aeg-s-000349/index.html,yes,"Read the status, notes, inputs and uncertainties. 1 finding (status-block labels expert-only)."
