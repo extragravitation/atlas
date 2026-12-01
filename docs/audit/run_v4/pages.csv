@@ -1,0 +1,12 @@
+dataset,rank,system_id,page
+aeg-d-sparc/v3,1,aeg-s-000102,systems/aeg-s-000102/
+aeg-d-sparc/v3,2,aeg-s-000083,systems/aeg-s-000083/
+aeg-d-xcop/v3,1,aeg-s-000182,systems/aeg-s-000182/
+aeg-d-xcop/v3,2,aeg-s-000181,systems/aeg-s-000181/
+aeg-d-kids1000-rar/v3,,,(no system pages)
+aeg-d-strong-lensing/v3,1,aeg-s-000441,systems/aeg-s-000441/
+aeg-d-strong-lensing/v3,2,aeg-s-000588,systems/aeg-s-000588/
+aeg-d-gc-baumgardt/v3,1,aeg-s-000285,systems/aeg-s-000285/
+aeg-d-gc-baumgardt/v3,2,aeg-s-000209,systems/aeg-s-000209/
+aeg-d-dwarfs/v3,1,aeg-s-000381,systems/aeg-s-000381/
+aeg-d-dwarfs/v3,2,aeg-s-000349,systems/aeg-s-000349/
