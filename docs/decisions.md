@@ -2861,6 +2861,23 @@ The values are unaffected. The package is merged but not released.
 
 **Data seen.** The seven upper-limit rows of dwarfs v3, their recorded levels, and the sources' printed limits. The rule does not depend on any g value.
 
+## D-129 — A Milky Way entry from published rotation curves
+
+**Ruling (2026-12-04 06:33, UTC−06:00, JvH).** "I rule A". **Proposed by** Claude (2026-12-04), after Gaia DR4 (released 2026-12-02) made the Milky Way rotation curve an active topic. **Adopted unchanged.**
+
+**Rules.**
+1. **Scope.** The Atlas adds a Milky Way entry built from published circular-velocity curves. The first candidates are the four Gaia DR3-based curves of Jiao et al., Ou et al., Wang et al. and Zhou et al. (exact references to be confirmed at source). Curves based on Gaia DR4 are added as new versions when they are published.
+2. **Published only.** The Atlas does not build its own rotation curve from Gaia data. Tracer selection, distance calibration and the equilibrium model (Jeans equations, asymmetric-drift correction) are the source's choices and are recorded as its assumptions.
+3. **One curve per source.** Each group's curve is shown separately, never averaged or merged, so that the spread between groups is visible as a systematic.
+4. **g_bar must be published too.** A source is used only if it gives or cites the baryonic mass model used for g_bar. The Atlas does not choose a Milky Way baryonic model of its own. If a source gives no model, its g_obs may be shown, but no g_obs/g_bar ratio is computed from it.
+5. **Usual package rules.** Licence, machine-readable table, method, assumptions, units and file hash are checked before anything is built. If the licence is unclear, the Atlas links to the source instead of redistributing it.
+6. **Timing.** Built after the v0.4 release, not in it.
+7. **Open sub-question, for a later ruling.** Whether arXiv preprints count as published sources for this entry, or only refereed papers. Most DR4-based curves will be preprints for months.
+
+**Alternatives rejected.** (B) Wait and use only DR4-based curves: cleaner, but the entry would be months away. (C) Build a curve from DR4 data: it would make the Atlas a party to the contested outer-curve question.
+
+**Data seen.** None. Ruled before any of the four papers' tables were read.
+
 ## Release record — v0.3 (2026-11-27)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.
