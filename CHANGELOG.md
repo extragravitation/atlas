@@ -4,6 +4,8 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
 
 ## Unreleased
 
+- **D-129:** a Milky Way entry is ruled, built from published circular-velocity curves (four Gaia DR3 curves first; DR4 curves added as they are published), one curve per source, and only with a published baryonic model. Built after v0.4.
+
 - **D-128:** dwarf methods text states which confidence level is used when a source prints an upper limit at more than one level (the level the paper quotes as its result). Closes audit v4's one method gap (Triangulum II). No value changes. The level is shown on dwarf system pages in both layers.
 
 - **D-127, audit v4 Part B resolved:** wording fixes from the neutrality review (KiDS "halo" wording and identifier, plain map and About texts, "detected matter" on the front page, the Salucci title quoted, "flat cosmology" for lenses, X-COP's central-galaxy stellar mass labelled as from a dynamical mass-to-light ratio, Methods lens wording) and errors of fact (lens-page readers, X-COP v2 plain result, GC v2 status, audit adjudication disclosure, Reproduction denominator, error-bar level, X-COP "non-parametric"). Corrections to released package wording are shown on the site and listed on each dataset page; the files change at re-issue. The equilibrium test is scheduled first after v0.4.
