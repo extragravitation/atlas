@@ -11,6 +11,8 @@ export const WORDING = [
   { keys: ['aeg-d-kids1000-rar/v2', 'aeg-d-kids1000-rar/v3'], from: 'hot_gas_halo', to: 'the hot-gas allowance entry', finding: 'N2', all: true },
   { keys: ['aeg-d-gc-baumgardt/v2', 'aeg-d-gc-baumgardt/v3'], from: 'systems the sources describe as being tidally disrupted recorded, not plotted', to: 'systems whose source says their rising dispersion profiles "could be due to the ongoing tidal disruption" recorded, not plotted', finding: 'N10' },
   { keys: ['aeg-d-xcop/v2', 'aeg-d-xcop/v3'], from: "g_obs from the source's non-parametric hydrostatic reconstruction", to: "g_obs from the source's hydrostatic reconstruction (the source does not say whether the released values are its non-parametric or its Einasto reconstruction; D-119)", finding: 'Q6' },
+  // #178: the clause claimed that a question in draft 03c was the D-086 notice; it was cut before sending (see #178).
+  { keys: ['aeg-d-xcop/v2', 'aeg-d-xcop/v3'], from: '; 03c question 5 is the D-086 notice', to: '', finding: 'record' },
   { keys: ['aeg-d-xcop/v2'], from: "(the source's non-parametric hydrostatic g_obs)", to: "(the source's hydrostatic g_obs; which reconstruction is not stated by the source, D-119)", finding: 'Q6' },
 ];
 
@@ -33,6 +35,7 @@ export function applyWording(d) {
     d.dp = walk(d.dp, fn);
     d.md = walk(d.md, fn);
     if (d.measurements?.columns) d.measurements.columns = walk(d.measurements.columns, fn);
+    if (d.knownIssues) d.knownIssues = walk(d.knownIssues, fn);
     if (!n) throw new Error(`wording (D-127): "${w.from}" not found in ${d.key}`);
     applied.push({ ...w, n });
   }

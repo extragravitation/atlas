@@ -49,11 +49,11 @@ const halfR = R.distance_mpc && P.r_h_pc ? (P.r_h_pc / (R.distance_mpc * 1e6)) *
 <h2 id="status"><L t="Status" p="On the map?" /></h2>
 {plotted ? (
   <dl class="facts">
-    <div><dt>g_obs at r½</dt><dd>{e10(def.g_obs)} × 10⁻¹⁰ m s⁻² <span class="small">(−{e10(def.g_obs_err_lo)} / +{e10(def.g_obs_err_hi)})</span></dd></div>
-    <div><dt>g_bar at r½</dt><dd>{e10(def.g_bar)} × 10⁻¹⁰ m s⁻² <span class="small">({def.g_bar_err_lo === def.g_bar_err_hi ? `± ${e10(def.g_bar_err_lo)}` : `−${e10(def.g_bar_err_lo)} / +${e10(def.g_bar_err_hi)}`}, from Υ_V only)</span></dd></div>
-    <div><dt>g_obs / g_bar</dt><dd>{(def.g_obs / def.g_bar).toFixed(2)}</dd></div>
-    <div><dt>r½ (3D half-light)</dt><dd>{(def.r_kpc * 1000).toFixed(2)} pc</dd></div>
-    <div><dt>Light-weighted σ</dt><dd>{fmt(def.x_gc_baumgardt_sigma)} km s⁻¹ <span class="small">(−{fmt(def.x_gc_baumgardt_sigma_err_lo, 2)} / +{fmt(def.x_gc_baumgardt_sigma_err_hi, 2)}), dataset {def.x_gc_baumgardt_dataset}, {def.x_gc_baumgardt_n_bins} bins, light coverage {(def.x_gc_baumgardt_coverage * 100).toFixed(0)}%</span></dd></div>
+    <div><dt><L t="g_obs at r½" p="Observed pull, at the half-light radius" /></dt><dd>{e10(def.g_obs)} × 10⁻¹⁰ m s⁻² <span class="small">(−{e10(def.g_obs_err_lo)} / +{e10(def.g_obs_err_hi)})</span></dd></div>
+    <div><dt><L t="g_bar at r½" p="Pull from detected matter, at the half-light radius" /></dt><dd>{e10(def.g_bar)} × 10⁻¹⁰ m s⁻² <span class="small">({def.g_bar_err_lo === def.g_bar_err_hi ? `± ${e10(def.g_bar_err_lo)}` : `−${e10(def.g_bar_err_lo)} / +${e10(def.g_bar_err_hi)}`}, from Υ_V only)</span></dd></div>
+    <div><dt><L t="g_obs / g_bar" p="Observed ÷ detected" /></dt><dd>{(def.g_obs / def.g_bar).toFixed(2)}</dd></div>
+    <div><dt><L t="r½ (3D half-light)" p="Half-light radius" /></dt><dd>{(def.r_kpc * 1000).toFixed(2)} pc</dd></div>
+    <div><dt><L t="Light-weighted σ" p="Star speed spread, weighted by light" /></dt><dd>{fmt(def.x_gc_baumgardt_sigma)} km s⁻¹ <span class="small">(−{fmt(def.x_gc_baumgardt_sigma_err_lo, 2)} / +{fmt(def.x_gc_baumgardt_sigma_err_hi, 2)}), dataset {def.x_gc_baumgardt_dataset}, {def.x_gc_baumgardt_n_bins} bins, light coverage {(def.x_gc_baumgardt_coverage * 100).toFixed(0)}%</span></dd></div>
   </dl>
 ) : (
   <div class="boxed">
