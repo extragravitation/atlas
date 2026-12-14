@@ -155,7 +155,7 @@ const cfg = {
   dataset: d.key, system: sys.id, names,
   acc: ['Acceleration (10⁻¹⁰ m s⁻²)', 'Pull (10⁻¹⁰ m s⁻²)'],
   spd: ['Circular speed √(g r) (km s⁻¹)', 'Equivalent orbital speed (km s⁻¹)'],
-  share: ['g_bar / g_obs', 'Visible-matter pull ÷ observed pull'],
+  share: ['g_bar / g_obs', 'Pull from detected matter ÷ observed pull'],
   gbar: ['g_bar, Newtonian gravity on detected matter (total)', 'Pull from the detected matter counted (listed below the chart)'],
   vbar: ['V_bar = √(g_bar r)', 'Orbital speed the detected matter would give'],
   gobs: ['g_obs, observed', 'Observed pull'],
@@ -231,7 +231,7 @@ const cite = `Atlas of Extra Gravitation (pre-release), system ${sys.id} (${sys.
         {hseNotes.length > 0 && <>
           <p class="small"><L t="The source's own statements on whether this cluster's gas is in hydrostatic equilibrium, in file order (on every row of this cluster):" p="What the source says about whether this cluster's hot gas is settled, in its own words:" /></p>
           <ul class="small">{hseNotes.map((s) => <li><Quote text={s} /></li>)}</ul>
-          <Layer as="p"><Fragment slot="t">{"The Atlas rule that removes systems a source calls out of equilibrium (D-025; D-097 to D-100) is so far written for velocity-dispersion measurements. D-109 rule 3 extends one written equilibrium test to hydrostatic masses and rotation curves, deferred (D-112 rule 5) and scheduled as the first methods item after v0.4 (D-127). Until then this cluster's hydrostatic values stay plotted, with the source's own statements shown above (part A §5)."}</Fragment><Fragment slot="p">{"The Atlas rule that takes a system off the map when its source says it is not settled is so far written only for measurements of how fast stars move. One test for every method, including this one, is to be applied after version 0.2; until then this cluster stays on the map, with the source's own words shown."}</Fragment></Layer>
+          <Layer as="p"><Fragment slot="t">{"The Atlas rule that removes systems a source calls out of equilibrium (D-025; D-097 to D-100) is so far written for velocity-dispersion measurements. D-109 rule 3 extends one written equilibrium test to hydrostatic masses and rotation curves, deferred (D-112 rule 5) and scheduled as the first methods item after v0.4 (D-127). Until then this cluster's hydrostatic values stay plotted, with the source's own statements shown above (part A §5)."}</Fragment><Fragment slot="p">{"The Atlas rule that takes a system off the map when its source says it is not settled is so far written only for measurements of how fast stars move. One test for every method, including this one, is scheduled as the first methods work after version 0.4; until then this cluster stays on the map, with the source's own words shown."}</Fragment></Layer>
         </>}
         {otherNotes.length > 0 && <ul class="small">{otherNotes.map((s) => <li><Layer as="span"><Fragment slot="t"><Quote text={s} /></Fragment><Fragment slot="p">{notePlain(s)}</Fragment></Layer></li>)}</ul>}
       </section>}
@@ -284,7 +284,7 @@ const cite = `Atlas of Extra Gravitation (pre-release), system ${sys.id} (${sys.
       <p class="small" id="tnote"></p>
       <div tabindex="0" class="tablebox" style="margin-top:8px">
         <table>
-          <thead><tr><th class="l">id</th><th>r (kpc)</th><th>g_obs (m s⁻²)</th><th>{obsLv && !obsLv.stated ? '−/+ error' : '−/+ σ'}</th><th>g_bar (m s⁻²)</th><th>{barLv && !barLv.stated ? '−/+ error' : '−/+ σ'}</th><th>g_obs / g_bar</th><th>g_bar / g_obs</th><th class="l">flags</th></tr></thead>
+          <thead><tr><th class="l">id</th><th><L t="r (kpc)" p="Distance from centre (kpc)" /></th><th><L t="g_obs (m s⁻²)" p="Observed pull (m s⁻²)" /></th><th><L t={obsLv && !obsLv.stated ? '−/+ error' : '−/+ σ'} p="Uncertainty, below / above" /></th><th><L t="g_bar (m s⁻²)" p="Pull from detected matter (m s⁻²)" /></th><th><L t={barLv && !barLv.stated ? '−/+ error' : '−/+ σ'} p="Uncertainty, below / above" /></th><th><L t="g_obs / g_bar" p="Observed ÷ detected" /></th><th><L t="g_bar / g_obs" p="Detected ÷ observed" /></th><th class="l"><L t="flags" p="Notes" /></th></tr></thead>
           <tbody id="tbody">
             {rows.map((r) => <tr><td class="l">{r.measurement_id.split('/').pop()}</td><td>{r.r_kpc}</td><td>{r.g_obs}</td><td>{r.g_obs_err_lo} / {r.g_obs_err_hi}</td><td>{r.g_bar}</td><td>{r.g_bar_err_lo ?? '–'} / {r.g_bar_err_hi ?? '–'}</td><td>{(r.g_obs / r.g_bar).toFixed(2)}</td><td>{Math.round((r.g_bar / r.g_obs) * 100)}%</td><td class="l">{(r.flags || '').replace(/;/g, ', ')}</td></tr>)}
           </tbody>

@@ -65,7 +65,7 @@ const toc = [['summary', 'Summary'], ['validation', 'Validation'], ...(lens ? [[
   <div class="doc">
     <main>
       <p class="kicker"><a href={`${base}datasets/`} style="color:inherit">Datasets</a> · {d.name} · {d.version}</p>
-      <h1>{d.title}</h1>
+      <h1><L t={d.title} p={`${lab.p}, version ${d.version.replace(/^v/, '')}`} /></h1>
       {!d.current && <p class="boxed" style="margin:8px 0"><L t={`Superseded by ${d.supersededBy}. This version stays published unchanged; the map and system pages use the latest version.`} p={`There is a newer version (${d.supersededBy.split('/')[1]}). This one is kept unchanged.`} /> <a href={`${base}datasets/${d.supersededBy}/`}>Latest version</a></p>}
       {d.current && d.versions.length > 1 && <p class="small" style="margin:8px 0"><L t="Earlier versions, still published unchanged:" p="Older versions, kept unchanged:" /> {d.versions.filter((k) => k !== d.key).map((k, i) => <>{i > 0 && ', '}<a href={`${base}datasets/${k}/`}>{k.split('/')[1]}</a></>)}</p>}
       {(d.pending || []).map((p) => <p class="boxed" style="margin:8px 0" id="pending">{p.notice}</p>)}
@@ -73,8 +73,8 @@ const toc = [['summary', 'Summary'], ['validation', 'Validation'], ...(lens ? [[
 
       <h2 id="summary"><L t="Summary" p="In short" /></h2>
       <Layer as="div" class="para"><Fragment slot="t"><Quote text={d.dp.description} /></Fragment><Fragment slot="p">{summaryP}</Fragment></Layer>
-      {d.wording?.length > 0 && <details class="small"><summary><L t="Wording corrected on this site (D-127)" p="Some words corrected on this page" /></summary><Layer><Fragment slot="t"><p>The released files of this version keep their original wording; the site shows the corrections below, from the version 4 audit's neutrality review, and the next re-issue carries them.</p><ul>{d.wording.map((w) => <li>{shownFrom(w)} → “{w.to}” ({w.finding})</li>)}</ul></Fragment><Fragment slot="p"><p>A neutrality check found words on this page that suggest a cause or say more than the source. We show corrected words here; the downloadable files change at the next version.</p></Fragment></Layer></details>}
-      {/D-097/.test(d.dp.description || '') && <Layer as="p" class="small"><Fragment slot="t">The equilibrium rule above (D-097 to D-100) is so far written for velocity-dispersion data. <a href={decisionUrl('D-109')}>D-109</a> rule 3 extends one written equilibrium test, frozen before it is applied, to hydrostatic X-ray masses and rotation curves; two independent readers apply it to the X-COP sources, then to SPARC. It was deferred (D-112 rule 5) and is scheduled as the first methods item after v0.4 (D-127). Until then X-COP's A2319 stays plotted, flagged with its source's statement (<a href={`${base}systems/aeg-s-000183/#flag`}>A2319</a>).</Fragment><Fragment slot="p">The rule that keeps unsettled systems off the map is so far written for this kind of measurement only. One test for every method is to be applied after version 0.2. Until then a galaxy cluster whose source says its gas is not settled (<a href={`${base}systems/aeg-s-000183/#flag`}>A2319</a>) stays on the map, with a note.</Fragment></Layer>}
+      {d.wording?.length > 0 && <details class="small"><summary><L t="Wording corrected on this site (D-127)" p="Some words corrected on this page" /></summary><Layer><Fragment slot="t"><p>The released files of this version keep their original wording; the site shows the corrections below (from the version 4 audit's neutrality review unless marked as a correction to the record), and the next re-issue carries them.</p><ul>{d.wording.map((w) => <li>{shownFrom(w)} → {w.to ? `“${w.to}”` : 'removed'} ({w.finding === 'record' ? 'correction to the record' : w.finding})</li>)}</ul></Fragment><Fragment slot="p"><p>We found words on this page that suggest a cause, say more than the source, or were not accurate. We show corrected words here; the downloadable files change at the next version.</p></Fragment></Layer></details>}
+      {/D-097/.test(d.dp.description || '') && <Layer as="p" class="small"><Fragment slot="t">The equilibrium rule above (D-097 to D-100) is so far written for velocity-dispersion data. <a href={decisionUrl('D-109')}>D-109</a> rule 3 extends one written equilibrium test, frozen before it is applied, to hydrostatic X-ray masses and rotation curves; two independent readers apply it to the X-COP sources, then to SPARC. It was deferred (D-112 rule 5) and is scheduled as the first methods item after v0.4 (D-127). Until then X-COP's A2319 stays plotted, flagged with its source's statement (<a href={`${base}systems/aeg-s-000183/#flag`}>A2319</a>).</Fragment><Fragment slot="p">The rule that keeps unsettled systems off the map is so far written for this kind of measurement only. One test for every method is scheduled as the first methods work after version 0.4. Until then a galaxy cluster whose source says its gas is not settled (<a href={`${base}systems/aeg-s-000183/#flag`}>A2319</a>) stays on the map, with a note.</Fragment></Layer>}
       <dl class="facts">
         <div><dt><L t="Method" p="How it was measured" /></dt><dd><L t={lab.method_t} p={lab.method_p} /></dd></div>
         <div><dt>Channel</dt><dd>{channels.join(', ')}</dd></div>
@@ -93,7 +93,7 @@ const toc = [['summary', 'Summary'], ['validation', 'Validation'], ...(lens ? [[
       <h3><L t="Licence" p="Reuse" /></h3>
       <Layer as="p"><Fragment slot="t">{d.licence}</Fragment><Fragment slot="p">Our own tables are meant to be reusable with credit (CC BY 4.0), unless the original study’s terms say otherwise; for some sources those terms are still being confirmed. Where a study does not allow copies, we link to its files instead of copying them. The technical view gives the terms for each source.</Fragment></Layer>
 
-      <h2 id="validation">Validation</h2>
+      <h2 id="validation"><L t="Validation" p="How it was checked" /></h2>
       {d.dp.x_publication && d.dp.x_publication !== 'published' ? <p class="small"><a href={`${REPO}/blob/main/${repoDir}/REPRODUCTION_RESULT_PART_B.md`}><L t="Part B result (outcomes and counts only)" p="How this version was checked" /></a> · <a href={`${REPO}/blob/main/${repoDir}/REPRODUCTION_RESULT_PART_A.md`}><L t="Part A result" p="Earlier checks" /></a></p> : <p class="small"><a href={`${base}reproduction/#${d.key.replace('/', '-')}`}><L t="This dataset on the Reproduction page" p="How this dataset was checked" /></a> · <a href={`${base}reproduction/`}><L t="All datasets' checks" p="All checks" /></a>{d.md.reproductionResultA && <> · <a href={`${REPO}/blob/main/${repoDir}/REPRODUCTION_RESULT_PART_A.md`}><L t="Part A result" p="Earlier checks" /></a> · <a href={`${REPO}/blob/main/${repoDir}/REPRODUCTION_RESULT_PART_B.md`}><L t="Part B result" p="How this version was checked" /></a></>}</p>}
       {rr && <p><span class={'badge ' + (rr.pass ? 'ok' : 'fail')}><L t={badge[0]} p={badge[1]} /></span>{twoPart && <span class="small"> <L t="Part A's result stands beside it, unchanged; see below." p="Our earlier checks of the source files are described below." /></span>}</p>}
       {rr && !rr.pass && <p class="small">{counts.reproduction_mismatch || 0} measurements that do not reproduce are flagged <code>reproduction_mismatch</code> and ringed on every figure; the package ships under decision D-019 because conversion integrity passes.</p>}
@@ -120,7 +120,7 @@ const toc = [['summary', 'Summary'], ['validation', 'Validation'], ...(lens ? [[
       </>}
 
       {d.terms && <><h2 id="uncertainties"><L t="Uncertainties by scale" p="How sure are these numbers?" /></h2><UncertaintyTerms d={d} /></>}
-      <h2 id="assumptions">Assumptions</h2>
+      <h2 id="assumptions"><L t="Assumptions" p="What had to be assumed" /></h2>
       <p class="small"><L t="From the assumption registry (data/assumptions.json). Effects are the formulas the site and the pipeline both execute; nothing is approximated." p="Every assumption behind these numbers, with the published values it can take." /></p>
       <div tabindex="0" class="tablebox" style="max-height:none">
         <table>
@@ -138,11 +138,11 @@ const toc = [['summary', 'Summary'], ['validation', 'Validation'], ...(lens ? [[
         </table>
       </div>
       {d.assumptions.filter((a) => a.adjustable && a.status === 'confirmed').map((a) => { const n = sliderNotes(d, a); return [n.range, n.fixed].filter(Boolean).map((x) => <p class="small" style="margin-top:6px"><b><L t={`${a.id}:`} p={`${assumptionLabel(a.id).p}:`} /></b> <L t={x[0]} p={x[1]} /></p>); })}
-      <details style="margin-top:10px"><summary>Effect formulas</summary>
+      <details style="margin-top:10px"><summary><L t="Effect formulas" p="How each setting changes the numbers (formulas)" /></summary><p class="small"><L t="Each line: column ← formula, as executed by the site and the pipeline." p="Each line says how one column is recalculated when you move that setting: p is the value you choose, p0 is the published default." /></p>
         {d.assumptions.filter((a) => (a.datasets[d.key].effects || []).length).map((a) => <div style="margin-top:8px"><p class="small"><b>{a.id}</b> (p = parameter, p0 = default)</p><pre class="code formula">{a.datasets[d.key].effects.map((e) => `${e.column} ← ${e.formula}`).join('\n')}</pre></div>)}
       </details>
 
-      <h2 id="issues">Known issues and flags</h2>
+      <h2 id="issues"><L t="Known issues and flags" p="Known problems" /></h2>
       {d.knownIssues.length === 0 && named.length === 0 && <p>No known issues.</p>}
       {named.length > 0 && <ul>{named.map((i) => <li><a href={i.url}>#{i.number}</a>: {i.title} <span class="small">({i.state === 'closed' ? `resolved ${i.closed || ''}` : 'open'}; recorded on GitHub, not in the package file)</span></li>)}</ul>}
       {d.knownIssues.length > 0 && <ul>{d.knownIssues.map((k) => <li><a href={k.url}>#{k.issue}</a>: {k.title} ({(k.measurements || []).length} measurements{k.flag && <>, flag <code>{k.flag}</code></>})</li>)}</ul>}
@@ -151,7 +151,7 @@ const toc = [['summary', 'Summary'], ['validation', 'Validation'], ...(lens ? [[
       {d.name === 'aeg-d-kids1000-rar' && <Layer as="p" class="small"><Fragment slot="t"><b>Error bars.</b> The g_obs errors are the released ESD errors, bias-corrected, as the release README's recipe gives them. The paper also adds 0.1 dex to every RAR error bar for the conversion from ΔΣ to g_obs (Brouwer et al. 2021, §4.4). The release does not include that term, so this version's error bars are smaller than the paper's. The paper does not say how the two were combined; the question is with the authors, and the next version will show the conversion term separately. The <code>no_uncertainty</code> flag on every row refers to <b>g_bar</b> only: the release gives no per-bin g_bar uncertainty. The paper's ±0.2 dex systematic in stellar mass (Fig. 4) is stated in words, not drawn (<a href="https://github.com/extragravitation/atlas/issues/64">#64</a>).</Fragment><Fragment slot="p"><b>Error bars.</b> The error bars here come from the released data. The paper adds a further allowance for the step that turns the lensing signal into a pull, which the released data leave out, so these bars are smaller than in the paper. We have asked the authors how to add it, and the next version will show it. The detected-matter side has no error bar in the released data; the paper's uncertainty in the star masses is described in words (<a href="https://github.com/extragravitation/atlas/issues/64">#64</a>).</Fragment></Layer>}
       <p class="small"><a href={`${base}known-issues/`}>All known issues</a></p>
 
-      <h2 id="files">Files and checksums</h2>
+      <h2 id="files"><L t="Files and checksums" p="Files to download" /></h2>
       <ul>
         {stems.map((s) => <li><b>{s}</b>: <a href={dl(s + '.ecsv')}>ECSV</a> (exact package file) · <a href={dl(s + '.csv')}>CSV</a> (same values, header removed)</li>)}
         <li><a href={dl('datapackage.json')}>datapackage.json</a> · <a href={dl('sources.json')}>sources.json</a> · <a href={dl('checksums.sha256')}>checksums.sha256</a></li>
@@ -159,7 +159,8 @@ const toc = [['summary', 'Summary'], ['validation', 'Validation'], ...(lens ? [[
       </ul>
       <div tabindex="0" class="tablebox" style="max-height:none"><table><thead><tr><th class="l">SHA-256</th><th class="l">File</th></tr></thead><tbody>{checks.map((c) => <tr><td class="l"><code style="font-size:11px">{c.h}</code></td><td class="l">{c.f}</td></tr>)}</tbody></table></div>
 
-      <h2 id="columns">Columns</h2>
+      <h2 id="columns"><L t="Columns" p="What each column holds" /></h2>
+      <p class="small"><L t="Columns of measurements.ecsv, as named in the downloads." p="The table below lists every column in the measurements file: its name, the kind of value, the unit and what it means. The names are the ones used in the downloads." /></p>
       <div tabindex="0" class="tablebox"><table><thead><tr><th class="l">Column</th><th class="l">Type</th><th class="l">Unit</th><th class="l">Description</th></tr></thead><tbody>
         {d.measurements.columns.map((c) => <tr><td class="l"><code>{c.name}</code></td><td class="l">{c.datatype}</td><td class="l">{c.unit || ''}</td><td class="l" style="white-space:normal;min-width:300px"><Quote text={c.description} /></td></tr>)}
       </tbody></table></div>
