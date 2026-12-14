@@ -2878,6 +2878,23 @@ The values are unaffected. The package is merged but not released.
 
 **Data seen.** None. Ruled before any of the four papers' tables were read.
 
+## D-130 — GC distances and luminosities from the database author's values
+
+**Ruling (2026-12-14 10:00, UTC−06:00, JvH).** "I'll rule A." **Proposed by** Claude (2026-12-14), after the database author's reply. **Adopted unchanged.**
+
+**Context.** On 2026-12-13, H. Baumgardt replied to the Atlas's note of 2026-11-27 (D-086). He said the use of his database "should largely be OK". He recommended his distances from Baumgardt & Vasiliev (2021; arXiv:2105.09526) instead of Harris (2010), and called the luminosities in his database more accurate than Harris's. He also said he is updating the database for Gaia DR4. GC v1 to v3 use Harris (2010) for both the distance (used to convert r½ to kpc) and L_V (from M_V,t).
+
+**Rules.**
+1. **Known issue now.** Issue #281 states both recommendations and how each moves the values: g_obs/g_bar scales as 1/d, and g_bar scales as L. No value is recomputed before v4.
+2. **GC v4 inputs.** Distances and luminosities come from the author's database, each with its own source record, hash and stated uncertainty. Harris (2010) stays only where the database gives no value, and those clusters are listed.
+3. **Timing.** v4 is built from the database's Gaia DR4 update once it is posted. If no update is posted by 2027-02-28, v4 is built from the values current on that date.
+4. **Released versions** v1 to v3 stay unchanged.
+5. **Permission.** The reply is recorded as the author's agreement to the dispersion values appearing in Atlas downloads with his papers cited. The package's licence status is updated in v4.
+
+**Alternatives rejected.** (B) Build v4 now and v5 after the DR4 update: this changes the inputs twice. (C) Keep Harris: it ignores the source author's correction.
+
+**Data seen.** None. No value was computed with the new inputs before this ruling.
+
 ## Release record — v0.3 (2026-11-27)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.
