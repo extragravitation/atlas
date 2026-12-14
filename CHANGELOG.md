@@ -4,6 +4,8 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
 
 ## Unreleased
 
+- **D-130:** GC v4 will take distances (Baumgardt & Vasiliev 2021) and luminosities from the database author's values instead of Harris (2010), as he recommended. It is built from his Gaia DR4 update, or from his current values if no update is out by 2027-02-28. Known issue #281.
+
 - **D-129:** a Milky Way entry is ruled, built from published circular-velocity curves (four Gaia DR3 curves first; DR4 curves added as they are published), one curve per source, and only with a published baryonic model. Built after v0.4.
 
 - **D-128:** dwarf methods text states which confidence level is used when a source prints an upper limit at more than one level (the level the paper quotes as its result). Closes audit v4's one method gap (Triangulum II). No value changes. The level is shown on dwarf system pages in both layers.
