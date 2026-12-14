@@ -1,13 +1,18 @@
 // Known issues (D-020): read at build from GitHub Issues labelled `known-issue`, joined to the
 // affected measurements listed in each package's known_issues.json. If GitHub cannot be reached
 // the build uses the package files alone and the page says so.
-import { loadAtlas } from './atlas.mjs';
+import { loadAtlas, ROOT } from './atlas.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
 import { md } from './md.mjs';
 import { marked } from 'marked';
 import { tex } from './tex.mjs';
 
 const API = 'https://api.github.com/repos/extragravitation/atlas/issues?labels=known-issue&state=all&per_page=100';
 let cache = null;
+const readSnap = () => {
+  try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data/registry/issues_snapshot.json'), 'utf8')); } catch { return null; }
+};
 
 // A "**Name:** value" field: the value runs to the next "·", the next bold field label or the end of the line.
 const field = (body, name) => { const m = (body || '').match(new RegExp('\\*\\*' + name + ':\\*\\*\\s*(.+?)(?=\\s*·|\\s*\\*\\*[^*\\n]+:\\*\\*|\\n|$)')); return m ? m[1].trim() : null; };
@@ -56,6 +61,13 @@ export async function loadIssues() {
       }
     } catch (e) { error = String(e.message || e); }
   }
+  // GitHub unreachable or rate-limited: use the committed snapshot (pipeline/aeg/issues_snapshot.py),
+  // so the technical layer still shows each description (D-127 rule 7). The page states its date.
+  let snapshot = null;
+  if (!remote) {
+    const t = readSnap();
+    if (t) { snapshot = t.taken; remote = t.issues; }
+  }
   const byNum = Object.fromEntries((remote || []).map((i) => [i.number, i]));
   const nums = [...new Set([...local.map((k) => k.issue), ...(remote || []).map((i) => i.number)])].sort((a, b) => a - b);
   const items = nums.map((n) => {
@@ -73,6 +85,6 @@ export async function loadIssues() {
       packages: ls.map((k) => ({ dataset: k.dataset, name: k.datasetName, version: k.version, flag: k.flag, measurements: k.measurements || [], clusters: k.clusters || [] })),
     };
   });
-  cache = { items, source: remote ? 'github' : 'packages', error, at: new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC' };
+  cache = { items, source: snapshot ? 'snapshot' : remote ? 'github' : 'packages', snapshot, error, at: new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC' };
   return cache;
 }

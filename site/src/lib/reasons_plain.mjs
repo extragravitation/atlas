@@ -17,7 +17,11 @@ const RULES = [
   [/^lens and source redshifts not both measured spectroscopically/, 'The distances to the lens and to the background galaxy are not both measured directly.'],
   [/^kind not established at source/, 'The source does not establish what kind of galaxy the lens is.'],
   [/^grade [BC]: not a confirmed lens/, 'The source does not count it as a confirmed lens.'],
-  [/^D-097 finding/, 'Its source reports star speeds rising towards the edge, which it says could be due to the cluster being pulled apart, so the method used here may not apply.'],
+  // Globular clusters NGC 2298 and Pal 5 (D-098): the source's sentence is about rising dispersion profiles.
+  [/^D-097 finding.*velocity dispersion profiles which increase/, 'Its source reports star speeds rising towards the edge, which it says could be due to the cluster being pulled apart, so the method used here may not apply.'],
+  // The dwarf galaxies (D-097, D-100): each source's words differ, and some are hedged, so the plain
+  // sentence does not restate them; the technical view quotes them (D-127 rule 7).
+  [/^D-097 finding/, 'Its source says this galaxy may be being pulled apart or is not settled. The exact words, including how sure the source is, are in the technical view. The method used here assumes a settled system, so the point is left off the map.'],
   [/^no line-of-sight profile \(proper motions only/, 'Only sideways star motions are measured, not motions towards and away from us, which this method needs.'],
   [/^classification disputed by sources/, 'Sources disagree on whether it is a star cluster or a small galaxy.'],
   [/^source structural parameters internally inconsistent/, 'The source’s size numbers do not agree with each other, so they are not used.'],
