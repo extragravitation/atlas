@@ -2895,6 +2895,24 @@ The values are unaffected. The package is merged but not released.
 
 **Data seen.** None. No value was computed with the new inputs before this ruling.
 
+## D-131 — Release v0.4
+
+**Ruling (2026-12-14 15:47, UTC−06:00, JvH).** "merge 280 and 282, release v0.4". **Proposed by** Claude (2026-12-14). **Adopted.**
+
+**Rules.**
+1. **What is released:**
+   - the v0.4 text work (D-125 rule 1);
+   - the envelope and systematics lenses (D-126);
+   - the audit v4 result (`docs/audit/AUDIT_RESULT_v4.md`), stated as observed: Part A passed and Part B passed, with both strict verdicts not passed;
+   - the fixes that followed it (D-127, D-128, and D-127 rule 7 in #280).
+
+   The datasets are the v3 packages, unchanged.
+2. **Gate met.** The D-086 notices for the flags this release shows were sent on 2026-12-14: X-COP A3158 (#178) and KiDS (#168, #169). Replies are not a gate (D-086 item 2). The KiDS notices were late, because v0.3 already showed those flags; this is recorded on the issues.
+3. **Not in this release:** D-129 (Milky Way entry) and D-130 (GC v4 inputs). These are rulings for later work. Known issue #281 is open.
+4. **Publication.** JvH publishes the GitHub release `v0.4`, "v0.4 - Preliminary (not peer reviewed)", marked pre-release, which mints the Zenodo version DOI. Claude then records it under "Release record — v0.4" and adds the version DOI to CITATION.cff and README.
+
+**Why.** Everything D-125 scoped for v0.4 is done, the audit ran on a stable target, and the notices the release depends on are sent. Waiting for replies would change nothing that a later version could not carry.
+
 ## Release record — v0.3 (2026-11-27)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.
