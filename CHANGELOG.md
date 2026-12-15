@@ -4,7 +4,7 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
 
 ## Unreleased
 
-## v0.4 — 2026-12-14 (preliminary pre-release, not peer reviewed)
+## v0.4 — 2026-12-15 (preliminary pre-release, not peer reviewed; DOI 10.5281/zenodo.25245228)
 
 Summary: the site text was brought to parity between the plain and expert layers, and every number now has a route to its source. Two new map lenses were added: the assumption envelope and the systematics lens (D-126). A third frozen audit was run. Its **Part A passed**: 219 of 220 sampled values were reproduced from their sources, with 0 material discrepancies and 0 provenance failures. One method gap was found (Triangulum II), with the Atlas value right; it is closed by D-128. Its **Part B (neutrality) passed** after the fixes of D-127. On the strict verdicts (no gap or finding of any kind left open), both parts did not pass; the open items were then fixed (D-127 rule 7, D-128). The author notices required by D-086 for the X-COP A3158 and KiDS flags were sent on 2026-12-14. KiDS's were sent after those flags had already appeared in v0.3. No dataset version changed: the six datasets are the v3 packages of v0.3.
 
