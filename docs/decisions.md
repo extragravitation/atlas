@@ -2913,6 +2913,25 @@ The values are unaffected. The package is merged but not released.
 
 **Why.** Everything D-125 scoped for v0.4 is done, the audit ran on a stable target, and the notices the release depends on are sent. Waiting for replies would change nothing that a later version could not carry.
 
+## Release record — v0.4 (2026-12-15)
+
+Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.
+
+- **Tag and release:** JvH published the GitHub release `v0.4`, "v0.4 - Preliminary (not peer reviewed)", marked pre-release, on commit `07bbe37`, at 2026-12-15T15:42:32Z (D-131).
+- **Zenodo,** read from the Zenodo records API on 2026-12-15:
+  - version DOI **10.5281/zenodo.25245228**, publication date 2026-12-15;
+  - concept DOI (all versions) 10.5281/zenodo.23864355, which now resolves to v0.4;
+  - file `extragravitation/atlas-v0.4.zip`, 12.1 MB (12,120,097 bytes), md5 `4dd486b49a92d882df43e3a40e1833db`.
+
+  The record keeps the "isDocumentedBy" link to the protocol (10.5281/zenodo.23780203). Its Notes field is the version-neutral preliminary note, so the v0.3 problem of a note naming the wrong version did not recur.
+- **Contents:**
+  - the six v3 datasets, unchanged from v0.3;
+  - the v0.4 text work;
+  - the envelope and systematics lenses (D-126);
+  - the audit v4 result: Part A and Part B passed, and both strict verdicts did not pass;
+  - the fixes that followed (D-127, D-127 rule 7, D-128).
+- **D-086 notices** for the flags shown were sent on 2026-12-14. The KiDS notices were late (#168, #169).
+
 ## Release record — v0.3 (2026-11-27)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.
