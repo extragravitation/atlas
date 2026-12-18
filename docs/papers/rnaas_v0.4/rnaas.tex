@@ -1,0 +1,74 @@
+\documentclass[RNAAS]{aastex631}
+
+\begin{document}
+
+\title{The Atlas of Extra Gravitation: an open, theory-neutral compilation of observed and baryonic accelerations}
+
+\author[0009-0003-1893-7096]{John van Hemert}
+\affiliation{Independent researcher, Calgary, Alberta, Canada}
+\email{john@jvharchitect.com}
+
+\begin{abstract}
+I describe version 0.4 of the Atlas of Extra Gravitation, an open dataset and website that places the observed acceleration, $g_{\rm obs}$, beside the Newtonian acceleration expected from detected baryons, $g_{\rm bar}$, across six published datasets: rotation curves of disc galaxies, Milky Way globular clusters, Local Group dwarf galaxies, X-ray galaxy clusters, galaxy-scale strong lenses and stacked weak lensing. It records 3,837 measurements, of which 3,734 are plotted. Dynamical and lensing measurements are kept separate. Every value is tied to its source, licence, method and file hash, and assumptions with published ranges are recomputed from the data rather than fixed. The Atlas describes where and by how much $g_{\rm obs}$ exceeds $g_{\rm bar}$ and takes no position on the cause. Version 0.4 is a preliminary, unreviewed release; its data, code and a frozen audit of its values are public.
+\end{abstract}
+
+\section{Purpose}
+
+The acceleration inferred from motions or light-bending exceeds the Newtonian acceleration of the detected stars and gas in systems ranging from star clusters to galaxy clusters. Competing accounts of this difference are often tested against different compilations, each built under its own assumptions. The Atlas of Extra Gravitation (AEG; \url{https://extragravitation.org}) aims to provide one common, documented description of the observations that any account must match. It describes; it does not fit or interpret.
+
+\section{Contents of version 0.4}
+
+All values are taken from published sources. Figure~\ref{fig:1} shows the plotted rows.
+
+\begin{itemize}
+\item \emph{Disc galaxies:} 3,391 radial points in 175 galaxies from SPARC \citep{lelli16}, all plotted.
+\item \emph{Globular clusters:} 62 of 155 Milky Way clusters, from line-of-sight dispersion profiles \citep{baumgardt17,baumgardt18}, evaluated at the three-dimensional half-light radius.
+\item \emph{Dwarf galaxies:} 56 of 65 Local Group dwarfs, from dispersions in the original papers indexed by the Local Volume Database \citep{pace25}; seven values are upper limits.
+\item \emph{Galaxy clusters:} 109 radial points in the five X-COP clusters with a full baryon budget of hot gas, central galaxy and satellites \citep{eckert22}.
+\item \emph{Strong lenses:} 94 of 212 galaxy-scale lenses, as projected accelerations at the Einstein radius (e.g.\ \citealt{bolton08}).
+\item \emph{Weak lensing:} 22 of 45 stacked KiDS-1000 bins of isolated galaxies \citep{brouwer21}.
+\end{itemize}
+
+Rows are left off the map only by rules stated on each dataset page: an alternative version of a value that is already plotted, too little radial coverage, or a caution in the source itself, such as a report that the system is not in equilibrium. Excluded rows remain in the downloads, each with its reason.
+
+\section{Standards}
+
+\emph{Two channels.} Dynamical estimates rest on an equilibrium assumption that lensing estimates do not share, so the two are shown separately and never combined by default.
+
+\emph{Provenance.} Each value carries its citation, licence, method, assumptions, units and the hash of the source file. Where a licence is unclear, the source file is linked rather than redistributed.
+
+\emph{Assumptions.} Where the literature gives a range for an assumption, such as a stellar mass-to-light ratio, the site recomputes every affected value from the data as the assumption is varied, and shows the full envelope.
+
+\emph{Neutral wording.} Labels describe the measurements, never a cause. The site has plain-language and technical versions of every page.
+
+\emph{Audits and corrections.} Audit plans are fixed by hash before any data are sampled, and results are published whether or not they pass. In the version 0.4 audit, 220 randomly chosen values were re-derived from the original papers by two independent readers. Of these, 219 agreed with the Atlas; for the remaining one, the methods text did not state which of two published upper limits was used. That gap has since been corrected. Corrections, open issues and every decision affecting the data are logged publicly, and the authors of a dataset are told when the Atlas flags an issue in their data.
+
+\section{Limitations}
+
+All six datasets probe the nearby universe. Disc galaxies supply 88\% of the rows. The dynamical values assume equilibrium, and a single equilibrium test for all such methods is planned. The strong-lens values are projected rather than spherical. The weak-lensing values are stacks, converted with the source's own isothermal assumption. Version 0.4 has not been peer reviewed.
+
+\section{Availability}
+
+The website, the data packages and the code that builds them are open (\url{https://github.com/extragravitation/atlas}). Version 0.4 is archived at \dataset[doi:10.5281/zenodo.25245228]{https://doi.org/10.5281/zenodo.25245228} \citep{aeg04}. Users should also cite the original sources of any values they use, as listed for each dataset.
+
+\begin{figure}[ht!]
+\plotone{figure1.pdf}
+\caption{Observed against baryonic acceleration for the 3,734 plotted rows of version 0.4, with (a) dynamics and (b) lensing in separate panels. The line marks $g_{\rm obs}=g_{\rm bar}$; no fit is drawn. Downward triangles are upper limits on $g_{\rm obs}$. Error bars are omitted here but given in the data. Two SPARC points with $g_{\rm bar}\le0$ cannot be shown on logarithmic axes. The figure was made with a Python script, \texttt{make\_figure.py} in the repository, written with the assistance of Claude (Anthropic) and checked against the released tables by the author.\label{fig:1}}
+\end{figure}
+
+\section*{AI disclosure}
+
+The generative AI tool Claude (Anthropic) was used to draft this Note and the figure script, and assists with the Atlas's code, text and checks, as stated on the website. I directed and reviewed the work and verified each number against the released data. Responsibility for the final manuscript lies entirely with the author. Generative AI tools are not listed as authors and do not bear responsibility for the final outcomes.
+
+\begin{thebibliography}{}
+\bibitem[Baumgardt(2017)]{baumgardt17} Baumgardt, H. 2017, MNRAS, 464, 2174
+\bibitem[Baumgardt \& Hilker(2018)]{baumgardt18} Baumgardt, H., \& Hilker, M. 2018, MNRAS, 478, 1520
+\bibitem[Bolton et al.(2008)]{bolton08} Bolton, A. S., Burles, S., Koopmans, L. V. E., et al. 2008, ApJ, 682, 964
+\bibitem[Brouwer et al.(2021)]{brouwer21} Brouwer, M. M., Oman, K. A., Valentijn, E. A., et al. 2021, A\&A, 650, A113
+\bibitem[Eckert et al.(2022)]{eckert22} Eckert, D., Ettori, S., Pointecouteau, E., van der Burg, R. F. J., \& Loubser, S. I. 2022, A\&A, 662, A123
+\bibitem[Lelli et al.(2016)]{lelli16} Lelli, F., McGaugh, S. S., \& Schombert, J. M. 2016, AJ, 152, 157
+\bibitem[Pace(2025)]{pace25} Pace, A. B. 2025, OJAp, 8, 142
+\bibitem[van Hemert(2026)]{aeg04} van Hemert, J. 2026, Atlas of Extra Gravitation, v0.4, Zenodo, doi:10.5281/zenodo.25245228
+\end{thebibliography}
+
+\end{document}
