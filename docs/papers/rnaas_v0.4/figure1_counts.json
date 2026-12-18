@@ -1,0 +1,44 @@
+{
+ "aeg-d-sparc": {
+  "recorded_rows": 3391,
+  "plotted_rows": 3391,
+  "shown": 3389,
+  "upper_limits_shown": 0,
+  "g_bar_nonpositive": 2
+ },
+ "aeg-d-gc-baumgardt": {
+  "recorded_rows": 79,
+  "plotted_rows": 62,
+  "shown": 62,
+  "upper_limits_shown": 0,
+  "g_bar_nonpositive": 0
+ },
+ "aeg-d-dwarfs": {
+  "recorded_rows": 66,
+  "plotted_rows": 56,
+  "shown": 56,
+  "upper_limits_shown": 7,
+  "g_bar_nonpositive": 0
+ },
+ "aeg-d-xcop": {
+  "recorded_rows": 109,
+  "plotted_rows": 109,
+  "shown": 109,
+  "upper_limits_shown": 0,
+  "g_bar_nonpositive": 0
+ },
+ "aeg-d-strong-lensing": {
+  "recorded_rows": 147,
+  "plotted_rows": 94,
+  "shown": 94,
+  "upper_limits_shown": 0,
+  "g_bar_nonpositive": 0
+ },
+ "aeg-d-kids1000-rar": {
+  "recorded_rows": 45,
+  "plotted_rows": 22,
+  "shown": 22,
+  "upper_limits_shown": 0,
+  "g_bar_nonpositive": 0
+ }
+}
