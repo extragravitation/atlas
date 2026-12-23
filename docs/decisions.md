@@ -2913,6 +2913,21 @@ The values are unaffected. The package is merged but not released.
 
 **Why.** Everything D-125 scoped for v0.4 is done, the audit ran on a stable target, and the notices the release depends on are sent. Waiting for replies would change nothing that a later version could not carry.
 
+## D-132 — The Milky Way entry's screening starts now, ahead of the equilibrium test
+
+**Ruling (2026-12-22 19:36, UTC−06:00, JvH).** "Proceed". **Proposed by** Claude (2026-12-22), in answer to JvH's question of which one thing to do to the website next. **Adopted unchanged.**
+
+**Rules.**
+1. **Order.** Work on the Milky Way entry (D-129) starts now. This changes only the order set by D-127 rule 4, which scheduled the equilibrium test first after v0.4. The equilibrium test (D-109 rule 3) is not dropped.
+2. **Scope of this step.** The four curves named in D-129 rule 1 are confirmed at source and screened for licence, table, method and published baryonic model. Metadata only: no curve value is opened before a package specification and its reproduction test are frozen.
+3. **Preprints (D-129 rule 7)** stay open. The four first candidates are refereed, so the question is not needed yet.
+
+**Reason, as proposed.** The entry is the Atlas's first case of several groups measuring one system, shown one curve per source. It is already ruled and needs no new search. Gaia DR4 (2026-12-02) has made the Milky Way's outer curve an active question.
+
+**Alternatives rejected.** Keeping D-127's order (equilibrium test first).
+
+**Data seen.** None. The screening that followed is `docs/sources/screening-MW-2026-12-22.md`; it found questions Q1 to Q4 for ruling, among them whether the entry waits for the equilibrium test.
+
 ## Release record — v0.4 (2026-12-15)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.
@@ -2972,4 +2987,3 @@ This entry records how D-009 was implemented. It is not a new ruling.
 
   This matches D-009.
 - **Correction.** Before JvH chose the mode, the counter was already active in Cloudflare's default mode for free accounts ("Enable, excluding visitor data in the EU"). It is not known since when. Meanwhile the About page said the counter was "not active yet". That statement was inaccurate. It is corrected on the page, with a dated note.
-
