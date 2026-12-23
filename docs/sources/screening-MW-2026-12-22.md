@@ -80,3 +80,19 @@ After §6, JvH asked whether a model free of the Milky Way's dynamics exists. Fo
 
 **Where this leaves Q2.** One refereed, light-based stellar model exists (B-a). It gives a profile only as a figure, it has an unread erratum, and the baryonic side would rest on one source. Options for it: ask its authors for the table (a data request, held by JvH under the protocol); digitise the figure as tier 3 (D-035); or wait for a tabulated release.
 
+### 7a. B-a at the version of record, and its erratum (2026-12-22)
+
+Read at iopscience.iop.org/article/10.3847/2041-8213/adfc73 (stored copy dated 2026-12-13) and iopscience.iop.org/article/10.3847/2041-8213/ae6e40 (stored copy dated 2026-12-22). No mass or density value is recorded here.
+
+- **Record:** ApJL 990, L37, published 2025-09-01. **Licence: CC BY 4.0.** The journal page links its correction.
+- **Erratum:** ApJL 1003, L51, published 2026-06-01, CC BY 4.0. The DOI 10.3847/2041-8213/ae6e40 is taken from the link, not printed on the article page. The error was in how the age and metallicity distribution was assigned to height bins below the plane. Effect, as the erratum states it: the local surface density and the integrated masses rise slightly (about 1.5% for living stars locally), disc and bulge scale together, the north–south asymmetry reported in the article is withdrawn, and the other main results stand. Its Tables 1 and 2 and Figures 1 and 3 replace the article's. **Any use of B-a must take the erratum's tables.**
+- **Form:** the radial surface-density profile is a figure only (Figure 2), in the article and after the erratum. Table 1 (local vertical models) and Table 2 (half-mass radii and integrated masses by component) have ASCII downloads. No data statement was found. A baryonic acceleration against radius cannot be built from the tables alone, because the measured inner profile is not exponential.
+- **Bulge:** mass by subtraction (profile inside 4 kpc minus a disc extrapolated from a fit between 4 and 7 kpc); shape from Binney & McMillan 2011 "as used by Zhou et al. (2023)". No bar is treated.
+- **Gas:** structural parameters from Binney & McMillan 2011; helium not mentioned. **Binney & McMillan 2011 not read.**
+- **The paper's own decomposition** compares its baryons, with a fitted NFW halo, to the curve of Zhou et al. 2023 (M2). Only the halo is fitted. One author (Y. Huang) is on both papers. So M2's observed curve and B-a's stellar profile are a pairing the source itself makes.
+- **The erratum page does not say** whether the decomposition figure changed.
+
+**Leads seen in search results, not read:** arXiv 2612.00209 ("New Angles on the Milky Way: Weighing the Galaxy's Stellar Mass in Chemistry-Orbit Space"), which cites B-a; Imig et al. 2025, ApJ 990, 203.
+
+**What is needed to use B-a:** the profile's numbers (from the authors, or by digitising Figure 2 under D-035), a reading of Binney & McMillan 2011 for the gas and bulge shape, and a ruling on pairing a baryonic source with other groups' curves (D-129 rule 4 allows a model a source "gives or cites"; M1 and M4 do not cite B-a).
+
