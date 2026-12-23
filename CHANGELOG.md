@@ -4,7 +4,7 @@ All notable changes to the Atlas are recorded here. Site releases (v0.1, …) ar
 
 ## Unreleased
 
-- **D-132:** work on the Milky Way entry (D-129) starts ahead of the equilibrium test. The four named curves were screened at source, metadata only (`docs/sources/screening-MW-2026-12-22.md`): one has an open licence and a machine-readable table but no baryonic model; one re-analyses another's data; three need their journal licences read. No value was opened and nothing on the site changes.
+- **D-132:** work on the Milky Way entry (D-129) starts ahead of the equilibrium test. The four named curves were screened at source, metadata only (`docs/sources/screening-MW-2026-12-22.md`): three have an open licence (CC BY 4.0); one of those gives no baryonic model and another fits part of its model to its own curve, so neither can supply a ratio; one re-analyses another's data; one still needs its journal licence read. No value was opened and nothing on the site changes.
 
 ## v0.4 — 2026-12-15 (preliminary pre-release, not peer reviewed; DOI 10.5281/zenodo.25245228)
 
