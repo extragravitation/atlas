@@ -50,8 +50,8 @@ A measured non-thermal pressure fraction is a number, kept as a property of the 
 
 Following D-097 rule 3 and D-099 rule 2: **the sources the Atlas takes the observed side from**, and their own notes on each system.
 
-- **X-COP:** the package's sources S1 to S7, and the papers they name as the origin of each cluster's hydrostatic profile (as the X-COP reading #123 lists them).
-- **SPARC:** Lelli, McGaugh & Schombert 2016 and its released tables and notes. The roughly hundred papers behind the compilation are not read, as the papers behind Harris (2010) were not (D-099 rule 2). The page says so.
+- **X-COP:** the package's sources S1 to S7, and the papers they name as the origin of each cluster's hydrostatic profile (to be listed in the readers' brief, from the package's locators).
+- **SPARC:** Lelli, McGaugh & Schombert 2016 and its released tables and notes. The original rotation-curve papers behind the compilation are not read, as the papers behind Harris (2010) were not (D-099 rule 2). The page says so.
 - **Milky Way:** each curve's own paper.
 
 ## 6. Choices that need JvH's ruling before the freeze
