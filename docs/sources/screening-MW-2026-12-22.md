@@ -30,7 +30,7 @@
 1. **Three observed-side measurements, not four.** M4 re-analyses M1's data (confirmed on the journal page). Under D-129 rule 3 it is still its own curve, but the page must say that M1 and M4 share one velocity field. Deviation #18 treats a re-analysis as default only where unique; whether that precedence applies here needs a ruling (Q1).
 2. **M1 has an open licence and a file, and no baryonic model** (checked across the whole ar5iv text). Under D-129 rule 4 its g_obs may be shown and no ratio is computed.
 3. **M2's baryonic model cannot supply g_bar as it stands.** Its disc scale lengths are fitted to its own rotation curve, together with a halo. Deviation #6 bars any input derived from the system's own kinematics. M2 also has an open licence and a file, so its g_obs can be shown.
-4. **Ratios are therefore possible from M3 and M4 only, and both lean on one model with gas** (B2 of de Salas et al. 2019). M4 adds the Iocco et al. 2015 family, without gas. How B2 and that family were themselves set has not been read (Q2).
+4. **As read, no source's baryonic model is free of the Milky Way's own dynamics** (§6). B2's stellar masses cite a dynamical model of the bulge region; the Iocco et al. 2015 family normalises its disc to a dynamical surface density and its bulge to a microlensing optical depth; M2 fits its disc scale lengths to its own curve. Only B2's gas and dust components are set from emission maps. Under deviation #6, no g_obs/g_bar ratio can be computed from any of the four as their models stand (Q2).
 5. **All four curves rest on the same equilibrium assumption** (the axisymmetric, steady-state Jeans equation). The spread between them does not measure that assumption. D-109 rule 3's equilibrium test applies to this entry.
 6. **M2 states Gaia EDR3, not DR3.** D-129 rule 1 calls all four "Gaia DR3-based". To be stated as each source states it.
 7. **Licences are settled for three sources** (M1, M2, M4: CC BY 4.0, read on the journal pages). M3 is link-only until its journal licence is read (D-129 rule 5).
@@ -38,7 +38,7 @@
 ## 4. Questions for JvH's ruling
 
 - **Q1.** Is M4 shown as a fourth curve beside M1, labelled as a re-analysis of the same data, or as an alternative to M1 only?
-- **Q2.** Deviation #6 bars any input derived from the system's own kinematics. A Milky Way baryonic model whose parameters were fitted to a rotation curve or to local stellar kinematics would breach it. M2's model does breach it (finding 3): confirm that M2 gets no ratio. Not yet read: how B2 and the Iocco et al. models were set. Read de Salas et al. 2019, Iocco et al. 2015 and Misiriotis et al. 2006 for this before any g_bar is computed.
+- **Q2.** Deviation #6 bars any input derived from the system's own kinematics. §6 finds that every baryonic model used by the four sources has a stellar part set, at least partly, by Milky Way dynamics. Options: (A) the entry shows the observed curves only, with no ratio and the reason stated; (B) deviation #6 is relaxed for the Milky Way and the ratio is shown with a flag; (C) a g_bar lower limit from the gas components alone, as for the X-COP clusters without stellar data (#129); (D) a later search for a stellar mass model set by star counts and photometry only. Claude recommends A now, with D left to the next protocol version.
 - **Q3.** D-129 rule 4 says the Atlas uses the baryonic model a source "gives or cites". M4 gives several. All of them, as an assumption range, or the one the source adopts as its default?
 - **Q4.** Does the entry wait for the equilibrium test (D-109 rule 3), or ship with the flag A2319 carries?
 - **Q5 (D-129 rule 7, still open).** Preprints. Not needed for these four, which are all refereed.
@@ -46,5 +46,22 @@
 ## 5. Next steps
 
 1. M3 at the version of record (licence, table, data statement): JvH's browser is needed for OUP. Then an independent second reading of all four, with file hashes.
-2. The Q2 reading of the baryonic-model sources.
+2. Bland-Hawthorn & Gerhard 2016 in full, for how the disc mass B2 uses was obtained (§6); the unread ends of the long pages.
 3. A frozen package specification and reproduction test, written before any table value is opened.
+
+## 6. How the baryonic models were set (the Q2 reading, 2026-12-22)
+
+Same reader and tool as above. Only the method of each model was asked for. Mass values the tool returned are not recorded here.
+
+| Model | Used by | Component | How it is set, as read | Read at |
+|---|---|---|---|---|
+| B2, de Salas et al. 2019 (arXiv 1906.06133; journal reference not shown on the copy read) | M3 (fixed), M4 | Gas (H I, H2) and dust | Double-exponential profiles from Misiriotis et al. 2006 (A&A 459, 113), who fit H I and CO maps and far-infrared maps; H2 through a CO-to-H2 factor citing Dame et al. 2001. No kinematics in the part read (first 100,000 of 172,835 characters). Helium is not mentioned, there or in M3 | ar5iv copies of 1906.06133 and astro-ph/0607638 |
+| | | Stellar disc and bulge | Shapes: disc from Misiriotis et al. 2006 (near-infrared maps), bulge a Hernquist profile. **Masses:** a disc mass citing Portail et al. 2015 and Bland-Hawthorn & Gerhard 2016, with the bulge set to a fixed fraction of bulge plus disc. Portail et al. 2015 (arXiv 1502.00633; doi 10.1093/mnras/stv058) is a made-to-measure **dynamical** model fitted to star densities and bulge kinematics. Bland-Hawthorn & Gerhard 2016 (ARA&A 54, 529) was read at its abstract only, which does not state the method | ar5iv 1906.06133 §2.1.2; arxiv.org/abs/1502.00633; arxiv.org/abs/1602.07702 |
+| | | In de Salas et al.'s own fits | The baryonic parameters are varied under Gaussian priors in a fit to the Eilers et al. 2019 curve. M3 does not use those fitted values: its Table 2 is "Input parameters", "chosen and fixed to replicate the model B2" | ar5iv 1906.06133 §3.2; ar5iv 2303.12838 §5 |
+| Iocco, Pato & Bertone 2015 (Nature Physics 11, 245; arXiv 1502.03821) | M4 | Bulge | Seven shapes; normalised to a **microlensing optical depth** | arxiv.org/pdf/1502.03821 |
+| | | Disc | Five shapes; normalised to the local stellar surface density of Bovy & Rix 2013 (ApJ 779, 115; arXiv 1309.0809), a **dynamical** measurement from stellar phase-space data | arxiv.org/pdf/1502.03821; arXiv listing of 1309.0809 |
+| | | Gas | Two morphologies with CO-to-H2 ranges; Iocco et al. include gas in every combination. The first reading of M4 found gas only in its B2 model; how M4 uses the family is not settled | arxiv.org/pdf/1502.03821; arxiv.org/pdf/2309.00048 |
+| M2's own model | M2 | Discs | Scale lengths fitted to M2's rotation curve (finding 3) | journal page |
+
+**Not read:** Bland-Hawthorn & Gerhard 2016 beyond its abstract; the last 6,665 characters of de Salas et al. 2019; the second half of Misiriotis et al. 2006; whether a microlensing optical depth falls under deviation #6 (it is a gravitational measure of mass, not a kinematic one), which is a question for ruling.
+
