@@ -96,3 +96,11 @@ Read at iopscience.iop.org/article/10.3847/2041-8213/adfc73 (stored copy dated 2
 
 **What is needed to use B-a:** the profile's numbers (from the authors, or by digitising Figure 2 under D-035), a reading of Binney & McMillan 2011 for the gas and bulge shape, and a ruling on pairing a baryonic source with other groups' curves (D-129 rule 4 allows a model a source "gives or cites"; M1 and M4 do not cite B-a).
 
+### 7b. Where B-a's gas disc and bulge shape come from (2026-12-22)
+
+- **Binney & McMillan 2011** (MNRAS 413, 1889; doi 10.1111/j.1365-2966.2011.18268.x, from a library record; read at arxiv.org/pdf/1101.0747) does not build a mass model. It adopts "Model 2 of Dehnen & Binney (1998)" with changed disc scale heights, and its table lists a thin, a thick and a gas disc.
+- **Dehnen & Binney 1998** (read at arxiv.org/pdf/astro-ph/9612059; journal reference not shown on the copy) fits a parameterised mass model to kinematic constraints: terminal velocities, the outer rotation curve, Oort's constants, the local vertical force, a lower limit on the local disc surface density, the mass within 100 kpc and a bulge velocity dispersion.
+  - **Gas disc:** its share of the local disc surface density is fixed by assumption, its scale length is a fixed ratio of the fitted stellar scale length, and its central depression is motivated by gas observations. **Its mass therefore follows from the dynamically fitted disc.** Helium is not mentioned in Binney & McMillan 2011.
+  - **Bulge:** four of five shape parameters from COBE/DIRBE infrared photometry; **the normalisation is fitted to the kinematic constraints.**
+- **Consequence for B-a.** Its stellar profile stands (star counts). Its bulge uses the photometric shape with B-a's own star-count mass, which is acceptable as read. **Its gas disc, if taken with Dehnen & Binney's mass, is set by dynamics and fails deviation #6.** Whether B-a took the mass or only the shape is not stated in what was read; it is a question for the authors. If it took the mass, the gas would have to come from a source set by emission maps (§6: Misiriotis et al. 2006), which is a pairing that needs a ruling.
+
