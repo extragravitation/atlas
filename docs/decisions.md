@@ -2913,6 +2913,23 @@ The values are unaffected. The package is merged but not released.
 
 **Why.** Everything D-125 scoped for v0.4 is done, the audit ran on a stable target, and the notices the release depends on are sent. Waiting for replies would change nothing that a later version could not carry.
 
+## D-133 — Solar System limit: sign, the 20 to 30 au statement, and the review's caution
+
+**Ruling (2026-12-23 22:04, UTC−06:00, JvH).** "Yes", to Claude's question "Do you accept P2, P5 and P7 as recommended?" **Proposed by** Claude (2026-12-23) in `docs/plans/A0_PACKAGE_SPEC_DRAFT.md`. **Adopted unchanged.** On 2026-12-23 20:59 to 21:00 JvH had asked what to do while a data request waits and said "Yes" to starting on the Solar System limit.
+
+**Rules.**
+1. **Sign (P2).** The extra acceleration is stored with the source's sign, and the convention is written in `method`. Sereno & Jetzer 2006's convention is settled at the version of record by two readers. If it cannot be settled, that source's rows are stored as bounds on the magnitude (the larger of the two printed ends), flagged, and the page says why.
+2. **The 20 to 30 au statement (P5)** of Sereno & Jetzer 2006 is recorded, not plotted: no confidence level is attached to that statement itself (the stricter reading of D-036 item 3).
+3. **The review's caution (P7).** Fienga & Minazzoli's section on supplementary perihelion advances is read in full before the specification is frozen. If it says such advances cannot be read as bounds, the rows that rest on them become recorded, not plotted, and that is put to JvH before any conversion.
+
+**Not ruled.** P1, P3, P4, P6 and P8 to P10 of the draft specification, which stays a draft. It is frozen only after the readings and a further ruling.
+
+**Reason, as proposed.** Each rule takes the reading that adds least of the Atlas's own judgement to what the sources print.
+
+**Alternatives rejected.** Writing to the authors before settling the sign; reading the paper's general "2-σ" as covering the 20 to 30 au statement.
+
+**Data seen.** The bound values as printed in `docs/sources/search-log-A0.md` (2026-10-29). The two default sources were read on 2026-12-23 for conventions only. No value was converted or plotted.
+
 ## Release record — v0.4 (2026-12-15)
 
 Recorded here because the decision log covers releases (D-110 rule 3). This entry is not a new ruling.
