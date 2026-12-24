@@ -32,3 +32,38 @@ To the brief `docs/sources/reading-brief-A0-2026-12-23.md`, committed before thi
 - **Q-C.** The bounds that most nearly meet the review's standard are direct refits by an ephemeris team (R4 and R5, Fienga et al.). D-036 keeps them out of the default because they state a residual criterion and no confidence level. Whether D-036's rule should admit a stated residual criterion, labelled as such, is JvH's call.
 
 **Limits of this reading.** The review is by one ephemeris team and was read at its preprint. It is one authoritative view, not a consensus statement. Reader B and the versions of record are still needed.
+
+## Addendum, 2026-12-24: R3 and R1 at the version of record
+
+Read in JvH's Chrome, through the Claude in Chrome extension (the workspace cannot reach either journal). Same reader A. Page text as extracted, with tables and equations that are rendered as images read from screenshots. No file was downloaded and no hash taken. The ADS record page showed a "confirm you are human" check and was not used.
+
+### R3: Wallin, Dixon & Page 2007
+
+- **Read at:** iopscience.iop.org/article/10.1086/520528/fulltext/70910.text.html (full text). "The Astrophysical Journal, 666:1296-1302, 2007 September 10"; "© 2007. The American Astronomical Society. All rights reserved." Received 2006 November 27; accepted 2007 May 21.
+- **Definition (§2.2):** "we add an additional term to the gravitational acceleration from the Sun"; "a radially directed force of arbitrary strength"; the term is constant beyond about 20 au ("only one object in our sample ever goes inside the 20 AU cutoff"). **Equation (1) is an image and was not legible in the text; its symbols were lost in extraction.**
+- **Result, as printed (§4):** "a = 8.7 × 10-9 ± 1.6 × 10-8 cm s-2 directed outward from the Sun for objects at heliocentric distances of 20–100 AU", consistent with zero at the 1σ limit (the σ was lost in extraction; the figure captions say "one standard deviation").
+- **In Pioneer units (§3):** "0.10 ± 0.16 times the Pioneer acceleration", from the bootstrapped residuals, with the unit "8.74 × 10-8 cm s-2". The other variant, bootstrapping the observations, gives "-0.23 ± 0.28"; the authors hold the residuals variant "more reliable".
+- **Error:** standard deviation over 100 bootstrap runs per object; combined by inverse-variance weighting, "assuming fitting to a single value for all the objects".
+- **Data:** 24 objects, "a combined total of 562 years of observations", Minor Planet Center astrometry, OrbFit 3.3 modified, JPL DE405.
+- **Stated against the Pioneer value:** "inconsistent with the Pioneer anomaly at the 5 level" (σ lost in extraction).
+- **Authors' caveats:** the model "is not physically realistic"; a trend with position or orbit would be seen only "with an amplitude much greater than the Pioneer effect"; the two bootstrap variants are a cross-check, "albeit a weak one".
+- **Agreement with the search log (row R3):** the printed value, error, direction, range and level match.
+
+### R1: Sereno & Jetzer 2006
+
+- **Read at:** academic.oup.com/mnras/article/371/2/626/1030582 (doi 10.1111/j.1365-2966.2006.10670.x, from the arXiv listing). "© 2006 The Authors. Journal compilation © 2006 RAS".
+- **Sign convention. Not stated in words. Implied positive outward, with one printed inconsistency that the journal version keeps.**
+  - §3.1 defines the dark-matter case as δA_R = −(4πG_N ρ_DM/3) r: matter pulling inward is negative.
+  - Equation (13), first line: ω²r = G_N M/r² − δA_r: a positive value reduces the inward pull.
+  - The sentence after equation (13) prints M_eff = M(1 + δA_r/A_N), which is the opposite sign to equation (13).
+  - Equation (9): ⟨ω̇_p⟩ = [(1 − e²)^½ / (n a)] δA_R.
+- **Table 1** ("2σ constraints from extraprecession of the inner planets"), δA_R in m s⁻², read from a zoomed screenshot: Mercury −1 × 10⁻¹² ≲ δA_R ≲ 5 × 10⁻¹³; Venus −4 × 10⁻¹² ≲ δA_R ≲ 6 × 10⁻¹¹; Earth −5 × 10⁻¹⁴ ≲ δA_R ≲ 3 × 10⁻¹⁴; Mars −3 × 10⁻¹⁴ ≲ δA_R ≲ 4 × 10⁻¹⁴. These match the search log.
+- **Table 2** ("2σ upper bounds from anomalous mean motion"). **The column is headed |δA_R|: these are bounds on the magnitude.** Mercury ≲ 4 × 10⁻¹³; Venus ≲ 2 × 10⁻¹³; Earth ≲ 3 × 10⁻¹⁴; Mars ≲ 4 × 10⁻¹⁴; Jupiter ≲ 1 × 10⁻¹²; Saturn ≲ 1 × 10⁻¹²; Uranus ≲ 1 × 10⁻¹²; Neptune ≲ 4 × 10⁻¹²; Pluto ≲ 1 × 10⁻¹¹ (m s⁻²). Earth and Mars match the search log, which copied only those two. Rows from Uranus down were read from the extracted text, not from a screenshot.
+- **The 20 to 30 au sentence (§4):** "Assuming δA_r being constant, it would be ≲5 × 10−12 m s−2 in the range 20–30 au, as can be inferred from Uranus and Neptune orbits". No level is attached to it.
+- **Cautions (§4):** "Errors in Table 2 are formal and could be underestimated"; "Bounds from outer planets reported in Table 2 should be increased accordingly."
+- **Inputs:** EPM2004 (Pitjeva 2005a); extraprecession rates and semi-major-axis uncertainties from Pitjeva 2005b.
+- **Neither table prints a semi-major axis or a solar mass value.**
+
+### Reader A's view on D-133 rule 1 (sign), for reader B and JvH
+
+The convention is not stated, but two of the paper's own defining expressions give positive outward and the third contradicts them. Table 2 is on the magnitude and needs no sign. For Table 1, either store it as signed with "positive outward, implied by §3.1 and equation (13); not stated by the source" in `method`, or fall back to magnitudes as the rule provides. Since all of R1's rows are now recorded, not plotted (D-133, D-134), nothing on the map depends on it.
