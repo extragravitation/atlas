@@ -41,6 +41,13 @@ One system, the Solar System, `taxonomy_kind = A0`, `method_class = ephemeris`, 
 - **P9. Scope of version 1:** acceleration bounds only. Bounds on extra mass, precession and distant bodies are listed by name with their reasons and left for a later version.
 - **P10. Dating.** The page states the ephemeris and year behind each bound, and that no later bound of this kind was found by the logged search.
 
+## 3a. As changed by D-133 and D-134 (2026-12-23)
+
+- **Default:** Wallin, Dixon & Page 2007 only, subject to its version of record and the second reading.
+- **Recorded, not plotted:** Sereno & Jetzer 2006, Tables 1 and 2 and its 20 to 30 au statement; the bounds with no stated confidence level, including the direct refits of Fienga et al.
+- **P5 and P7 are ruled** (D-133). **P6 is superseded** by D-134 rule 1. **P2** still applies to the recorded rows of Sereno & Jetzer. P1, P3, P4 and P8 to P10 remain proposals.
+- §1's table and §8 are to be rewritten to match before the freeze. The row count is unchanged; the plotted rows fall to one.
+
 ## 4. How it is shown (needs site work; the map has no limit view for this yet)
 
 - On the acceleration map, a bound sits on the one-to-one line: the extra acceleration allowed is many orders smaller than `g_bar`, so the bracket has no visible height. Each bound is drawn with a limit mark, never as a measured point (D-028 item 6).
